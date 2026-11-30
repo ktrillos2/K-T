@@ -35,8 +35,9 @@ const COUNTRIES: CountryData[] = [
     lng: -99.1332,
     color: "red",
     projects: ["gmx-gaming"],
-    posts: ["cuanto-cuesta-una-pagina-web-latinoamerica", "como-vender-por-whatsapp-business", "nearshore-desarrollo-web-latinoamerica"],
+    posts: ["precio-pagina-web-mexico", "cuanto-cuesta-una-pagina-web-latinoamerica", "como-vender-por-whatsapp-business"],
     payments: { es: "Mercado Pago, Stripe, OXXO y SPEI", en: "Mercado Pago, Stripe, OXXO and SPEI" },
+    guideEn: { label: "what a website costs in Mexico", href: "/blog/precio-pagina-web-mexico" },
     hours: {
       es: "Colombia (UTC−5) va solo una hora adelante de Ciudad de México (UTC−6) todo el año: trabajamos dentro de tu horario laboral.",
       en: "Colombia (UTC−5) is just one hour ahead of Mexico City (UTC−6) all year: we work within your business day.",
