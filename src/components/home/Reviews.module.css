@@ -43,7 +43,9 @@
 }
 .ring {
   display: flex;
-  align-items: stretch;
+  /* Cada tarjeta mide lo que su reseña: con "stretch" todas tomaban la altura de la más larga
+     y las reseñas cortas quedaban con un hueco enorme. */
+  align-items: center;
   column-gap: 20px;
   width: max-content;
   will-change: transform;
@@ -53,7 +55,7 @@
   position: relative;
   flex: none;
   width: var(--cw);
-  min-height: 300px;
+  min-height: 220px;
   margin: 0;
   display: grid;
   grid-template-rows: auto 1fr auto auto;
@@ -327,7 +329,7 @@
     --cw: min(78vw, 320px);
   }
   .card {
-    min-height: 320px;
+    min-height: 200px;
     padding: 18px;
   }
   .chip {
