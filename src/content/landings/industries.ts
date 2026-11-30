@@ -27,7 +27,7 @@ const RAW: Landing[] = [
     copy: {
       es: base({
         title: "Páginas web para inmobiliarias en Colombia con buscador de propiedades",
-        description: "Portales inmobiliarios: buscador por ciudad, estrato y precio, fichas que Google indexa y contacto por WhatsApp. Casos en Villavicencio y Bucaramanga.",
+        description: "Portales inmobiliarios: buscador por ciudad, estrato y precio, fichas que Google indexa y contacto por WhatsApp. Casos en Villavicencio (Colombia) y Jalisco (México).",
         eyebrow: "industrias · inmobiliario",
         h1: "Páginas web para inmobiliarias que muestran y venden",
         lead: "Una web inmobiliaria debe ayudar a encontrar la propiedad correcta en segundos y convertir esa visita en una llamada o un mensaje. En K&T Code construimos portales con buscador y filtros instantáneos, fichas indexables por propiedad y contacto directo por WhatsApp, como los de Casa Medina y Brambila's Inmobiliaria.",

@@ -53,7 +53,7 @@ For a new development (a tower or a subdivision), a dedicated landing page usual
 
 ## What we learned building real estate sites {#experiencia}
 
-We built the sites for [Casa Medina](/proyectos/casa-medina) in Villavicencio and [Brambila's Inmobiliaria](/proyectos/brambila-inmobiliaria) in Bucaramanga. Both are in Colombia, but the problems are the same in Guadalajara, Miami or Houston.
+We built the sites for [Casa Medina](/proyectos/casa-medina) in Villavicencio and [Brambila's Inmobiliaria](/proyectos/brambila-inmobiliaria) in Jalisco, Mexico. One in Colombia and one in Mexico, and the problems were the same, as they would be in Miami or Houston.
 
 What slows a real estate project down is rarely the code. It's the inventory. Photos arrive through phone chats, unsorted and compressed, and listings are missing square footage or an updated price. Put all your properties in one spreadsheet before kickoff. With that in hand, each of those two projects launched in about 4 weeks.
 

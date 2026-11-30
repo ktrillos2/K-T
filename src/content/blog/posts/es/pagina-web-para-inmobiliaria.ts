@@ -53,7 +53,7 @@ Para un desarrollo nuevo (una torre, un fraccionamiento) una landing por proyect
 
 ## Lo que aprendimos haciendo portales inmobiliarios {#experiencia}
 
-Hicimos los portales de [Casa Medina](/proyectos/casa-medina) en Villavicencio y [Brambila's Inmobiliaria](/proyectos/brambila-inmobiliaria) en Bucaramanga. Los dos son de Colombia, pero los problemas son los mismos en Guadalajara o en Querétaro.
+Hicimos los portales de [Casa Medina](/proyectos/casa-medina) en Villavicencio y [Brambila's Inmobiliaria](/proyectos/brambila-inmobiliaria) en Jalisco, México. Uno en Colombia y otro en México, y los problemas fueron los mismos.
 
 Lo que más retrasa un proyecto inmobiliario no es el código: es el inventario. Las fotos llegan en el chat del celular, sin orden y comprimidas, y las fichas no tienen metros ni precio actualizado. Te recomendamos preparar una hoja con todas las propiedades antes de arrancar. Con eso, los dos proyectos salieron en unas 4 semanas cada uno.
 

@@ -228,9 +228,7 @@
 
 @media (max-width: 980px) {
   .root {
-    right: auto;
-    left: max(14px, env(safe-area-inset-left, 0px));
-    justify-items: start;
+    right: max(14px, env(safe-area-inset-right, 0px));
   }
   .root[data-available="true"] {
     visibility: visible;

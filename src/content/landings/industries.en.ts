@@ -10,7 +10,7 @@ const base = (o: Omit<LandingCopy, "includesTitle" | "forWhoTitle"> & { includes
 export const INDUSTRIES_EN: Record<string, LandingCopy> = {
   "desarrollo-web-inmobiliarias": base({
     title: "Real estate websites in Colombia with a property search",
-    description: "Custom real estate portals: search with filters by city, neighborhood tier, price and type, indexable property pages, fast galleries and WhatsApp contact. Real cases in Villavicencio and Bucaramanga.",
+    description: "Custom real estate portals: search with filters by city, neighborhood tier, price and type, indexable property pages, fast galleries and WhatsApp contact. Real cases in Villavicencio, Colombia and Jalisco, Mexico.",
     eyebrow: "industries · real estate",
     h1: "Real estate websites that show and sell",
     lead: "A real estate website should help people find the right property in seconds and turn that visit into a call or a message. At K&T Code we build portals with instant search and filters, an indexable page per property and direct WhatsApp contact, like those of Casa Medina and Brambila's Inmobiliaria.",

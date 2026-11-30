@@ -174,7 +174,7 @@ const RAW: Project[] = [
     pages: 5, weeks: 4, speed: { before: 54, after: 99 }, lcp: 620,
   },
   {
-    name: "Brambila's Inmobiliaria", slug: "brambila-inmobiliaria", site: "https://www.brambilasinmobiliaria.com", date: "2026-02", sector: "Inmobiliaria", city: "Bucaramanga", country: "Colombia", category: "plataforma",
+    name: "Brambila's Inmobiliaria", slug: "brambila-inmobiliaria", site: "https://www.brambilasinmobiliaria.com", date: "2026-02", sector: "Inmobiliaria", city: "Jalisco", country: "México", category: "plataforma",
     summary: "Plataforma inmobiliaria con gestión de propiedades y fichas que se comparten con vista previa en WhatsApp.",
     built: ["Sistema de gestión de propiedades", "Fichas técnicas generadas automáticamente", "Vista previa instantánea al compartir por WhatsApp", "Filtros que se actualizan sin recargar la página"],
     tags: ["Inmobiliaria", "Fichas dinámicas", "Filtros en vivo"],

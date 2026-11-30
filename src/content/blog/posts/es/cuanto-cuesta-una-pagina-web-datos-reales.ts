@@ -24,7 +24,7 @@ Tabla: Proyectos de K&T Code por tipo (octubre 2025 – noviembre 2026).
 | Plataforma o sistema a medida | 7 | Casa Medina, GMX Gaming, Salón Brahneyker |
 | Landing page | 2 | Aerolínea Santander, Causalidad Dinámica |
 
-Por país, 22 proyectos fueron para empresas de Colombia, 2 de Perú, 1 de México y 1 de Estados Unidos. Casi todos los trabajamos en remoto, con reuniones por videollamada.
+Por país, 21 proyectos fueron para empresas de Colombia, 2 de México, 2 de Perú y 1 de Estados Unidos. Casi todos los trabajamos en remoto, con reuniones por videollamada.
 
 ## ¿Cuánto costó cada tipo de página web? {#precios}
 

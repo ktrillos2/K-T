@@ -24,7 +24,7 @@ Table: K&T Code projects by type (October 2025 – November 2026).
 | Custom platform or system | 7 | Casa Medina, GMX Gaming, Salón Brahneyker |
 | Landing page | 2 | Aerolínea Santander, Causalidad Dinámica |
 
-By country, 22 projects were for companies in Colombia, 2 in Peru, 1 in Mexico and 1 in the United States. We ran almost all of them remotely, over video calls.
+By country, 21 projects were for companies in Colombia, 2 in Mexico, 2 in Peru and 1 in the United States. We ran almost all of them remotely, over video calls.
 
 ## What did each type of website cost? {#precios}
 
