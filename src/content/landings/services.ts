@@ -192,7 +192,7 @@ Con eso armamos la cotización final y el plan de entrega.`,
     plan: "corporativo",
     serviceType: "Desarrollo web a la medida",
     projects: ["cxellence-group", "qvareli", "casa-medina", "gmx-gaming"],
-    posts: ["desarrollo-web-medida-vs-plantillas", "como-crear-una-pagina-web-desde-cero-2026", "como-elegir-empresa-desarrollo-web-colombia"],
+    posts: ["cuanto-cuesta-una-pagina-web-datos-reales", "desarrollo-web-medida-vs-plantillas", "como-elegir-empresa-desarrollo-web-colombia"],
     related: [S("diseno-web-corporativo"), S("software-a-medida"), S("seo-tecnico")],
     copy: {
       es: {

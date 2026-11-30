@@ -4,6 +4,7 @@
  * pasa a tener langs ["es", "en"] (sitemap, hreflang y feed EN se ajustan solos).
  */
 export const EN_META: Record<string, [title: string, description: string, tags: string[]]> = {
+  "cuanto-cuesta-una-pagina-web-datos-reales": ["How Much a Website Costs: Real Data From 26 Projects (2026)", "What 26 real websites cost and how long they took: landing pages, online stores, corporate sites and custom systems, plus what pushed the price up.", ["website cost", "how much does a website cost", "real data", "latin america"]],
   "pagina-web-para-hotel": ["Hotel Website: What It Needs and What It Costs (2026)", "What a hotel website needs: room pages, direct booking, Google free booking links, FTC total-price and ADA reservation rules, and starting prices to budget.", ["hotel website design", "hotel website", "boutique hotel", "united states"]],
   "precio-pagina-web-mexico": ["Website Cost in Mexico: What to Budget (2026)", "What a website costs in Mexico: what drives the price, extra costs like a .mx domain, hosting, OXXO, SPEI and CFDI invoicing, and starting prices in pesos.", ["website cost mexico", "web design mexico", "mexico", "online store"]],
   "pagina-web-para-consultorio-dental": ["Dental Practice Website: What It Needs and What It Costs (2026)", "What a dental practice website needs in the US and Mexico: treatment pages, booking, HIPAA, ADA accessibility, Google and starting prices to budget.", ["dental website design", "dentist website", "dental practice website", "united states"]],

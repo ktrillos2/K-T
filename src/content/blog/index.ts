@@ -7,6 +7,8 @@ import medida from "./posts/desarrollo-web-medida-vs-plantillas";
 import geo from "./posts/geo-vs-seo-diferencias-motores-ia";
 import { fromMarkdown } from "./markdown";
 import { formatCOP } from "@/lib/money";
+import md_cuanto_cuesta_una_pagina_web_datos_reales from "./posts/es/cuanto-cuesta-una-pagina-web-datos-reales";
+import en_cuanto_cuesta_una_pagina_web_datos_reales from "./posts/en/cuanto-cuesta-una-pagina-web-datos-reales";
 import md_pagina_web_para_hotel from "./posts/es/pagina-web-para-hotel";
 import en_pagina_web_para_hotel from "./posts/en/pagina-web-para-hotel";
 import md_precio_pagina_web_mexico from "./posts/es/precio-pagina-web-mexico";
@@ -85,6 +87,7 @@ const BODIES: Record<string, Partial<Record<Lang, PostBody>> & { es: PostBody }>
   "geo-vs-seo-diferencias-motores-ia": geo,
   // Tendencias de búsqueda (es + en), generadas con la skill blog-tendencias.
   "pagina-web-para-hotel": { es: fromMarkdown(md_pagina_web_para_hotel), en: fromMarkdown(en_pagina_web_para_hotel) },
+  "cuanto-cuesta-una-pagina-web-datos-reales": { es: fromMarkdown(md_cuanto_cuesta_una_pagina_web_datos_reales), en: fromMarkdown(en_cuanto_cuesta_una_pagina_web_datos_reales) },
   "precio-pagina-web-mexico": { es: fromMarkdown(md_precio_pagina_web_mexico), en: fromMarkdown(en_precio_pagina_web_mexico) },
   "pagina-web-para-consultorio-dental": { es: fromMarkdown(md_pagina_web_para_consultorio_dental), en: fromMarkdown(en_pagina_web_para_consultorio_dental) },
   "pagina-web-para-inmobiliaria": { es: fromMarkdown(md_pagina_web_para_inmobiliaria), en: fromMarkdown(en_pagina_web_para_inmobiliaria) },
