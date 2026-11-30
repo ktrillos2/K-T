@@ -165,9 +165,64 @@ export const SERVICES: Landing[] = [
         ],
         forWhoTitle: "¿Para quién es el desarrollo web a la medida?",
         forWho: ["Empresas que quieren diferenciarse de su competencia", "Negocios con webs lentas o hechas con plantilla", "Marcas que necesitan funciones que ninguna plantilla resuelve", "Equipos que quieren ser dueños de su tecnología"],
+        body: `## ¿Cuánto cuesta un desarrollo web a la medida en Colombia? {#precios}
+
+En K&T Code un desarrollo web a la medida cuesta desde {{cop:450000}} para una landing page, desde {{cop:2500000}} para un sitio corporativo, desde {{cop:1300000}} para una tienda virtual y desde {{cop:4500000}} para un software o plataforma a la medida. El precio final depende del número de páginas, del catálogo y de las integraciones, y lo confirmamos por escrito antes de empezar.
+
+Tabla: Precios de partida y plazos de entrega de un desarrollo web a la medida en K&T Code (2026).
+| Tipo de proyecto | Desde | Entrega | Para qué sirve |
+|---|---|---|---|
+| Landing page | {{cop:450000}} | 7 a 12 días | Campañas, lanzamientos y recibir mensajes por WhatsApp |
+| Sitio corporativo | {{cop:2500000}} | 15 a 25 días | Presentar la empresa, su portafolio y captar clientes B2B |
+| Tienda virtual | {{cop:1300000}} | 25 a 40 días | Vender en línea con PSE, Nequi y tarjetas |
+| Software o plataforma | {{cop:4500000}} | 4 a 12 semanas, según alcance | Paneles, portales de clientes, reservas, inventario |
+
+**Qué no está incluido:** el dominio, el hosting y las comisiones de la pasarela de pagos se pagan aparte y quedan a tu nombre. El mantenimiento es opcional, desde $180.000 COP al mes. El pago es 50% al iniciar y 50% al entregar.
+
+## ¿Qué cambia el precio de una página web a la medida? {#que-cambia-el-precio}
+
+1. **Número de páginas y secciones:** no es lo mismo una página de aterrizaje que un sitio de ocho páginas con portafolio y blog.
+2. **Catálogo:** una tienda con 20 productos se monta rápido; un catálogo B2B con cientos de referencias necesita filtros, búsqueda y carga masiva.
+3. **Integraciones:** pasarelas de pago, WhatsApp, CRM, facturación electrónica DIAN o un inventario existente.
+4. **Funciones propias:** usuarios con roles, cotizador, agenda, panel administrativo o automatizaciones con IA.
+5. **Idiomas:** un sitio bilingüe duplica textos, rutas y SEO.
+
+## Desarrollo a la medida vs. plantilla vs. freelance {#comparativa}
+
+Tabla: Diferencias entre contratar un desarrollo web a la medida, usar una plantilla o un constructor, y contratar un freelance.
+| | Desarrollo a la medida (estudio) | Plantilla o constructor (Wix, temas de WordPress) | Freelance |
+|---|---|---|---|
+| Diseño | Único, hecho para tu marca | Compartido con miles de sitios | Depende de la persona |
+| Velocidad | Sin plugins ni constructores; carga en menos de un segundo | Suele cargar lento por plugins y código sobrante | Variable |
+| Propiedad del código | 100% tuya | Atada a la plataforma o a licencias | Depende del acuerdo |
+| Funciones especiales | Se programan a tu medida | Limitadas a lo que ofrezcan plugins | Según la experiencia de la persona |
+| Continuidad | Equipo con método, garantías y soporte | La haces tú | Depende de su disponibilidad |
+| Costo inicial | Más alto | Más bajo | Intermedio |
+
+Si solo necesitas presencia rápida y no vas a crecer, una plantilla puede bastar. Si la web es una herramienta de ventas, si necesitas funciones propias o si ya tienes una web lenta, el desarrollo a la medida se paga solo con el tiempo.
+
+## ¿Cuánto tarda un desarrollo web a la medida? {#plazos}
+
+Una landing page toma de 7 a 12 días, un sitio corporativo de 15 a 25 días y una tienda virtual de 25 a 40 días, contados desde que tenemos tus textos e imágenes. Un software a medida toma de 4 a 12 semanas y se entrega por etapas que puedes probar. Durante el desarrollo revisas el avance sobre una versión en línea, no solo en capturas.
+
+## Cómo elegir una empresa de desarrollo web a la medida {#como-elegir}
+
+Antes de contratar, pide estas cinco cosas a cualquier proveedor, incluidos nosotros:
+
+- **Portafolio real con enlaces** a sitios publicados que puedas visitar.
+- **Precio y alcance por escrito:** qué páginas, qué funciones y qué no está incluido.
+- **Propiedad del código, el dominio y las cuentas** a nombre de tu empresa.
+- **Velocidad medible:** pide que te muestren el resultado de PageSpeed de sus proyectos.
+- **Qué pasa después del lanzamiento:** garantía, soporte y costo del mantenimiento.
+
+Ampliamos estos criterios en la guía [cómo elegir una empresa de desarrollo web en Colombia](/blog/como-elegir-empresa-desarrollo-web-colombia). Y si buscas algo más complejo que una página, mira nuestro servicio de [software a medida](/servicios/software-a-medida).`,
         faqs: [
           { q: "¿Qué es el desarrollo web a la medida?", a: "Diseñar y programar un sitio desde cero para un negocio específico, sin plantillas ni constructores visuales, con código propio que queda a nombre del cliente." },
+          { q: "¿Cuánto cuesta un desarrollo web a la medida en Colombia?", a: "En K&T Code parte de $450.000 COP para una landing page, $2.500.000 COP para un sitio corporativo, $1.300.000 COP para una tienda virtual y $4.500.000 COP para un software a medida. El precio final depende de páginas, catálogo e integraciones." },
+          { q: "¿Cuánto tarda en estar lista mi página web?", a: "Una landing page toma de 7 a 12 días, un sitio corporativo de 15 a 25 días y una tienda virtual de 25 a 40 días, contados desde que tenemos tus textos e imágenes. Un software a medida toma de 4 a 12 semanas según el alcance." },
           { q: "¿Es más caro que una plantilla?", a: "Al inicio sí, pero evita licencias, plugins y rediseños, y suele vender más por su velocidad y diseño. Una landing a la medida parte de $450.000 COP." },
+          { q: "¿El código y el dominio quedan a mi nombre?", a: "Sí. El código, el dominio y las cuentas de hosting, analítica y pagos quedan a nombre de tu empresa. No hay licencias ni ataduras con nosotros." },
+          { q: "¿Cómo se paga el proyecto?", a: "50% al iniciar y 50% al entregar. El dominio, el hosting y el mantenimiento opcional se pagan aparte." },
           { q: "¿Trabajan con empresas fuera de Cúcuta?", a: "Sí. Trabajamos en remoto con empresas de toda Colombia, Latinoamérica, España y Estados Unidos." },
         ],
         keywords: ["desarrollo web a la medida", "desarrollo web a medida Colombia", "páginas web a la medida", "diseño web personalizado"],
