@@ -163,7 +163,7 @@ const RAW: Landing[] = [
     plan: "corporativo",
     serviceType: "Desarrollo web para turismo",
     projects: ["aerolinea-santander", "estrella-de-david"],
-    posts: ["landing-page-vs-tienda-virtual", "como-aparecer-en-chatgpt-2026"],
+    posts: ["pagina-web-para-hotel", "landing-page-vs-tienda-virtual"],
     related: ["/servicios/landing-pages", "/servicios/diseno-web-corporativo", I("desarrollo-web-estetica")],
     copy: {
       es: base({
