@@ -50,7 +50,7 @@ export function WhyUs() {
               </div>
               {/* Capa 2: captura real de un proyecto (se descubre al arrastrar) */}
               <div className={cx(styles.layer, styles.ours)}>
-                <img className={styles.shot} src="/shots/ecg-construction-card.jpg" alt={c.oursAlt} width={800} height={500} loading="lazy" decoding="async" />
+                <img className={styles.shot} src="/compare/gmx-gaming.jpg" alt={c.oursAlt} width={1280} height={800} loading="lazy" decoding="async" />
               </div>
               <span className={styles.handle} aria-hidden="true">
                 <i>↔</i>
