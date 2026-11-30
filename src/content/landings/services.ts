@@ -101,8 +101,56 @@ export const SERVICES: Landing[] = [
         ],
         forWhoTitle: "¿Para quién es una tienda virtual?",
         forWho: ["Marcas de moda, hogar, tecnología o alimentos", "Distribuidores y mayoristas con catálogos grandes", "Negocios que hoy venden solo por Instagram o WhatsApp", "Tiendas en plataformas con comisiones que quieren independizarse"],
+        body: `## ¿Cuánto cuesta una tienda virtual a la medida en Colombia? {#precios}
+
+En K&T Code una tienda virtual a la medida cuesta desde {{cop:1300000}}, en un solo pago, y se entrega en 25 a 40 días desde que tenemos tus productos, fotos y textos. El precio incluye el diseño, el catálogo, el carrito, la integración de la pasarela de pagos y el panel para gestionar pedidos. Además de eso, una tienda tiene tres costos que pagas directo y quedan a tu nombre:
+
+Tabla: Costos de tener una tienda virtual a la medida en Colombia (2026).
+| Concepto | Costo estimado | Frecuencia |
+|---|---|---|
+| Desarrollo de la tienda (K&T Code) | Desde {{cop:1300000}} | Pago único |
+| Integración de Wompi, Bold o PayU | Incluida en el desarrollo | Pago único |
+| Dominio .com, .co o .com.co | $60.000 – $120.000 COP | Anual |
+| Hosting en red global | USD 0 – 20 al mes | Mensual |
+| Comisión de la pasarela | Aprox. 2,65% – 2,99% + un valor fijo por transacción | Por venta |
+
+**K&T Code no cobra comisión por tus ventas.** La única comisión por venta es la de la pasarela de pagos. Comparamos las tarifas en [comisiones de Wompi, Mercado Pago y PayU](/blog/wompi-vs-mercado-pago-vs-payu-colombia).
+
+## Tienda a la medida vs. Shopify vs. vender solo por Instagram o WhatsApp {#comparativa}
+
+Tabla: Diferencias entre una tienda virtual a la medida, una tienda en Shopify y vender solo por redes sociales.
+| | Tienda a la medida | Shopify | Solo Instagram o WhatsApp |
+|---|---|---|---|
+| Costo fijo mensual | Solo hosting (USD 0 – 20) | Desde USD 39 hasta USD 399 | Ninguno |
+| Comisión de plataforma por venta | 0% | Entre 0,6% y 2% con pasarela externa, según el plan | 0% |
+| Pagos en línea | PSE, Nequi y tarjetas con confirmación automática | Con pasarelas compatibles | Transferencias que confirmas a mano |
+| Diseño | Propio, hecho para tu marca | Temas compartidos | El de la red social |
+| Datos de tus clientes | 100% tuyos | En los servidores de Shopify | En la red social |
+| Ventas fuera de horario | Sí, 24 horas | Sí, 24 horas | Solo cuando respondes |
+
+Si vendes pocos productos y apenas empiezas, vender por WhatsApp puede bastar. Cuando respondes los mismos mensajes todo el día, pierdes ventas por no contestar a tiempo o pagas una suscripción mensual en dólares, una tienda a la medida suele salir más barata a mediano plazo.
+
+## ¿Qué cambia el precio de una tienda virtual? {#que-cambia-el-precio}
+
+1. **Tamaño del catálogo:** una tienda con 20 productos se monta rápido; un catálogo con cientos de referencias necesita filtros, búsqueda y carga masiva, como el de [Telas Real](/proyectos/telas-real), con más de 850 referencias.
+2. **Variantes:** tallas, colores o presentaciones con precios e inventario distintos.
+3. **Venta mayorista:** listas de precios por cliente, cantidades mínimas y cotizaciones (ver [e-commerce B2B](/industrias/ecommerce-b2b)).
+4. **Envíos:** tarifas por ciudad o integración con transportadoras.
+5. **Integraciones:** facturación electrónica DIAN, inventario existente o CRM.
+
+## ¿Qué necesito para empezar mi tienda? {#que-necesito}
+
+- La lista de productos con nombre, precio y variantes (sirve un Excel).
+- Fotos de los productos, idealmente con fondo limpio.
+- Una cuenta en la pasarela de pagos (Wompi, Bold o PayU) a nombre de tu negocio.
+- Tu logo y los textos de políticas de envío, cambios y devoluciones.
+
+Con eso armamos la cotización final y el plan de entrega.`,
         faqs: [
           { q: "¿Cuánto cuesta una tienda virtual en Colombia?", a: "Con K&T Code parte de $1.300.000 COP, con pasarelas colombianas integradas y sin comisión de plataforma por cada venta. A eso se suman el dominio, el hosting y la comisión de la pasarela." },
+          { q: "¿Cuánto tarda en estar lista una tienda virtual?", a: "Entre 25 y 40 días, contados desde que tenemos los productos, las fotos y los textos. Un catálogo con cientos de referencias o venta mayorista puede tomar más." },
+          { q: "¿Cobran comisión por cada venta?", a: "No. K&T Code no cobra comisión por tus ventas. Solo pagas la comisión de la pasarela de pagos (Wompi, Bold, PayU o Mercado Pago) por cada transacción." },
+          { q: "¿Es mejor una tienda a la medida o Shopify?", a: "Shopify cobra una suscripción mensual en dólares (desde USD 39) y una comisión extra de 0,6% a 2% si usas una pasarela externa. Una tienda a la medida tiene un pago único, sin comisión de plataforma, con diseño propio y los datos de tus clientes a tu nombre." },
           { q: "¿Qué pasarelas de pago integran?", a: "Wompi, Bold, PayU y Mercado Pago, con PSE, Nequi, Daviplata y tarjetas." },
           { q: "¿Puedo administrar los productos yo mismo?", a: "Sí. Recibes un panel para crear productos, cambiar precios, ver pedidos y controlar inventario." },
           { q: "¿Emite factura electrónica?", a: "Podemos conectar la tienda con tu proveedor de facturación electrónica autorizado por la DIAN." },
@@ -282,9 +330,47 @@ Ampliamos estos criterios en la guía [cómo elegir una empresa de desarrollo we
         ],
         forWhoTitle: "¿Para quién es el software a medida?",
         forWho: ["Empresas que viven en Excel y WhatsApp", "Equipos que pagan muchas licencias de SaaS", "Procesos que ningún software genérico resuelve", "Emprendimientos que quieren lanzar su propia plataforma"],
+        body: `## ¿Cuánto cuesta un software a medida en Colombia? {#precios}
+
+En K&T Code un software a medida cuesta desde {{cop:4500000}}. Un panel administrativo o MVP interno suele estar entre $4.500.000 y $9.000.000 COP, un portal B2B entre $9.000.000 y $18.000.000 COP, y una plataforma SaaS completa desde $18.000.000 COP. El precio exacto sale del alcance que definimos contigo antes de empezar.
+
+Tabla: Rangos de precio y tiempo de un software a medida en Colombia (2026).
+| Tipo de proyecto | Rango en COP | Rango en USD | Tiempo estimado |
+|---|---|---|---|
+| Panel administrativo o MVP interno | $4.500.000 – $9.000.000 | $1.200 – $2.300 | 3 a 5 semanas |
+| Portal B2B o sistema para clientes | $9.000.000 – $18.000.000 | $2.300 – $4.500 | 6 a 10 semanas |
+| Plataforma SaaS completa (varias empresas) | $18.000.000 – $45.000.000+ | $4.500 – $11.000+ | 12 a 20 semanas |
+
+Explicamos cada fase del presupuesto en [cuánto cuesta un software a medida en Colombia](/blog/cuanto-cuesta-desarrollar-software-a-medida-colombia).
+
+## ¿Qué cambia el precio de un software a medida? {#que-cambia-el-precio}
+
+1. **Número de módulos:** inventario, pedidos, clientes, facturación y reportes suman trabajo cada uno.
+2. **Usuarios y roles:** no es lo mismo un sistema para una persona que uno con administradores, vendedores y clientes.
+3. **Integraciones:** facturación electrónica DIAN, pasarelas de pago, WhatsApp, CRM o un ERP existente.
+4. **Inteligencia artificial:** agentes que responden, cotizan o registran pedidos conectados a tus datos.
+5. **Migración de datos:** pasar información desde Excel u otro sistema.
+
+## Software a medida vs. SaaS (software por suscripción) {#comparativa}
+
+Tabla: Diferencias entre un software a medida y un software por suscripción (SaaS).
+| | Software a medida | SaaS por suscripción |
+|---|---|---|
+| Costo | Inversión inicial por etapas | Pago mensual por usuario, para siempre |
+| Se adapta a | Tus procesos exactos | Tus procesos se adaptan al software |
+| Propiedad | Código y datos a nombre de tu empresa | La plataforma es del proveedor |
+| Integraciones | Las que necesites | Las que el proveedor ofrezca |
+| Tiempo para empezar | Semanas | Inmediato |
+
+Un SaaS conviene cuando tu proceso es estándar y hay pocos usuarios. Cuando pagas muchas licencias, combinas varias herramientas que no se hablan entre sí o tu proceso no encaja en ninguna, el software a medida se paga solo. Lo comparamos con cifras en [software a medida vs. SaaS](/blog/software-a-medida-vs-saas-comparativa).
+
+## ¿Cómo trabajamos un software a medida? {#por-etapas}
+
+Lo construimos **por etapas**: primero lo indispensable para que tu equipo lo use, después los módulos siguientes. Cada etapa se entrega funcionando para que la pruebes con datos reales antes de pasar a la siguiente. Así el sistema empieza a ayudarte desde las primeras semanas.`,
         faqs: [
           { q: "¿Cuánto cuesta un software a medida en Colombia?", a: "Un panel administrativo o MVP suele estar entre $4.500.000 y $9.000.000 COP; un portal B2B entre $9.000.000 y $18.000.000 COP; una plataforma SaaS completa desde $18.000.000 COP." },
-          { q: "¿Cuánto tarda?", a: "Entre 4 y 12 semanas según el alcance. Trabajamos por etapas, con entregas que puedes probar." },
+          { q: "¿Cuánto tarda?", a: "La mayoría de proyectos toma entre 4 y 12 semanas: un panel administrativo de 3 a 5 semanas y un portal B2B de 6 a 10. Una plataforma SaaS completa puede tomar de 12 a 20 semanas. Trabajamos por etapas, con entregas que puedes probar." },
+          { q: "¿Conviene más un software a medida o un SaaS?", a: "Un SaaS conviene si tu proceso es estándar y tienes pocos usuarios. Si pagas muchas licencias, usas herramientas que no se conectan entre sí o tu proceso no encaja en ningún producto, un software a medida suele salir más barato a mediano plazo y queda a nombre de tu empresa." },
           { q: "¿Integran facturación electrónica DIAN?", a: "Sí, mediante proveedores autorizados, para que las facturas salgan automáticamente con cada venta." },
           { q: "¿Quién es el dueño del código?", a: "Tu empresa: el código fuente, la base de datos y la propiedad intelectual quedan a tu nombre." },
         ],
