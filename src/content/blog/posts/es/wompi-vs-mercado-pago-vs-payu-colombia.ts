@@ -8,13 +8,23 @@ const post: MdPost = {
     "Para ventas 100% colombianas recomendamos Wompi; para cobros internacionales, complementar con otra pasarela. Tarifas revisadas el 9 de noviembre de 2026.",
   ],
   md: `
-La pasarela de pagos afecta directamente tu conversión y tu margen. Una comisión un punto más alta, en miles de ventas, es mucho dinero. Comparamos las tres opciones más usadas en Colombia.
+La pasarela de pagos afecta directamente tu conversión y tu margen. Una comisión un punto más alta, en miles de ventas, es mucho dinero. Empezamos por lo que más se pregunta, cuánto cobra Wompi, y luego lo comparamos con Mercado Pago y PayU.
 
-## Cómo pagan los colombianos en línea {#contexto}
+## Cuánto cobra Wompi de comisión en 2026 {#comision-wompi}
 
-PSE y las transferencias móviles (Nequi, Daviplata) están entre los medios favoritos, junto con las tarjetas. Tu pasarela debe ofrecer el botón PSE con verificación automática del pago para no perder ventas.
+Wompi, la pasarela de Bancolombia, publica una comisión de **2,65% + $700 COP + IVA por cada transacción exitosa** en su plan avanzado. No cobra por los pagos rechazados y abona el dinero automáticamente a cuentas Bancolombia.
 
-## Comisiones y métodos de pago {#comparativa}
+Tabla: Cuánto cobra Wompi según el valor de la venta (2,65% + $700 COP, más IVA del 19% sobre la comisión).
+| Venta | Comisión Wompi | Con IVA | Recibes aprox. |
+|---|---|---|---|
+| $50.000 | $2.025 | $2.410 | $47.590 |
+| $100.000 | $3.350 | $3.987 | $96.013 |
+| $200.000 | $6.000 | $7.140 | $192.860 |
+| $500.000 | $13.950 | $16.601 | $483.399 |
+
+*Antes de retenciones tributarias. Tarifas publicadas por Wompi, revisadas el 9 de noviembre de 2026.*
+
+## Comisiones de Wompi, Mercado Pago y PayU {#comparativa}
 
 Tabla: Comparativa de pasarelas en Colombia (tarifas publicadas, revisadas el 9 de noviembre de 2026; no incluyen IVA).
 | Pasarela | Comisión estándar | Métodos principales | Abono de fondos |
@@ -28,6 +38,10 @@ Estas cifras salen de las páginas oficiales enlazadas al final y pueden cambiar
 :::
 
 ::cta Cotizar mi tienda con pagos en línea | Hola K&T Code, leí la guía de Wompi, Mercado Pago y PayU y quiero cotizar una tienda con pagos en línea. | tiendas-virtuales
+
+## Cómo pagan los colombianos en línea {#contexto}
+
+PSE y las transferencias móviles (Nequi, Daviplata) están entre los medios favoritos, junto con las tarjetas. Tu pasarela debe ofrecer el botón PSE con verificación automática del pago para no perder ventas.
 
 ## Retenciones tributarias {#impuestos}
 
@@ -54,6 +68,7 @@ Tabla: Costo estimado sobre una venta de $200.000 COP, con IVA del 19% sobre la 
 Un ejemplo real: [KAILAB](/proyectos/kailab) es una tienda virtual bilingüe que construimos con catálogo por categorías y pagos con Wompi. En una tienda a la medida puedes tener más de una pasarela a la vez y dejar que el cliente elija. Mira [cuánto cuesta una tienda virtual en Colombia](/blog/cuanto-cuesta-una-tienda-virtual-en-colombia-2026).
 `,
   faq: [
+    { q: "¿Cuánto cobra Wompi de comisión?", a: "Wompi publica 2,65% + $700 COP + IVA por cada transacción exitosa en su plan avanzado. En una venta de $100.000 la comisión con IVA es de unos $3.987 y recibes cerca de $96.013, antes de retenciones." },
     { q: "¿Cuál es la mejor pasarela para tiendas virtuales en Colombia?", a: "Para ventas nacionales, Wompi es de las más convenientes por el botón Bancolombia, Nequi y PSE y su comisión publicada de 2,65% + $700 COP + IVA. Bold y Mercado Pago destacan por lo fácil que es empezar." },
     { q: "¿Cuánto tardan en llegar las ventas a mi cuenta?", a: "Wompi abona automáticamente a cuentas Bancolombia; Mercado Pago deja el dinero disponible en tu cuenta de inmediato y lo transfiere a bancos en 24 a 48 horas." },
   ],

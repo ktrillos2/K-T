@@ -163,8 +163,12 @@ This case describes our development collaboration on the event platform; it does
 };
 
 const copy = (c: CityData): LandingCopy => ({
-  title: `Diseño y desarrollo de páginas web en ${c.name}`,
-  description: `Páginas web, tiendas virtuales y software a la medida para empresas de ${c.name}, ${c.region}. Diseño único, carga en menos de un segundo y SEO local. Landing desde $450.000 COP.`,
+  // Cúcuta es la sede: título y descripción con precio, plazo y "agencia local" para ganar el clic
+  // (Search Console, nov 2026: posición 1-2 en "paginas web en cucuta" con 0 clics).
+  title: c.slug === "cucuta" ? "Páginas Web en Cúcuta desde $450.000 | Agencia Local" : `Diseño y desarrollo de páginas web en ${c.name}`,
+  description: c.slug === "cucuta"
+    ? "Agencia de páginas web con sede en Cúcuta: landing desde $450.000 COP lista en 7 a 12 días, tiendas virtuales y software a la medida. Reunión presencial o virtual."
+    : `Páginas web, tiendas virtuales y software a la medida para empresas de ${c.name}, ${c.region}. Diseño único, carga en menos de un segundo y SEO local. Landing desde $450.000 COP.`,
   eyebrow: `desarrollo web · ${c.name.toLowerCase()}, ${c.region.toLowerCase()}`,
   h1: `Desarrollo de páginas web en ${c.name}`,
   lead: c.intro,

@@ -55,7 +55,7 @@ const ES_ONLY: Seed[] = [
   ["que-es-un-dominio-web-como-elegir", "desarrollo-web", "2026-08-01", 5, "Qué es un Dominio Web y Cómo Elegir el Mejor para tu Negocio", "Qué es un dominio, cómo elegir el nombre y la extensión (.com, .co, .com.co), cuánto cuesta en Colombia y errores comunes.", ["dominio", ".co", ".com"], true],
   ["software-a-medida-vs-saas-comparativa", "software", "2026-07-29", 5, "Software a Medida vs. SaaS: Costos, Ventajas y Cuándo Elegir Cada Uno", "Comparamos suscripciones SaaS y software propio en costo a largo plazo, propiedad, personalización y el punto en que conviene construir.", ["SaaS", "software a medida", "costos"], true],
   ["cuanto-cuesta-una-tienda-virtual-en-colombia-2026", "precios", "2026-07-25", 7, "¿Cuánto Cuesta una Tienda Virtual en Colombia en 2026? Guía de Costos", "Costos reales de una tienda virtual en Colombia: desarrollo, dominio, comisiones de Wompi y Bold, requisitos DIAN y comparación con Shopify.", ["tienda virtual", "precios", "comisiones"], true],
-  ["wompi-vs-mercado-pago-vs-payu-colombia", "ecommerce", "2026-07-20", 6, "Wompi vs. Mercado Pago vs. PayU (2026): Comisiones y Cuál Conviene en Colombia", "Comparamos comisiones, medios de pago (PSE, Nequi, tarjetas), tiempos de abono y retenciones de Wompi, Mercado Pago y PayU para que elijas sin errores.", ["Wompi", "Mercado Pago", "PayU"], true],
+  ["wompi-vs-mercado-pago-vs-payu-colombia", "ecommerce", "2026-07-20", 6, "Comisiones de Wompi 2026: Tarifas vs. Mercado Pago y PayU", "Cuánto cobra Wompi de comisión en 2026 (2,65% + $700 + IVA), cuánto recibes por venta y cómo se compara con Mercado Pago y PayU en PSE, Nequi y tarjetas.", ["Wompi", "comisiones Wompi", "Mercado Pago", "PayU"], true],
   ["shopify-vs-wix-comparativa-ecommerce", "comparativas", "2026-07-14", 5, "Shopify vs. Wix: ¿Cuál es Mejor para Vender Online en 2026?", "Shopify frente a Wix para vender en línea: checkout, inventario, escalabilidad, pasarelas en Colombia y cuándo conviene una tienda a medida.", ["Shopify", "Wix", "vender online"], true],
   ["cuanto-cuesta-mantenimiento-pagina-web-colombia", "precios", "2026-07-12", 5, "¿Cuánto Cuesta el Mantenimiento de una Página Web en Colombia?", "Precios de planes de mantenimiento web en Colombia, qué debe incluir un buen soporte y qué pasa si no mantienes tu sitio.", ["mantenimiento web", "soporte", "precios"], true],
   ["como-crear-una-tienda-online-desde-cero", "ecommerce", "2026-07-09", 7, "Cómo Crear una Tienda Online Desde Cero: Guía Completa de E-commerce", "Los cinco pasos para lanzar una tienda online en Colombia: catálogo, pasarelas, envíos, checkout y tráfico, con requisitos y documentos.", ["tienda online", "e-commerce", "paso a paso"], true],
@@ -72,7 +72,7 @@ const ES_ONLY: Seed[] = [
  */
 const REFRESHED: Record<string, string> = {
   "como-aparecer-en-chatgpt-2026": "2026-11-14",
-  "wompi-vs-mercado-pago-vs-payu-colombia": "2026-11-09",
+  "wompi-vs-mercado-pago-vs-payu-colombia": "2026-11-30",
   "cuanto-cuesta-administrar-facebook-ads-colombia": "2026-11-09",
   "nextjs-vs-react": "2026-11-09",
   "mejores-herramientas-ia-crear-paginas-web-2026": "2026-11-09",
