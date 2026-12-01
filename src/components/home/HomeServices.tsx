@@ -53,20 +53,19 @@ export function HomeServices() {
           })}
         </Reveal>
         <AdsBanner inset />
-        <p className={styles.pricesLink}>
-          <TLink href="/precios">
-            {s.pricesLink} <span aria-hidden="true">→</span>
-          </TLink>
-        </p>
-        <p className={styles.pricesLink}>
-          <TLink href="/desarrollo-web-cucuta" raw>
-            {lang === "es" ? "Diseño y desarrollo web en Cúcuta: atención local, planes y un caso de la región" : "Web design and development in Cúcuta: local service, plans and a regional project"}
-          </TLink>
-        </p>
+        {/* Una sola fila: el botón principal y dos enlaces secundarios cortos. */}
         <Reveal className={styles.more}>
           <TLink href="/servicios" className="btn btn--ghost" data-stick>
             {s.all} <span className="arr">→</span>
           </TLink>
+          <nav className={styles.links} aria-label={lang === "es" ? "Más sobre precios y atención local" : "More on pricing and local service"}>
+            <TLink href="/precios">
+              {s.pricesLink} <span aria-hidden="true">→</span>
+            </TLink>
+            <TLink href="/desarrollo-web-cucuta" raw>
+              {lang === "es" ? "Páginas web en Cúcuta" : "Websites in Cúcuta"} <span aria-hidden="true">→</span>
+            </TLink>
+          </nav>
         </Reveal>
       </div>
     </section>
