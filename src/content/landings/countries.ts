@@ -111,6 +111,34 @@ const COUNTRIES: CountryData[] = [
       en: "We work with companies in Lima, Arequipa, Trujillo, Cusco and the whole country over video calls, with staged deliveries. We integrate the payment methods your Peruvian customers use, such as Yape, Plin and cards through Niubiz or Culqi, and optimize your site to rank on Google Peru and in AI search.",
     },
   },
+  {
+    slug: "ecuador",
+    code: "EC",
+    name: { es: "Ecuador", en: "Ecuador" },
+    lat: -0.1807,
+    lng: -78.4678,
+    color: "yellow",
+    projects: [],
+    posts: ["precio-pagina-web-ecuador", "cuanto-cuesta-una-pagina-web-latinoamerica", "como-vender-por-whatsapp-business"],
+    payments: { es: "Payphone, Datafast y transferencias bancarias", en: "Payphone, Datafast and bank transfers" },
+    guideEn: { label: "what a website costs in Ecuador", href: "/blog/precio-pagina-web-ecuador" },
+    hours: {
+      es: "Ecuador continental y Colombia tienen la misma hora todo el año (UTC−5, sin horario de verano); Galápagos va una hora atrás. Las reuniones caen dentro de tu jornada laboral.",
+      en: "Mainland Ecuador and Colombia share the same time all year (UTC−5, no daylight saving time); the Galápagos are one hour behind. Meetings fall within your normal business day.",
+    },
+    sectors: {
+      es: ["Comercio electrónico", "Turismo y hotelería", "Exportadoras y agroindustria", "Servicios profesionales", "Inmobiliarias", "Salud y consultorios"],
+      en: ["E-commerce", "Tourism and hospitality", "Exporters and agribusiness", "Professional services", "Real estate", "Health clinics"],
+    },
+    intro: {
+      es: "K&T Code diseña y desarrolla páginas web, tiendas virtuales y software a la medida para empresas de Ecuador, en remoto desde Colombia. Como Ecuador usa el dólar, cotizamos en USD sin conversiones raras, con diseño único, carga en menos de un segundo y el código a tu nombre.",
+      en: "K&T Code designs and builds custom websites, online stores and software for companies in Ecuador, remotely from Colombia. Since Ecuador uses the US dollar, we quote in USD with no currency surprises, plus a unique design, sub-second load times and the code in your name.",
+    },
+    local: {
+      es: "Trabajamos con negocios de Quito, Guayaquil, Cuenca, Manta y el resto del país por videollamada, con entregas por etapas. Integramos cobros con Payphone o Datafast, dejamos lista la tienda para conectarse con tu facturación electrónica del SRI y optimizamos el sitio para aparecer en Google Ecuador y en los buscadores con IA.",
+      en: "We work with businesses in Quito, Guayaquil, Cuenca, Manta and the rest of the country over video calls, with staged deliveries. We integrate payments through Payphone or Datafast, prepare your store to connect with your SRI electronic invoicing and optimize the site to rank on Google Ecuador and in AI search.",
+    },
+  },
 ];
 
 const table = (c: CountryData, lang: "es" | "en") =>
