@@ -1,26 +1,18 @@
 import { NextResponse } from "next/server";
+import { exigirAdmin } from "@/lib/adminAuth";
 import { revalidatePath, revalidateTag } from "next/cache";
 import { getAdminReviews, mutateSanity } from "@/lib/sanity";
 import { testimonialRating } from "@/content/testimonials";
 
 export const runtime = "nodejs";
 
-function isAuthorized(req: Request): boolean {
-  const adminPin = process.env.ADMIN_PIN || "kyt2026";
-  const pinHeader = req.headers.get("x-admin-pin");
-  const url = new URL(req.url);
-  const pinQuery = url.searchParams.get("pin");
-  return (pinHeader === adminPin || pinQuery === adminPin);
-}
-
 /**
  * GET /api/admin/reviews
  * Lista todas las reseñas registradas en Sanity (pendientes, aprobadas y rechazadas).
  */
 export async function GET(req: Request) {
-  if (!isAuthorized(req)) {
-    return NextResponse.json({ ok: false, error: "unauthorized" }, { status: 401 });
-  }
+  const negado = exigirAdmin(req);
+  if (negado) return negado;
 
   try {
     const reviews = await getAdminReviews();
@@ -37,9 +29,8 @@ export async function GET(req: Request) {
  * Crea una nueva reseña directamente en Sanity.
  */
 export async function POST(req: Request) {
-  if (!isAuthorized(req)) {
-    return NextResponse.json({ ok: false, error: "unauthorized" }, { status: 401 });
-  }
+  const negado = exigirAdmin(req);
+  if (negado) return negado;
 
   try {
     const body = await req.json();
@@ -99,9 +90,8 @@ export async function POST(req: Request) {
  * Modifica estado o contenido de una reseña en Sanity.
  */
 export async function PATCH(req: Request) {
-  if (!isAuthorized(req)) {
-    return NextResponse.json({ ok: false, error: "unauthorized" }, { status: 401 });
-  }
+  const negado = exigirAdmin(req);
+  if (negado) return negado;
 
   try {
     const body = await req.json();
@@ -174,9 +164,8 @@ export async function PATCH(req: Request) {
  * Elimina una reseña en Sanity.
  */
 export async function DELETE(req: Request) {
-  if (!isAuthorized(req)) {
-    return NextResponse.json({ ok: false, error: "unauthorized" }, { status: 401 });
-  }
+  const negado = exigirAdmin(req);
+  if (negado) return negado;
 
   try {
     const url = new URL(req.url);

@@ -1,15 +1,8 @@
 import { NextResponse } from "next/server";
+import { exigirAdmin } from "@/lib/adminAuth";
 import { uploadImageToSanity, sanityImageUrl } from "@/lib/sanity";
 
 export const runtime = "nodejs";
-
-function isAuthorized(req: Request): boolean {
-  const adminPin = process.env.ADMIN_PIN || "kyt2026";
-  const pinHeader = req.headers.get("x-admin-pin");
-  const url = new URL(req.url);
-  const pinQuery = url.searchParams.get("pin");
-  return (pinHeader === adminPin || pinQuery === adminPin);
-}
 
 /**
  * POST /api/admin/upload
@@ -17,9 +10,8 @@ function isAuthorized(req: Request): boolean {
  * Retorna el ID del activo y la URL optimizada en el CDN de Sanity.
  */
 export async function POST(req: Request) {
-  if (!isAuthorized(req)) {
-    return NextResponse.json({ ok: false, error: "unauthorized" }, { status: 401 });
-  }
+  const negado = exigirAdmin(req);
+  if (negado) return negado;
 
   try {
     const formData = await req.formData();
