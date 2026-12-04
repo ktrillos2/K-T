@@ -1,7 +1,7 @@
 import type { Lang } from "@/i18n/config";
 import type { BlogCategory, PostCard, PostMeta } from "./types";
 import { EN_META } from "./meta.en";
-import { planById } from "@/lib/pricing";
+import { ADS_PRICE, planById } from "@/lib/pricing";
 
 /** Precio de partida en pesos ("$450.000"), tomado de pricing.ts para que el título no quede desactualizado. */
 const cop = (id: Parameters<typeof planById>[0]) => `$${planById(id).from.toLocaleString("es-CO")}`;
@@ -31,7 +31,8 @@ const ES_ONLY: Seed[] = [
   ["precio-pagina-web-ecuador", "precios", "2026-11-08", 6, "Precio de una Página Web en Ecuador: Cuánto Cuesta (2026)", "Cuánto cuesta una página web en Ecuador: qué define el precio, costos extra como dominio, hosting y factura electrónica SRI, y valores de partida en dólares.", ["precio página web ecuador", "cotización", "Ecuador", "tienda virtual"], true],
   ["pagina-web-para-restaurante-mexico", "desarrollo-web", "2026-11-02", 6, "Página Web para Restaurante en México: Menú y Precios (2026)", "Qué debe tener la página web de un restaurante en México: menú digital, WhatsApp, Google y opciones de landing o tienda con precios de partida.", ["página web para restaurante", "menú digital", "México", "landing page"], true],
   ["precio-pagina-web-chile", "precios", "2026-11-01", 6, "Precio de una Página Web en Chile: Cuánto Presupuestar (2026)", "Qué define el precio de una página web en Chile, costos extra como dominio, hosting y Webpay, y valores de partida en pesos chilenos para cotizar.", ["precio página web chile", "cotización", "Chile", "tienda virtual"], true],
-  ["cuanto-cuesta-administrar-facebook-ads-colombia", "precios", "2026-10-26", 6, "¿Cuánto Cuesta Administrar Facebook e Instagram Ads en 2026?", "Los dos costos de la publicidad en Meta (administración y pauta), qué debe incluir un buen servicio, cuánto invertir y cómo medir si funciona.", ["Facebook Ads", "Meta Ads", "administración de Ads", "publicidad"], true],
+  // Search Console (4 nov-1 dic 2026): 377 impresiones, CTR 0,27 % y posición 7; la búsqueda principal es «precio gestión en facebook ads».
+  ["cuanto-cuesta-administrar-facebook-ads-colombia", "precios", "2026-10-26", 6, `Precio de Gestión de Facebook Ads (2026): Desde $${ADS_PRICE.cop.toLocaleString("es-CO")} al Mes`, `La gestión de Facebook e Instagram Ads en K&T Code cuesta desde $${ADS_PRICE.cop.toLocaleString("es-CO")} COP al mes, sin permanencia. Qué incluye, cuánto invertir en pauta y cómo medir.`, ["Facebook Ads", "Meta Ads", "administración de Ads", "publicidad"], true],
   ["que-es-el-remarketing-y-como-funciona", "estrategia", "2026-10-24", 5, "¿Qué es el Remarketing y Cómo Funciona? Ejemplos (2026)", "Qué es el remarketing (retargeting), cómo funciona con el píxel de Meta y Google, tipos de públicos, ejemplos de anuncios y buenas prácticas.", ["remarketing", "retargeting", "Meta Ads", "Google Ads"], true],
   ["cuanto-cuesta-una-tienda-online-argentina", "ecommerce", "2026-10-26", 7, "¿Cuánto Cuesta una Tienda Online en Argentina? (2026)", "Los 4 costos de una tienda online en Argentina, cómo comparar Tiendanube, Shopify y desarrollo a medida, y cómo cobrar con Mercado Pago y cuotas.", ["tienda online argentina", "cuánto cuesta una tienda online", "tiendanube", "shopify", "mercado pago"], true],
   ["pagina-web-pequeno-negocio-estados-unidos", "precios", "2026-10-25", 7, "Página Web para Pequeño Negocio en EE. UU.: Costos y Opciones", "Constructor, freelancer, agencia o estudio nearshore: qué define el precio de una web para un negocio en EE. UU. y qué preguntar antes de contratar.", ["página web para negocio", "web design for small business", "nearshore", "estados unidos"], true],
@@ -78,7 +79,7 @@ const ES_ONLY: Seed[] = [
 const REFRESHED: Record<string, string> = {
   "como-aparecer-en-chatgpt-2026": "2026-11-14",
   "wompi-vs-mercado-pago-vs-payu-colombia": "2026-11-30",
-  "cuanto-cuesta-administrar-facebook-ads-colombia": "2026-11-09",
+  "cuanto-cuesta-administrar-facebook-ads-colombia": "2026-12-04",
   "nextjs-vs-react": "2026-11-09",
   "mejores-herramientas-ia-crear-paginas-web-2026": "2026-11-09",
   "wix-vs-wordpress-diferencias-precios": "2026-11-09",

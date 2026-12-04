@@ -10,6 +10,12 @@ const post: MdPost = {
   md: `
 Si te preguntas **cuánto cuesta administrar Facebook Ads** (o Meta Ads, que incluye Instagram), lo primero es separar dos cosas que muchos mezclan: lo que cobra quien maneja tus campañas y lo que inviertes en publicidad. Aquí te explicamos cada parte, qué debe incluir el servicio y cómo saber si está funcionando.
 
+## ¿Cuál es el precio de la gestión de Facebook Ads? {#precio-gestion}
+
+En K&T Code la gestión de Facebook e Instagram Ads cuesta desde {{cop:450000,usd:200}} al mes, **sin permanencia**. Ese valor cubre la estrategia, los anuncios, los públicos, el remarketing y un reporte mensual. La pauta va aparte: la pagas directo a Meta con tu tarjeta y tú decides cuánto invertir.
+
+Es lo primero que nos preguntan en la llamada inicial, casi siempre con la duda de si la publicidad ya viene incluida. No viene incluida, y por eso conviene separar los dos costos.
+
 ## Los dos costos de la publicidad en Meta {#costos}
 
 1. **Administración (honorarios):** el pago mensual a la persona o agencia que crea la estrategia, los anuncios, los públicos y los reportes.

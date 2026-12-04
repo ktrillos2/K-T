@@ -140,6 +140,12 @@ Table: Web development plans for companies in ${c.name} (2026).
 ${c.slug === "cucuta" ? `
 These are starting prices. We confirm scope, integrations and delivery in the quote. Website timelines start once we have your copy and brand assets; custom software is planned by milestones. See [plans and inclusions](/precios) or tell us what your business needs through the contact form.
 
+## Which company builds custom software in Cúcuta? {#software-cucuta}
+
+K&T Code is a software development company based in Cúcuta. Besides websites, we build custom software: admin dashboards, client portals, platforms with registrations and payments, and automations. It starts at 4,500,000 COP, is delivered in stages over 4 to 12 weeks, and the code is in your company's name.
+
+See our [custom software](/en/servicios/software-a-medida) service.
+
 ## A project in Cúcuta: XIX Robotics Olympiad {#local-project}
 
 We built the [XIX Robotics Olympiad platform](/proyectos/olimpiadas-robotica-up), an event of the Mechatronics Engineering Program at Universidad de Pamplona, in collaboration with engineer Jeisson Martínez. It includes user accounts with email verification, online team pre-registration and payment receipt upload, nine categories with their rules, stage-based fees and the event calendar, plus a history of previous editions and sponsors.
@@ -198,6 +204,12 @@ Tabla: Planes de desarrollo web para empresas de ${c.name} (2026).
 | Software a medida | $4.500.000 COP | 4 a 12 semanas | Paneles, plataformas y automatización |
 ${c.slug === "cucuta" ? `
 Son precios de partida. Confirmamos el alcance, las integraciones y la entrega en la cotización. Los plazos de las páginas web empiezan cuando tenemos los textos y el material de tu marca; el software se planea por etapas. Revisa los [planes y lo que incluyen](/precios) o cuéntanos qué necesita tu negocio en el formulario de contacto.
+
+## ¿Qué empresa hace desarrollo de software en Cúcuta? {#software-cucuta}
+
+K&T Code es una empresa de desarrollo de software con sede en Cúcuta. Además de páginas web, hacemos software a la medida: paneles administrativos, portales para clientes, plataformas con inscripciones y pagos, y automatizaciones. Parte de $4.500.000 COP, se entrega por etapas en 4 a 12 semanas y el código queda a nombre de tu empresa.
+
+Mira el servicio de [software a medida](/servicios/software-a-medida) o la guía [software a medida en Cúcuta: precios y cómo elegir proveedor](/blog/mejores-agencias-software-a-medida-cucuta-2026).
 
 ## Un proyecto en Cúcuta: XIX Olimpiadas de Robótica {#caso-local}
 

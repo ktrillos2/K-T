@@ -2,6 +2,18 @@
 
 Lo más nuevo arriba. Formato: fecha · mejora · archivos · cómo se verificó · resultado (antes → después si hay medición).
 
+## 2026-12-04 · Precio de la gestión de Facebook Ads y software en Cúcuta (Search Console)
+
+- Search Console (4 nov–1 dic 2026, todo el sitio): 60 clics, 11.608 impresiones, CTR 0,52 %, posición media 11,7.
+- Qué (SEO + AEO): `/blog/cuanto-cuesta-administrar-facebook-ads-colombia` con título «Precio de Gestión de Facebook Ads (2026): Desde $450.000 al Mes» (sale de `ADS_PRICE`), descripción con el precio y «sin permanencia», y un H2 nuevo al inicio, «¿Cuál es el precio de la gestión de Facebook Ads?», con la respuesta directa en 49 palabras (precio con `{{cop:450000,usd:200}}`, qué incluye, pauta aparte). Fecha de actualización 2026-12-04.
+  - Dato: 377 impresiones, CTR 0,27 % y posición 7,0; la búsqueda principal es «precio gestión en facebook ads» (70 impresiones, posición 7, 0 clics) y el artículo no decía «precio» ni «gestión» en el título ni respondía arriba.
+  - Nota: `{{cop:…}}` no funciona dentro de `**negrita**` (el `Inline` no lo procesa ahí); el marcador va fuera de la negrita.
+- Qué (AEO + GEO): `/desarrollo-web-cucuta` con un H2 «¿Qué empresa hace desarrollo de software en Cúcuta?» y respuesta directa (sede en Cúcuta, tipos de software, desde $4.500.000 COP, 4 a 12 semanas, código a nombre del cliente) con enlaces a `/servicios/software-a-medida` y a la guía de software a medida en Cúcuta. Igual en la copia en inglés.
+  - Dato: «agencia / proveedor / empresa / compañía de desarrollo de software en cucuta» suman unas 60 impresiones en posiciones 11–47 con 0 clics, y la página no tenía ningún encabezado sobre software.
+- Archivos: `src/content/blog/meta.ts`, `src/content/blog/posts/es/cuanto-cuesta-administrar-facebook-ads-colombia.ts`, `src/content/landings/cities.ts`.
+- Verificación: `pnpm typecheck` y `pnpm build` limpios; servidor local con 200 en las dos páginas y en los enlaces nuevos; capturas en 1440 y 390 px antes y después, sin scroll horizontal; el precio se ve como «$450.000 COP» (sin el marcador); en consola solo el recurso externo que bloquea el entorno de pruebas (igual que antes del cambio).
+- Revisar en enero: CTR del artículo de Facebook Ads y posición de las búsquedas de software en Cúcuta.
+
 ## 2026-11-19 · Encabezados y títulos para búsquedas de clientes (revisión con Sitechecker)
 
 - Qué: H1 con palabras clave en /precios, /nosotros, /proyectos y /blog (el titular grande se ve igual como párrafo); títulos de /precios, /nosotros y /proyectos (antes 18–20 caracteres); subtítulos genéricos reescritos («¿Por qué elegir K&T Code para tu página web?», «Reseñas de clientes de K&T Code», «Cotiza tu página web o tu publicidad», preguntas propias por servicio como «¿Qué incluye una landing page?»); página de pauta con «publicidad en Facebook, Instagram y Google» en H1 y título; nombres de servicios, proyectos y artículos como encabezados en sus listados; títulos del pie como párrafos; «▸ { … }» fuera de los H3 de preguntas frecuentes; espacio en «Etapa 1 Entendemos…».

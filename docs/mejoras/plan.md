@@ -30,12 +30,16 @@ Base: auditoría del 14 nov 2026 (`docs/seo/kytcode.lat-audit/`, 74/100) y Searc
 ### Media
 
 6. **Bogotá y Medellín** se parecen en un 58 %: diferenciar con datos propios de cada ciudad (sectores, proyectos, preguntas locales).
-7. **/desarrollo-web-cucuta:** «Diseño» en el título, sección de proyectos de Cúcuta y preguntas locales.
+7. ✅ 2026-12-04 · **/desarrollo-web-cucuta:** título con precio (2026-11-30), caso local (Olimpiadas de Robótica), preguntas locales y H2 «¿Qué empresa hace desarrollo de software en Cúcuta?». Falta: medir en enero «diseño de paginas web en cucuta» (posición 10).
 8. **Imagen OG propia por artículo** con `next/og` (título + marca), para que se vea bien al compartir en WhatsApp y redes.
 9. **Rendimiento del inicio:** reducir CSS/JS inline (~540 KB de HTML) y cargar la demo, el juego y el carrusel solo al acercarse. Medir antes y después.
 10. **Cabecera Content-Security-Policy** en modo `Report-Only` primero; revisar que GA4, el píxel de Meta y Sanity sigan funcionando.
 11. **Política de privacidad completa** (Ley 1581 de 2012): datos que se recogen, para qué, derechos y contacto. Sin inventar razón social ni NIT (dejar marcador para el dueño).
 12. **H2 en forma de pregunta** con la respuesta en la primera frase en las páginas de servicio (mejor para Google y buscadores con IA).
+
+18. ✅ 2026-12-04 · **Artículo de administración de Facebook Ads:** título y descripción con «precio de gestión» y respuesta directa arriba (377 impresiones, CTR 0,27 %). Revisar el CTR en enero.
+19. **Redirecciones de /en/blog retiradas:** las URL en inglés de artículos solo en español redirigen al índice `/en/blog`, pero Google las sigue mostrando para búsquedas en español (p. ej. `/en/blog/mejores-agencias-software-a-medida-cucuta-2026`, 22 impresiones por «agencia de desarrollo de software en cucuta», posición 16). Evaluar redirigir cada una al artículo en español (`/blog/<slug>`, evitando saltos encadenados con LEGACY) en vez del índice.
+20. **Software a medida en Colombia** (`/blog/cuanto-cuesta-desarrollar-software-a-medida-colombia`, 472 impresiones, posición 6, CTR 1,3 %): H2 en pregunta «¿Cuánto cuesta un software a medida en Colombia?» con respuesta directa arriba («cuánto cuesta un software a la medida», 20 impresiones, posición 6,5).
 
 ### Baja
 
