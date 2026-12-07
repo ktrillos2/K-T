@@ -4,7 +4,8 @@ import { useEffect } from "react";
 import Script from "next/script";
 import { trackEvent, WHATSAPP_LINK_SELECTOR } from "@/lib/analytics";
 
-const GA_ID = process.env.NEXT_PUBLIC_GA_ID;
+/** Google Analytics 4 (propiedad kytcode.lat, cuenta K&T CODE). NEXT_PUBLIC_GA_ID en Vercel lo puede reemplazar. */
+const GA_ID = process.env.NEXT_PUBLIC_GA_ID || "G-YH1B8TVGWE";
 /** Píxel de Meta: se activa al definir NEXT_PUBLIC_META_PIXEL_ID en Vercel (solo dígitos). */
 const PIXEL_ID = /^\d{5,20}$/.test(process.env.NEXT_PUBLIC_META_PIXEL_ID ?? "") ? process.env.NEXT_PUBLIC_META_PIXEL_ID : undefined;
 
