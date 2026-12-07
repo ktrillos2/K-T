@@ -4,11 +4,8 @@ import { useEffect } from "react";
 import Script from "next/script";
 import { trackEvent, WHATSAPP_LINK_SELECTOR } from "@/lib/analytics";
 
-/** Google Analytics 4: propiedad kytcode.lat de la cuenta K&T CODE (contactoktweb). Siempre activa. */
-const GA_MAIN_ID = "G-YH1B8TVGWE";
-/** ID anterior definido en Vercel (NEXT_PUBLIC_GA_ID): se sigue enviando en paralelo para no cortar su historial. */
-const GA_EXTRA_ID = /^G-[A-Z0-9]{6,12}$/.test(process.env.NEXT_PUBLIC_GA_ID ?? "") && process.env.NEXT_PUBLIC_GA_ID !== GA_MAIN_ID ? process.env.NEXT_PUBLIC_GA_ID : undefined;
-const GA_ID = GA_MAIN_ID;
+/** Google Analytics 4: propiedad kytcode.lat de la cuenta K&T CODE (contactoktweb). Fijo a propósito: NEXT_PUBLIC_GA_ID de Vercel ya no se usa. */
+const GA_ID = "G-YH1B8TVGWE";
 /** Píxel de Meta: se activa al definir NEXT_PUBLIC_META_PIXEL_ID en Vercel (solo dígitos). */
 const PIXEL_ID = /^\d{5,20}$/.test(process.env.NEXT_PUBLIC_META_PIXEL_ID ?? "") ? process.env.NEXT_PUBLIC_META_PIXEL_ID : undefined;
 
@@ -44,7 +41,7 @@ export function Analytics() {
         <>
           <Script src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`} strategy="afterInteractive" />
           <Script id="ga-init" strategy="afterInteractive">
-            {`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;gtag("js",new Date());gtag("config","${GA_ID}");${GA_EXTRA_ID ? `gtag("config","${GA_EXTRA_ID}");` : ""}`}
+            {`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;gtag("js",new Date());gtag("config","${GA_ID}");`}
           </Script>
         </>
       )}
