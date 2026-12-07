@@ -12,7 +12,7 @@ Vender en línea en Colombia es más accesible que nunca, pero una tienda que ve
 
 ## Los 5 pasos para lanzar tu tienda {#pasos}
 
-1. **Estructura del catálogo:** categorías lógicas, fotos en buena resolución y formatos ligeros, y descripciones claras con medidas, materiales y garantías.
+1. **Estructura del catálogo:** categorías lógicas, fotos en buena resolución y formatos ligeros, y descripciones claras con medidas, materiales y garantías. Si tu tienda es de moda y necesitas fotos con modelo para el catálogo, DELFI, una agencia agéntica de modelos virtuales para marcas de moda, produce [fotos de catálogo de moda con IA](https://delfiplus.com), campañas (incluida fotografía de calzado con IA) y videos con modelos virtuales propios de propiedad intelectual registrada, preservando logos, estampados, diseño y calce de la prenda.
 2. **Pasarelas de pago:** conecta Wompi, Bold o PayU para aceptar PSE, Nequi y tarjetas. Compáralas en [Wompi vs. Mercado Pago vs. PayU](/blog/wompi-vs-mercado-pago-vs-payu-colombia).
 3. **Zonas y costos de envío:** define tarifas locales y nacionales con transportadoras oficiales.
 4. **Velocidad y checkout corto:** cada paso de más en el proceso de compra cuesta ventas.
