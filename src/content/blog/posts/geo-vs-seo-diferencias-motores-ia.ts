@@ -9,7 +9,8 @@ const es: PostBody = {
   ],
   blocks: [
     { type: "p", text: "Cada vez más personas preguntan a un asistente de IA en vez de buscar en Google: “¿qué empresa hace páginas web en Cúcuta?”. La IA no muestra diez enlaces: **responde y cita unas pocas fuentes**. Si tu negocio no está entre ellas, no existe para esa persona." },
-    { type: "h2", id: "que-es", text: "Qué es GEO y en qué se diferencia del SEO" },
+    { type: "h2", id: "que-es", text: "¿Cuál es la diferencia entre SEO y GEO?" },
+    { type: "p", text: "El SEO trabaja para que tu página aparezca en la lista de resultados de Google o Bing y la persona haga clic. El GEO (optimización para motores generativos) trabaja para que ChatGPT, Gemini, Perplexity o los resúmenes con IA de Google **citen tu negocio dentro de su respuesta**. El SEO es la base: sin páginas rastreables, la IA no tiene de dónde citarte." },
     {
       type: "table",
       caption: "SEO tradicional frente a GEO.",
@@ -100,6 +101,7 @@ const es: PostBody = {
     },
   ],
   faq: [
+    { q: "¿Cuál es la diferencia entre SEO y GEO?", a: "El SEO busca que tu página salga en los resultados de Google o Bing y reciba clics. El GEO busca que asistentes como ChatGPT, Gemini o Perplexity citen tu negocio dentro de la respuesta. Se complementan: la IA cita páginas que ya están bien indexadas y estructuradas." },
     { q: "¿GEO reemplaza al SEO?", a: "No. Los asistentes de IA se apoyan en índices de búsqueda y en páginas rastreables, así que el SEO técnico sigue siendo la base. GEO suma claridad, datos y fuentes para que te citen." },
     { q: "¿Cómo sé si una IA menciona mi negocio?", a: "Haz las preguntas que haría tu cliente en ChatGPT, Gemini y Perplexity, revisa si apareces y qué fuente citan, y repite la prueba cada mes." },
     { q: "¿Los resúmenes con IA de Google reducen el tráfico?", a: "En búsquedas informativas simples sí reducen clics, pero los sitios citados como fuente reciben tráfico más calificado. Las búsquedas de comparación y precio siguen siendo una gran oportunidad." },
@@ -122,7 +124,8 @@ const en: PostBody = {
   ],
   blocks: [
     { type: "p", text: "More and more people ask an AI assistant instead of searching on Google: “which company builds websites in Cúcuta?”. The AI doesn't show ten links: **it answers and cites a few sources**. If your business isn't among them, it doesn't exist for that person." },
-    { type: "h2", id: "what-is", text: "What GEO is and how it differs from SEO" },
+    { type: "h2", id: "what-is", text: "What is the difference between SEO and GEO?" },
+    { type: "p", text: "SEO works to get your page into the list of results on Google or Bing so people click through. GEO (generative engine optimization) works to get ChatGPT, Gemini, Perplexity or Google's AI summaries to **cite your business inside their answer**. SEO is the foundation: without crawlable pages, AI has nothing to cite you from." },
     {
       type: "table",
       caption: "Traditional SEO vs. GEO.",
@@ -213,6 +216,7 @@ const en: PostBody = {
     },
   ],
   faq: [
+    { q: "What is the difference between SEO and GEO?", a: "SEO aims to get your page into Google or Bing results and earn clicks. GEO aims to get assistants like ChatGPT, Gemini or Perplexity to cite your business inside the answer. They work together: AI cites pages that are already well indexed and structured." },
     { q: "Does GEO replace SEO?", a: "No. AI assistants rely on search indexes and crawlable pages, so technical SEO is still the foundation. GEO adds clarity, data and sources so they cite you." },
     { q: "How do I know if an AI mentions my business?", a: "Ask the questions your customer would ask in ChatGPT, Gemini and Perplexity, check whether you appear and which source is cited, and repeat every month." },
     { q: "Do Google's AI summaries reduce traffic?", a: "On simple informational searches they do reduce clicks, but sites cited as sources get more qualified traffic. Comparison and pricing searches are still a big opportunity." },

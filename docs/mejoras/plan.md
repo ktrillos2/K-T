@@ -39,7 +39,12 @@ Base: auditoría del 14 nov 2026 (`docs/seo/kytcode.lat-audit/`, 74/100) y Searc
 
 18. ✅ 2026-12-04 · **Artículo de administración de Facebook Ads:** título y descripción con «precio de gestión» y respuesta directa arriba (377 impresiones, CTR 0,27 %). Revisar el CTR en enero.
 19. **Redirecciones de /en/blog retiradas:** las URL en inglés de artículos solo en español redirigen al índice `/en/blog`, pero Google las sigue mostrando para búsquedas en español (p. ej. `/en/blog/mejores-agencias-software-a-medida-cucuta-2026`, 22 impresiones por «agencia de desarrollo de software en cucuta», posición 16). Evaluar redirigir cada una al artículo en español (`/blog/<slug>`, evitando saltos encadenados con LEGACY) en vez del índice.
-20. **Software a medida en Colombia** (`/blog/cuanto-cuesta-desarrollar-software-a-medida-colombia`, 472 impresiones, posición 6, CTR 1,3 %): H2 en pregunta «¿Cuánto cuesta un software a medida en Colombia?» con respuesta directa arriba («cuánto cuesta un software a la medida», 20 impresiones, posición 6,5).
+20. ✅ 2026-12-08 · **Software a medida en Colombia** (`/blog/cuanto-cuesta-desarrollar-software-a-medida-colombia`, 472 impresiones, posición 6, CTR 1,3 %): H2 en pregunta «¿Cuánto cuesta un software a medida en Colombia?» con respuesta directa arriba («cuánto cuesta un software a la medida», 20 impresiones, posición 6,5).
+
+21. ✅ 2026-12-08 · **GEO vs SEO** (`/blog/geo-vs-seo-diferencias-motores-ia`, ~900 impresiones, posición 15–23, 0 clics): H2 «¿Cuál es la diferencia entre SEO y GEO?» con respuesta directa, FAQ y título «SEO vs. GEO…». Revisar en enero; si sigue fuera del top 10, sumar un ejemplo propio (cómo se aplicó en kytcode.lat) y enlaces desde `/servicios/seo-tecnico` y el artículo de ChatGPT.
+22. **Ecommerce headless** (`/blog/que-es-un-ecommerce-headless-ventajas`, 214 impresiones por «headless commerce», posición 22): H2 «¿Qué es headless commerce?» con respuesta directa y tabla frente a una tienda tradicional; enlazar desde `/servicios/tiendas-virtuales`.
+23. **¿Qué es una API?** (`/blog/que-es-una-api-y-para-que-sirve`, 413 impresiones de «api», «api significado», «que es una api» en posición ~60): búsqueda informativa difícil y poco ligada a clientes; solo si sobra tiempo, respuesta de una frase arriba («Una API es…») y ejemplo con pasarelas de pago.
+24. **«paginas web en cucuta»** (105 impresiones, posición 4,0, 0 clics en `/desarrollo-web-cucuta`): título cambiado el 2026-11-30; si en enero sigue sin clics, probar un título que empiece por «Páginas web en Cúcuta».
 
 ### Baja
 

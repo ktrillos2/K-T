@@ -2,6 +2,17 @@
 
 Lo más nuevo arriba. Formato: fecha · mejora · archivos · cómo se verificó · resultado (antes → después si hay medición).
 
+## 2026-12-08 · Respuesta directa «SEO vs GEO» y precio del software a medida (Search Console)
+
+- Search Console (8 nov–5 dic 2026, todo el sitio): 63 clics, 11.590 impresiones, CTR 0,54 %, posición media 11,9.
+- Qué (AEO + GEO + SEO): `/blog/geo-vs-seo-diferencias-motores-ia` (y `/en/…`). El primer H2 pasa a ser la pregunta «¿Cuál es la diferencia entre SEO y GEO?» (en inglés «What is the difference between SEO and GEO?») con una respuesta directa de 55 palabras justo debajo, antes de la tabla; la misma pregunta se suma a las preguntas frecuentes (sale en el FAQPage). Título «SEO vs. GEO: Diferencias y Cómo Preparar tu Web para la IA» (antes «GEO vs. SEO…»), descripción con «diferencia entre SEO y GEO» y fecha de actualización 2026-12-08.
+  - Dato: el artículo junta unas 900 impresiones en 28 días con 0 clics y posición 15–23: «seo vs geo» 273 (pos. 18,6), «geo vs seo» 214 (18,4), «diferencias entre seo y geo» 55, «seo y geo» 52, «diferencia entre seo y geo» 49, «geo y seo» 45. No había ningún encabezado con la pregunta ni una respuesta de una frase.
+- Qué (AEO): `/blog/cuanto-cuesta-desarrollar-software-a-medida-colombia` con un H2 nuevo al inicio, «¿Cuánto cuesta un software a medida en Colombia?», y respuesta directa de 58 palabras (desde `{{cop:4500000}}`, 3 a 5 semanas, rangos de la tabla ya publicada). Descripción con el precio de partida. Actualizado 2026-12-08 (punto 20 del plan).
+  - Dato: 607 impresiones, CTR 1,0 %, posición 5,8; «cuánto cuesta un software a la medida» 20 impresiones en posición 6,5 y varias variantes («cuanto cuesta desarrollar un software», «cuanto vale un software en colombia») en posiciones 3–9 sin clics.
+- Archivos: `src/content/blog/meta.ts`, `src/content/blog/posts/geo-vs-seo-diferencias-motores-ia.ts`, `src/content/blog/posts/es/cuanto-cuesta-desarrollar-software-a-medida-colombia.ts`.
+- Verificación: `pnpm typecheck` y `pnpm build` limpios; servidor local con 200 en las 3 URL; título, descripción, H2 y FAQPage revisados en el HTML; el precio se ve como «$4.500.000 COP»; capturas antes y después en 1440 y 390 px sin scroll horizontal; en consola solo los recursos externos que bloquea el entorno de pruebas (flagcdn y Google Tag Manager, igual que antes).
+- Revisar en enero: CTR y posición de «seo vs geo» / «geo vs seo» y CTR del artículo de software a medida.
+
 ## 2026-12-04 · Precio de la gestión de Facebook Ads y software en Cúcuta (Search Console)
 
 - Search Console (4 nov–1 dic 2026, todo el sitio): 60 clics, 11.608 impresiones, CTR 0,52 %, posición media 11,7.

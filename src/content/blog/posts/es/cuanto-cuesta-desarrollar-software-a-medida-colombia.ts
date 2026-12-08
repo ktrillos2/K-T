@@ -9,6 +9,10 @@ const post: MdPost = {
   md: `
 Un software a medida te permite automatizar tus operaciones críticas, dejar de pagar licencias mensuales y ser dueño de tus datos y de tu código. Pero ¿cuánto cuesta? Aquí los rangos reales y cómo se calcula el presupuesto.
 
+## ¿Cuánto cuesta un software a medida en Colombia? {#cuanto-cuesta}
+
+Un software a medida en Colombia cuesta desde {{cop:4500000}} para un panel administrativo o un MVP interno, que toma de 3 a 5 semanas. Un portal para clientes va de $9.000.000 a $18.000.000 COP y una plataforma SaaS completa puede pasar de $45.000.000 COP. El precio depende sobre todo de la lógica de negocio y las integraciones.
+
 ## Rangos de precio según el tipo de software {#rangos}
 
 Tabla: Rangos de referencia en Colombia (2026).
