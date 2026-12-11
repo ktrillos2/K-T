@@ -116,6 +116,8 @@ Tabla: Costos de tener una tienda virtual a la medida en Colombia (2026).
 
 **K&T Code no cobra comisión por tus ventas.** La única comisión por venta es la de la pasarela de pagos. Comparamos las tarifas en [comisiones de Wompi, Mercado Pago y PayU](/blog/wompi-vs-mercado-pago-vs-payu-colombia).
 
+Si ya tienes una tienda en WooCommerce o Shopify y el problema es que carga lento, no hay que empezar de cero: mira [qué es headless commerce y cuándo conviene](/servicios/woocommerce-headless#que-es).
+
 ## Tienda a la medida vs. Shopify vs. vender solo por Instagram o WhatsApp {#comparativa}
 
 Tabla: Diferencias entre una tienda virtual a la medida, una tienda en Shopify y vender solo por redes sociales.
@@ -538,8 +540,8 @@ Lo construimos **por etapas**: primero lo indispensable para que tu equipo lo us
     related: [S("tiendas-virtuales"), S("desarrollo-nextjs")],
     copy: {
       es: {
-        title: "WooCommerce headless y e-commerce desacoplado en Colombia",
-        description: `Tu WooCommerce o Shopify como tienda headless: vitrina a la medida que carga en menos de un segundo y el mismo panel para tus productos. Desde ${headlessCop}.`,
+        title: "Headless commerce en Colombia: WooCommerce y Shopify headless",
+        description: `Headless commerce: la vitrina de tu tienda, separada del panel de productos. Pasamos tu WooCommerce o Shopify a headless. Desde ${headlessCop}.`,
         eyebrow: "servicios · e-commerce headless",
         h1: "E-commerce headless: la velocidad de una app, el panel de siempre",
         lead: `Una tienda headless separa la vitrina que ve el cliente del sistema donde administras productos y pedidos. En K&T Code construimos la vitrina a la medida, rápida y con tu diseño, y la conectamos por API con WooCommerce, Shopify o un panel propio, para que sigas gestionando todo como siempre. Desde ${headlessCop}.`,
@@ -555,16 +557,50 @@ Lo construimos **por etapas**: primero lo indispensable para que tu equipo lo us
         ],
         forWhoTitle: "¿Para quién es el e-commerce headless?",
         forWho: ["Tiendas WooCommerce lentas", "Marcas en Shopify que necesitan más diseño", "Catálogos grandes con muchas variantes", "Negocios que venden por varios canales"],
+        body: `## ¿Qué es headless commerce? {#que-es}
+
+Headless commerce (comercio headless o e-commerce desacoplado) es una forma de construir una tienda en línea en la que la vitrina que ve el cliente va separada del sistema donde se administran productos, inventario y pedidos. Las dos partes se conectan por una API, así que puedes cambiar el diseño o sumar canales sin tocar el panel.
+
+En una tienda tradicional, WooCommerce o Shopify hacen las dos cosas: guardan el catálogo y también arman cada página con una plantilla. En una tienda headless quedan solo como panel, y la vitrina es un sitio propio que en K&T Code construimos con Next.js.
+
+Tabla: Diferencias entre una tienda tradicional y una tienda headless.
+| | Tienda tradicional | Tienda headless |
+|---|---|---|
+| Vitrina | Plantilla o tema de la plataforma | Sitio a la medida conectado por API |
+| Diseño | Lo que permitan el tema y sus plugins | Libre, hecho para tu marca |
+| Velocidad | Depende del tema y de cuántos plugins cargue | Las páginas del catálogo se sirven ya armadas desde una red global |
+| Panel de productos y pedidos | WooCommerce o Shopify | El mismo: WooCommerce, Shopify o un panel propio |
+| Canales | Sobre todo la página web | Web, app y punto de venta con el mismo catálogo |
+| Puesta en marcha | Más rápida y más barata | Más trabajo al inicio: hay que construir la vitrina |
+
+## ¿Cuáles son los beneficios del comercio headless? {#beneficios}
+
+Los beneficios del comercio headless son cuatro: la tienda carga más rápido, el diseño no depende de una plantilla, el mismo catálogo sirve para varios canales y puedes rehacer la vitrina sin migrar productos ni pedidos.
+
+- **Carga rápida en el celular.** La vitrina no espera a que WordPress o el tema armen cada página.
+- **Diseño propio.** La tienda se ve como tu marca, sin los límites de un tema.
+- **Un catálogo, varios canales.** Web, app y punto de venta leen los mismos productos e inventario.
+- **Cambios sin migración.** Si en dos años quieres otra vitrina, el panel y los pedidos se quedan donde están.
+
+Lo que más nos preguntan es si toca volver a subir los productos. No: se quedan en tu panel y quien administra la tienda sigue trabajando igual.
+
+## ¿Cuándo no vale la pena una tienda headless? {#cuando-no}
+
+Si tu tienda tiene pocos productos, carga bien y el tema te alcanza, no la necesitas. Una [tienda virtual a la medida](/servicios/tiendas-virtuales) o tu WooCommerce actual bien ajustado resuelven con menos trabajo. Headless empieza a pagar cuando la tienda está lenta por la cantidad de plugins, cuando el tema ya no deja hacer el diseño que quieres o cuando vendes por varios canales.
+
+En K&T Code una tienda headless parte de {{cop:1300000}}, el precio base del plan Tienda, y el valor final depende del tamaño del catálogo y de las integraciones. Si todavía estás eligiendo plataforma, mira la comparación de [Shopify y WooCommerce en Colombia](/blog/shopify-vs-woocommerce-colombia).`,
         faqs: [
+          { q: "¿Qué es headless commerce?", a: "Es una forma de construir una tienda en línea en la que la vitrina que ve el cliente va separada del sistema donde se administran productos, inventario y pedidos. Las dos partes se conectan por una API." },
+          { q: "¿Cuáles son los beneficios del comercio headless?", a: "La tienda carga más rápido, el diseño no depende de una plantilla, el mismo catálogo sirve para web, app y punto de venta, y puedes rehacer la vitrina sin migrar productos ni pedidos." },
           { q: "¿Qué es WooCommerce headless?", a: "Una tienda donde los productos y pedidos se siguen administrando en WooCommerce, pero la vitrina que ve el cliente es un sitio a la medida, mucho más rápido." },
           { q: "¿Tengo que cambiar mi forma de administrar?", a: "No. Sigues usando el mismo panel; el cambio es invisible para quien administra." },
           { q: "¿Cuánto cuesta?", a: `Una tienda headless con K&T Code parte de ${headlessCop}, el precio base del plan Tienda. El valor final depende del tamaño del catálogo y las integraciones.` },
         ],
-        keywords: ["WooCommerce headless", "e-commerce headless", "tienda headless Colombia"],
+        keywords: ["headless commerce", "comercio headless", "WooCommerce headless", "e-commerce headless", "tienda headless Colombia"],
       },
       en: {
-        title: "Headless WooCommerce and decoupled e-commerce",
-        description: `We turn your WooCommerce or Shopify store into a headless store: a custom storefront that loads in under a second and the same panel to manage products. From ${headlessUsd}.`,
+        title: "Headless commerce: custom WooCommerce and Shopify storefronts",
+        description: `Headless commerce keeps the storefront separate from the product panel. We take your WooCommerce or Shopify store headless. From ${headlessUsd}.`,
         eyebrow: "services · headless e-commerce",
         h1: "Headless e-commerce: app-like speed, the panel you know",
         lead: `A headless store separates the storefront customers see from the system where you manage products and orders. At K&T Code we build the storefront custom, fast and on-brand, and connect it via API to WooCommerce, Shopify or a custom panel, so you keep managing everything as usual. From ${headlessUsd}.`,
@@ -580,12 +616,46 @@ Lo construimos **por etapas**: primero lo indispensable para que tu equipo lo us
         ],
         forWhoTitle: "Who is headless e-commerce for?",
         forWho: ["Slow WooCommerce stores", "Shopify brands needing more design freedom", "Large catalogs with many variants", "Multichannel businesses"],
+        body: `## What is headless commerce? {#what-is}
+
+Headless commerce (also called decoupled e-commerce) is a way of building an online store where the storefront customers see is separate from the system that manages products, stock and orders. The two talk through an API, so you can redesign the storefront or add sales channels without touching the back office.
+
+In a traditional store, WooCommerce or Shopify do both jobs: they hold the catalog and also build every page from a theme. In a headless store they stay as the admin panel only, and the storefront is its own site, which K&T Code builds with Next.js.
+
+Table: Traditional store vs. headless store.
+| | Traditional store | Headless store |
+|---|---|---|
+| Storefront | The platform's theme | Custom site connected by API |
+| Design | Whatever the theme and its plugins allow | Free, built for your brand |
+| Speed | Depends on the theme and how many plugins load | Catalog pages are served pre-built from a global network |
+| Product and order panel | WooCommerce or Shopify | The same one: WooCommerce, Shopify or a custom panel |
+| Channels | Mostly the website | Web, app and point of sale on one catalog |
+| Getting started | Faster and cheaper | More work up front: the storefront has to be built |
+
+## What are the benefits of headless commerce? {#benefits}
+
+Headless commerce has four main benefits: the store loads faster, the design is not tied to a theme, one catalog feeds several channels, and you can rebuild the storefront without migrating products or orders.
+
+- **Fast on mobile.** The storefront does not wait for WordPress or the theme to build each page.
+- **Your own design.** The store looks like your brand, with no theme limits.
+- **One catalog, several channels.** Web, app and point of sale read the same products and stock.
+- **Changes without a migration.** If you want a new storefront in two years, the panel and the orders stay where they are.
+
+The question we get most is whether products have to be uploaded again. They do not: they stay in your panel, and whoever runs the store keeps working the same way.
+
+## When is headless not worth it? {#when-not}
+
+If your store has a small catalog, loads well and the theme does what you need, you can skip it. A [custom online store](/en/servicios/tiendas-virtuales) or a well-tuned WooCommerce gets you there with less work. Headless starts to pay off when plugins have made the store slow, when the theme no longer allows the design you want, or when you sell on several channels.
+
+A headless store with K&T Code starts at ${headlessUsd}, the base price of the Store plan. The final price depends on catalog size and integrations.`,
         faqs: [
+          { q: "What is headless commerce?", a: "It is a way of building an online store where the storefront customers see is separate from the system that manages products, stock and orders. The two parts talk through an API." },
+          { q: "What are the benefits of headless commerce?", a: "The store loads faster, the design is not tied to a theme, one catalog feeds web, app and point of sale, and you can rebuild the storefront without migrating products or orders." },
           { q: "What is headless WooCommerce?", a: "A store where products and orders are still managed in WooCommerce, but the storefront is a custom, much faster site." },
           { q: "Do I need to change how I manage the store?", a: "No. You keep the same panel; the change is invisible to whoever manages it." },
           { q: "How much does it cost?", a: `A headless store with K&T Code starts at ${headlessUsd}, the base price of the Store plan. The final price depends on catalog size and integrations.` },
         ],
-        keywords: ["headless WooCommerce", "headless e-commerce"],
+        keywords: ["headless commerce", "headless WooCommerce", "headless e-commerce"],
       },
     },
   },

@@ -118,6 +118,17 @@ const EN_RETIRED: [string, string][] = [
   ["/en/precios/:guia", "/en/precios"],
 ];
 
+/**
+ * Un artículo que solo existe en español: su URL en inglés lleva al artículo en español y no al índice /en/blog.
+ * Google seguía mostrando esas URL para búsquedas en español. Si el artículo se fusionó con otro, va directo al destino final.
+ */
+const LEGACY_MAP = new Map(LEGACY);
+const toSpanishArticle = ([source, destination]: [string, string]): [string, string] => {
+  if (destination !== "/en/blog" || !source.startsWith("/en/blog/")) return [source, destination];
+  const es = source.slice(3);
+  return [source, LEGACY_MAP.get(es) ?? es];
+};
+
 const nextConfig: NextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
@@ -125,7 +136,11 @@ const nextConfig: NextConfig = {
   experimental: { inlineCss: true },
   async redirects() {
     return [
-      ...EN_RETIRED.map(([source, destination]) => ({ source, destination, permanent: true })),
+      ...EN_RETIRED.map(toSpanishArticle).map(([source, destination]) => ({ source, destination, permanent: true })),
+      // Las mismas URL en inglés que estaban en LEGACY: aquí van primero, con el artículo en español como destino.
+      ...LEGACY.filter(([source, destination]) => source.startsWith("/en/blog/") && destination === "/en/blog")
+        .map(toSpanishArticle)
+        .map(([source, destination]) => ({ source, destination, permanent: true })),
       ...LEGACY.flatMap(([source, destination]) => [
         { source, destination, permanent: true },
         { source: `/en${source}`, destination: `/en${destination === "/#contacto" ? "#contacto" : destination}`, permanent: true },

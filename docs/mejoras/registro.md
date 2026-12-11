@@ -2,6 +2,18 @@
 
 Lo más nuevo arriba. Formato: fecha · mejora · archivos · cómo se verificó · resultado (antes → después si hay medición).
 
+## 2026-12-11 · «Headless commerce» en la página de servicio y URL en inglés retiradas hacia el artículo en español (Search Console)
+
+- Search Console (11 nov–8 dic 2026, todo el sitio): 62 clics, 11.762 impresiones, CTR 0,53 %, posición media 12,4.
+- Qué (AEO + GEO + SEO): `/servicios/woocommerce-headless` (y `/en/…`). Sección nueva con tres H2 en pregunta: «¿Qué es headless commerce?» con respuesta directa de 57 palabras y tabla frente a una tienda tradicional, «¿Cuáles son los beneficios del comercio headless?» con respuesta de una frase y lista, y «¿Cuándo no vale la pena una tienda headless?» con el precio de partida (`{{cop:1300000}}`). Las dos primeras preguntas se suman a las preguntas frecuentes (salen en el FAQPage, que pasa de 3 a 5). Título «Headless commerce en Colombia: WooCommerce y Shopify headless» (antes «WooCommerce headless y e-commerce desacoplado en Colombia») y descripción con el término y el precio. Enlace nuevo desde `/servicios/tiendas-virtuales` (sección de precios). `llms.txt` se genera solo y ya toma el título nuevo.
+  - Dato: el artículo retirado `/blog/que-es-un-ecommerce-headless-ventajas` redirige a esta página y Google todavía lo muestra: «headless commerce» 119 impresiones (posición 23,7), «comercio headless» 22, «¿cuáles son los beneficios de utilizar una solución de comercio headless?» 19, «qué es el comercio headless» 10, más variantes; unas 215 impresiones en total y 0 clics. La página de destino no decía «headless commerce» ni «comercio headless» en ningún encabezado y no tenía definición ni lista de beneficios. El punto 22 del plan apuntaba al artículo, que ya no existe; se hizo en el servicio.
+- Qué (SEO): las 43 URL `/en/blog/<slug>` de artículos que solo existen en español ya no redirigen al índice `/en/blog`, sino al artículo en español (`/blog/<slug>`), o a su destino final si ese artículo se fusionó con otro (un solo salto). Punto 19 del plan.
+  - Dato: `/en/blog/mejores-agencias-software-a-medida-cucuta-2026` sigue saliendo para «agencia de desarrollo de software en cucuta» (15 impresiones, posición 20,2) y «proveedor de desarrollo de software en cucuta» (9, posición 16,9); quien hacía clic caía en el índice del blog en inglés.
+- Qué (celular, arreglo encontrado al medir): en las páginas de servicio en inglés a 390 px había scroll horizontal (404 px de ancho) porque los botones del cierre «Get a quote on WhatsApp» no cabían en una línea. Ahora parten el texto en dos líneas en pantallas de hasta 640 px; también dejan de salirse del recuadro en español.
+- Archivos: `src/content/landings/services.ts`, `next.config.ts`, `src/components/landing/LandingView.module.css`.
+- Verificación: `pnpm typecheck` y `pnpm build` limpios; servidor local con 200 en las 3 páginas; título, descripción, H2 y FAQPage revisados en el HTML; el precio se ve como «$1.300.000 COP» y «450 USD»; las 43 redirecciones probadas una por una (308 y destino con 200, sin cadenas); capturas antes y después en 1440 y 390 px, un solo H1, sin scroll horizontal (inglés en celular: 404 → 380 px); en consola solo los recursos externos que bloquea el entorno de pruebas (flagcdn, Google Tag Manager, Sanity), igual que antes.
+- Revisar en enero: posición de «headless commerce» y «comercio headless» ya sobre `/servicios/woocommerce-headless`, y si las búsquedas de software en Cúcuta pasan de la URL en inglés a la española.
+
 ## 2026-12-08 · Respuesta directa «SEO vs GEO» y precio del software a medida (Search Console)
 
 - Search Console (8 nov–5 dic 2026, todo el sitio): 63 clics, 11.590 impresiones, CTR 0,54 %, posición media 11,9.
