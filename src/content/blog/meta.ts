@@ -78,7 +78,7 @@ const ES_ONLY: Seed[] = [
  */
 const REFRESHED: Record<string, string> = {
   "como-aparecer-en-chatgpt-2026": "2026-11-14",
-  "wompi-vs-mercado-pago-vs-payu-colombia": "2026-11-30",
+  "wompi-vs-mercado-pago-vs-payu-colombia": "2026-12-15",
   "cuanto-cuesta-administrar-facebook-ads-colombia": "2026-12-04",
   "cuanto-cuesta-desarrollar-software-a-medida-colombia": "2026-12-08",
   "nextjs-vs-react": "2026-11-09",
@@ -114,7 +114,7 @@ const BILINGUAL: PostMeta[] = [
     slug: "cuanto-cuesta-una-pagina-web-en-colombia",
     category: "precios",
     date: "2026-02-21",
-    updated: "2026-11-14",
+    updated: "2026-12-15",
     minutes: 8,
     interactive: true,
     featured: true,

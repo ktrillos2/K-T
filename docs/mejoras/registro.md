@@ -2,6 +2,17 @@
 
 Lo más nuevo arriba. Formato: fecha · mejora · archivos · cómo se verificó · resultado (antes → después si hay medición).
 
+## 2026-12-15 · Respuestas directas en la comparativa de pasarelas y en la guía de precio de página web (Search Console)
+
+- Search Console (15 nov–12 dic 2026, todo el sitio): 60 clics, 11.690 impresiones, CTR 0,51 %, posición media 12,9.
+- Qué (AEO + GEO): `/blog/wompi-vs-mercado-pago-vs-payu-colombia`. H2 nuevo «¿Cuál es la diferencia entre Wompi y Mercado Pago?» con respuesta directa de 61 palabras y lista (comisión, abono, medios de pago), y el H2 «Cuánto te cuesta cada una» pasa a «¿Qué pasarela cobra menos comisión en Colombia?» con respuesta de 59 palabras sobre la tabla ya publicada (incluye el matiz: por debajo de unos $63.000 PayU cobra un poco menos, por sus 3,29% + $300). Las dos preguntas se suman a las preguntas frecuentes (FAQPage de 3 a 5). Solo se usaron las tarifas que ya estaban en el artículo (revisadas el 9 nov 2026). Actualizado 2026-12-15. El título no se tocó: cambió el 2026-11-30 y aún no hay datos suficientes.
+  - Dato: es la página con más impresiones del sitio (3.957, CTR 0,53 %, posición 6,3). «diferencias entre la pasarela de pagos wompi de bancolombia y mercado pago» 36 impresiones en posición 1,9 y 0 clics; «¿cuál pasarela de pagos cobra menos comisión en colombia?» 5, «comparar comisiones de pasarelas de pago online» 7 (posición 2,3) y una consulta larga de un asistente de IA («…¿qué opciones hay y qué comisiones suelen tener?»). No había encabezado con esas preguntas.
+- Qué (AEO + SEO): `/blog/cuanto-cuesta-una-pagina-web-en-colombia`. El primer H2 «Rangos de precio por tipo de proyecto» pasa a «¿Cuánto cuesta una página web en Colombia?» con respuesta directa de 61 palabras (landing desde `{{cop:450000}}`, tienda desde `{{cop:1300000}}`, corporativo desde `{{cop:2500000}}`, qué sube el precio, dominio y hosting aparte). Igual en la versión en inglés del archivo. Actualizado 2026-12-15.
+  - Dato: 528 impresiones, CTR 0,38 %, posición 10,8; en todo el sitio «cuanto cuesta una pagina web en colombia» 39 impresiones en posición 9,9 y variantes («cuanto cuesta crear una página web en colombia» posición 14,8). El artículo no tenía la pregunta en ningún H2.
+- Archivos: `src/content/blog/posts/es/wompi-vs-mercado-pago-vs-payu-colombia.ts`, `src/content/blog/posts/cuanto-cuesta-una-pagina-web-en-colombia.ts`, `src/content/blog/meta.ts`.
+- Verificación: `pnpm typecheck` y `pnpm build` limpios; servidor local con 200 en las dos páginas; H2 y FAQPage revisados en el HTML (JSON-LD válido); los precios se ven como «$450.000 COP», «$1.300.000 COP», «$2.500.000 COP»; capturas antes y después en 1440 y 390 px, un solo H1, sin scroll horizontal; en consola solo los recursos externos que bloquea el entorno de pruebas (flagcdn y Google Tag Manager), igual que antes.
+- Revisar en enero: CTR de la comparativa de pasarelas (y si sale para «diferencia entre wompi y mercado pago») y CTR/posición de «cuanto cuesta una pagina web en colombia».
+
 ## 2026-12-11 · «Headless commerce» en la página de servicio y URL en inglés retiradas hacia el artículo en español (Search Console)
 
 - Search Console (11 nov–8 dic 2026, todo el sitio): 62 clics, 11.762 impresiones, CTR 0,53 %, posición media 12,4.

@@ -9,7 +9,8 @@ const es: PostBody = {
   ],
   blocks: [
     { type: "p", text: "Es la primera pregunta de casi todos nuestros clientes y la respuesta honesta es *depende*. Pero “depende” no ayuda a armar un presupuesto, así que aquí van cifras concretas, qué las mueve y una calculadora para que estimes tu caso en tu propia moneda." },
-    { type: "h2", id: "rangos", text: "Rangos de precio por tipo de proyecto" },
+    { type: "h2", id: "rangos", text: "¿Cuánto cuesta una página web en Colombia?" },
+    { type: "p", text: "En K&T Code, una página web a la medida cuesta en 2026 desde {{cop:450000}} si es una landing page, desde {{cop:1300000}} si es una tienda virtual y desde {{cop:2500000}} si es un sitio corporativo de hasta 8 páginas. El precio sube con las páginas, los pagos en línea, las integraciones y los idiomas. Dominio y hosting se pagan aparte cada año." },
     { type: "p", text: "Estos son los valores de partida con los que trabajamos en 2026. Son proyectos con **diseño único y código a la medida**, no plantillas adaptadas." },
     {
       type: "table",
@@ -117,7 +118,8 @@ const en: PostBody = {
   ],
   blocks: [
     { type: "p", text: "It's the first question almost every client asks, and the honest answer is *it depends*. But “it depends” doesn't help you build a budget, so here are concrete numbers, what moves them and a calculator to estimate your case in your own currency." },
-    { type: "h2", id: "ranges", text: "Price ranges by project type" },
+    { type: "h2", id: "ranges", text: "How much does a website cost in Colombia?" },
+    { type: "p", text: "At K&T Code, a custom website in 2026 starts at {{cop:450000}} for a landing page, {{cop:1300000}} for an online store and {{cop:2500000}} for a corporate site of up to 8 pages. The price goes up with more pages, online payments, integrations and languages. Domain and hosting are paid separately every year." },
     { type: "p", text: "These are our starting prices in 2026, for projects with a **unique design and custom code**, not adapted templates." },
     {
       type: "table",
