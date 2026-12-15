@@ -139,6 +139,33 @@ const COUNTRIES: CountryData[] = [
       en: "We work with businesses in Quito, Guayaquil, Cuenca, Manta and the rest of the country over video calls, with staged deliveries. We integrate payments through Payphone or Datafast, prepare your store to connect with your SRI electronic invoicing and optimize the site to rank on Google Ecuador and in AI search.",
     },
   },
+  {
+    slug: "chile",
+    code: "CL",
+    name: { es: "Chile", en: "Chile" },
+    lat: -33.4489,
+    lng: -70.6693,
+    color: "red",
+    projects: [],
+    posts: ["precio-pagina-web-chile", "cuanto-cuesta-una-pagina-web-latinoamerica", "como-crear-una-tienda-online-desde-cero"],
+    payments: { es: "Webpay de Transbank, Mercado Pago y Flow", en: "Transbank Webpay, Mercado Pago and Flow" },
+    hours: {
+      es: "Chile va 2 horas adelante de Colombia en su horario de verano (septiembre a abril) y 1 hora en invierno. Agendamos las reuniones en la mañana de Colombia, que en Santiago cae en plena jornada.",
+      en: "Chile is 2 hours ahead of Colombia during its summer time (September to April) and 1 hour ahead in winter. We book meetings in the Colombian morning, which lands in the middle of the workday in Santiago.",
+    },
+    sectors: {
+      es: ["Comercio electrónico", "Servicios profesionales", "Turismo y vino", "Inmobiliarias", "Educación y cursos", "Salud y clínicas"],
+      en: ["E-commerce", "Professional services", "Tourism and wine", "Real estate", "Education and courses", "Health clinics"],
+    },
+    intro: {
+      es: "K&T Code diseña y desarrolla páginas web, tiendas virtuales y software a la medida para empresas de Chile, en remoto desde Colombia. Cotizamos en pesos chilenos, cobramos con Webpay y entregamos un sitio con diseño propio que carga en menos de un segundo, con el código a tu nombre.",
+      en: "K&T Code designs and builds custom websites, online stores and software for companies in Chile, remotely from Colombia. We quote in Chilean pesos, set up Webpay checkout and deliver a site with its own design that loads in under a second, with the code in your name.",
+    },
+    local: {
+      es: "Trabajamos con negocios de Santiago, Valparaíso, Viña del Mar, Concepción y Antofagasta por videollamada, con entregas por etapas. En las tiendas conectamos Webpay de Transbank, Mercado Pago o Flow, dejamos el flujo listo para tu boleta o factura electrónica del SII y optimizamos el sitio para aparecer en Google Chile y en los buscadores con IA.",
+      en: "We work with businesses in Santiago, Valparaíso, Viña del Mar, Concepción and Antofagasta over video calls, with staged deliveries. For online stores we connect Transbank Webpay, Mercado Pago or Flow, prepare the checkout for your SII electronic receipts and invoices and optimize the site to rank on Google Chile and in AI search.",
+    },
+  },
 ];
 
 const table = (c: CountryData, lang: "es" | "en") =>
