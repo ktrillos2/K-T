@@ -66,6 +66,12 @@ export type ProjectView = Project & {
 
 const RAW: Project[] = [
   {
+    name: "Millan Experiences", slug: "millan-experiences", site: "https://www.millan-experiences.com", date: "2026-12", sector: "Concierge de viajes de lujo", city: "Cartagena", country: "Colombia", category: "corporativo",
+    summary: "Sitio bilingüe para un concierge de viajes de lujo en Cartagena y el Caribe colombiano, que presenta villas, islas, yates y eventos privados y lleva a planear el viaje con una sola persona de contacto.",
+    built: ["Versión en inglés y en español", "Páginas por servicio: concierge, tours privados, chef privado y aviación privada", "Villas e islas privadas, lanchas, yates y catamaranes", "Páginas de grupos y eventos: bodas, celebraciones, despedidas y grupos corporativos", "Formulario de planeación en dos pasos con fechas del viaje", "Blog con guías de las Islas del Rosario y de Cartagena", "Reseñas de Google y contacto directo por WhatsApp"],
+    tags: ["Sitio corporativo", "Bilingüe", "Turismo de lujo"],
+  },
+  {
     name: "Diana Gamboa", slug: "diana-gamboa", site: "https://www.dianagamboa.com", date: "2026-11", sector: "Academia de análisis del mercado de valores", country: "Colombia", category: "plataforma", featured: 4,
     summary: "Academia web de una analista del mercado de valores cuyo público venía de YouTube: ahora tiene una casa propia donde sus alumnos se registran, siguen una ruta de clases y la conocen de primera mano, lo que generó más confianza y comunicación con ellos.",
     built: ["Registro gratuito e inicio de sesión de alumnos", "Ruta de aprendizaje con las clases organizadas desde cero", "El Reto de la Gráfica: preguntas interactivas sobre velas, tendencias, niveles y medias móviles", "Página «Sobre Diana» con su historia", "Sección de prevención de estafas con sus únicos canales oficiales", "Conexión con sus lives de YouTube y biblioteca de recursos"],
