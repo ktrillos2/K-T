@@ -29,7 +29,7 @@ Base: auditoría del 14 nov 2026 (`docs/seo/kytcode.lat-audit/`, 74/100) y Searc
 
 ### Media
 
-6. **Bogotá y Medellín** se parecen en un 58 %: diferenciar con datos propios de cada ciudad (sectores, proyectos, preguntas locales).
+6. ✅ 2026-12-18 (en parte) · **Bogotá y Medellín** se parecen en un 58 %: diferenciar con datos propios de cada ciudad (sectores, proyectos, preguntas locales). Hecho el 2026-12-18: H2 «¿Qué agencia hace desarrollo web en Medellín/Bogotá?» con respuesta directa, proyectos reales de cada ciudad y FAQ. Falta: textos de sectores y `local` más distintos; repetir en Barranquilla («desarrollo web en barranquilla» 12 impresiones, posición 23) si crecen las impresiones.
 7. ✅ 2026-12-04 · **/desarrollo-web-cucuta:** título con precio (2026-11-30), caso local (Olimpiadas de Robótica), preguntas locales y H2 «¿Qué empresa hace desarrollo de software en Cúcuta?». Falta: medir en enero «diseño de paginas web en cucuta» (posición 10).
 8. **Imagen OG propia por artículo** con `next/og` (título + marca), para que se vea bien al compartir en WhatsApp y redes.
 9. **Rendimiento del inicio:** reducir CSS/JS inline (~540 KB de HTML) y cargar la demo, el juego y el carrusel solo al acercarse. Medir antes y después.
@@ -46,10 +46,14 @@ Base: auditoría del 14 nov 2026 (`docs/seo/kytcode.lat-audit/`, 74/100) y Searc
 23. **¿Qué es una API?** (`/blog/que-es-una-api-y-para-que-sirve`, 413 impresiones de «api», «api significado», «que es una api» en posición ~60): búsqueda informativa difícil y poco ligada a clientes; solo si sobra tiempo, respuesta de una frase arriba («Una API es…») y ejemplo con pasarelas de pago.
 24. **«paginas web en cucuta»** (105 impresiones, posición 4,0, 0 clics en `/desarrollo-web-cucuta`): título cambiado el 2026-11-30; si en enero sigue sin clics, probar un título que empiece por «Páginas web en Cúcuta».
 
-25. **Bogotá** (`/desarrollo-web-bogota`): «desarrollo web bogota» 99 impresiones y «desarrollo web en bogota» 45, en posición 27–30 y 0 clics. Va junto con el punto 6: contenido propio de la ciudad (sectores, proyectos, preguntas locales) y un H2 en pregunta con respuesta directa. Medellín está mejor (posición 13–16, unas 100 impresiones).
+25. ✅ 2026-12-18 (en parte) · **Bogotá** (`/desarrollo-web-bogota`): «desarrollo web bogota» 99 impresiones y «desarrollo web en bogota» 45, en posición 27–30 y 0 clics. Va junto con el punto 6: contenido propio de la ciudad (sectores, proyectos, preguntas locales) y un H2 en pregunta con respuesta directa. Medellín está mejor (posición 13–16, unas 100 impresiones). Hecho el 2026-12-18: H2 en pregunta con respuesta directa y proyectos de Bogotá (ver punto 6). Falta: contenido local propio.
 26. **Wix vs WordPress en inglés** (`/en/blog/wix-vs-wordpress-diferencias-precios`): «wix vs wordpress» 45 impresiones (posición 27) y «wordpress vs wix» 36 (posición 16,7), 0 clics. Lo maneja la skill `actualizar-blog`: respuesta directa arriba («Which is better, Wix or WordPress?») y tabla de precios.
 27. ✅ 2026-12-15 (en parte) · **Guía de precio de página web** (`/blog/cuanto-cuesta-una-pagina-web-en-colombia`, 706 impresiones, CTR 0,28 %, posición 11,2): compite con `/precios/precio-pagina-web-colombia` (posición 8,1 para la misma búsqueda). Decidir cuál es la principal y enlazar la otra hacia ella con el texto «cuánto cuesta una página web en Colombia». Hecho el 2026-12-15: primer H2 «¿Cuánto cuesta una página web en Colombia?» con respuesta directa y precios con `{{cop:N}}`. Falta decidir la página principal y el enlace entre las dos.
 28. **Planes de Wompi** (`/blog/wompi-vs-mercado-pago-vs-payu-colombia`): «wompi planes y tarifas» 33 impresiones en posición 25,7 y «wompi plan avanzado» 20 en posición 18; el artículo solo nombra el plan avanzado. Sumar un H2 «¿Qué planes tiene Wompi?» solo con datos de wompi.com/es/co/planes-tarifas (desde este entorno no se puede abrir; usar una corrida con acceso o pedirlo al dueño).
+
+29. **«ia para crear paginas web»** (`/blog/mejores-herramientas-ia-crear-paginas-web-2026`, 36 impresiones en posición 14,4, 0 clics): lo maneja `actualizar-blog`; respuesta directa arriba («¿Qué IA sirve para crear páginas web?») con la lista de herramientas que ya compara el artículo.
+30. **«landing page colombia»** (`/servicios/landing-pages`, 21 impresiones en posición 19,9): H2 «¿Cuánto cuesta una landing page en Colombia?» con respuesta directa y precio con `pricing.ts`, si no existe ya.
+31. **Dominios** (`/blog/que-es-un-dominio-web-como-elegir`, «dominios de internet» 31, «dominios para paginas web» 24, «dominio web» 23, posición 25–31; y la copia vieja en `fabrica.kytcode.lat` con 39 impresiones): respuesta directa «¿Qué es un dominio web?» arriba; revisar por qué `fabrica.kytcode.lat` sigue en Google (¿redirige al dominio principal?).
 
 ### Baja
 

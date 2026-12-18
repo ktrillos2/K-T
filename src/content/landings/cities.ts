@@ -1,6 +1,9 @@
 import type { Landing, LandingCopy } from "./types";
 
-type CityData = { slug: string; name: string; region: string; lat: number; lng: number; color: Landing["color"]; projects: string[]; sectors: string[]; intro: string; local: string; meet: string };
+/** Pregunta con respuesta directa (AEO): H2 en la página y la misma pregunta en el FAQPage. Solo con proyectos reales de la ciudad. */
+type CityAnswer = { id: string; q: string; a: string; points: string[] };
+
+type CityData = { slug: string; name: string; region: string; lat: number; lng: number; color: Landing["color"]; projects: string[]; sectors: string[]; intro: string; local: string; meet: string; answer?: CityAnswer };
 
 const CITIES: CityData[] = [
   {
@@ -28,6 +31,17 @@ const CITIES: CityData[] = [
     intro: "Bogotá es la ciudad donde más proyectos hemos entregado: CXellence Group, Motofox, Qvareli, Eccocia, Academia SEA, Noskygroup y Traum Drop, entre otros. Desarrollamos sitios corporativos B2B, tiendas virtuales y plataformas a la medida para empresas bogotanas, en remoto y con entregas por etapas.",
     local: "En un mercado tan competido como el bogotano, la diferencia está en un diseño propio, una web que carga en menos de un segundo y un SEO que te ponga frente a clientes empresariales.",
     meet: "Trabajamos por videollamada con reuniones de seguimiento por etapa; si el proyecto lo requiere coordinamos una visita.",
+    // Search Console (nov–dic 2026): «desarrollo web bogota» 103 impresiones (posición 33) y «desarrollo web en bogota» 36, 0 clics.
+    answer: {
+      id: "bogota-agencia",
+      q: "¿Qué agencia hace desarrollo web en Bogotá?",
+      a: "K&T Code desarrolla páginas web, tiendas virtuales y software a la medida para empresas de Bogotá, en remoto y con entregas por etapas. Bogotá es la ciudad donde más proyectos hemos entregado, como el portal B2B de CXellence Group y la tienda de Motofox. Una landing parte de $450.000 COP y un sitio corporativo de $2.500.000 COP.",
+      points: [
+        "[CXellence Group](/proyectos/cxellence-group): portal corporativo B2B que une las cuatro divisiones del grupo, con SEO para búsquedas empresariales.",
+        "[Motofox](/proyectos/motofox): tienda en línea de accesorios para motociclistas con filtros instantáneos y una compra de pocos pasos, también en el celular.",
+        "[Noskygroup](/proyectos/nosky-group): web de una firma de ingeniería que presenta sus servicios de LiDAR y fotogrametría para licitaciones; PageSpeed de 50 a 98.",
+      ],
+    },
   },
   {
     slug: "medellin",
@@ -41,6 +55,16 @@ const CITIES: CityData[] = [
     intro: "Desde Medellín nos han confiado proyectos como Telas Real, el catálogo B2B con más de 850 referencias, y Psicowork, un portal de psicología clínica y organizacional. Desarrollamos páginas web, tiendas y software a la medida para empresas antioqueñas, en remoto.",
     local: "La industria textil, de moda y de servicios de Medellín necesita catálogos rápidos y procesos de cotización simples: es lo que construimos.",
     meet: "Por videollamada, con avances que puedes revisar en línea en cada etapa.",
+    // Search Console (nov–dic 2026): «desarrollo web medellin» 54 impresiones, «… en medellin» 38, «… medellín» 29, posición 14–17, 0 clics.
+    answer: {
+      id: "medellin-agencia",
+      q: "¿Qué agencia hace desarrollo web en Medellín?",
+      a: "K&T Code desarrolla páginas web, tiendas virtuales y software a la medida para empresas de Medellín y Antioquia, en remoto y con avances que revisas en línea. En Medellín hicimos el catálogo B2B de Telas Real, con más de 850 referencias, y el portal de Psicowork. Una landing parte de $450.000 COP y una tienda virtual de $1.300.000 COP.",
+      points: [
+        "[Telas Real](/proyectos/telas-real): reconstruimos desde cero un WordPress lento. Catálogo mayorista con filtros por composición y color y cotización por WhatsApp; PageSpeed de 32 a 97.",
+        "[Psicowork](/proyectos/psicowork): portal de psicología clínica y organizacional con contacto por WhatsApp según la especialidad; PageSpeed de 54 a 99.",
+      ],
+    },
   },
   {
     slug: "cali",
@@ -202,6 +226,15 @@ Tabla: Planes de desarrollo web para empresas de ${c.name} (2026).
 | Sitio corporativo | $2.500.000 COP | 15 a 25 días | Presencia completa de la empresa |
 | Tienda virtual | $1.300.000 COP | 25 a 40 días | Vender en línea con pagos colombianos |
 | Software a medida | $4.500.000 COP | 4 a 12 semanas | Paneles, plataformas y automatización |
+${c.answer ? `
+## ${c.answer.q} {#${c.answer.id}}
+
+${c.answer.a}
+
+${c.answer.points.map((p) => `- ${p}`).join("\n")}
+
+Son precios de partida: confirmamos el alcance y la entrega en la cotización. Revisa los [planes y lo que incluyen](/precios).
+` : ""}
 ${c.slug === "cucuta" ? `
 Son precios de partida. Confirmamos el alcance, las integraciones y la entrega en la cotización. Los plazos de las páginas web empiezan cuando tenemos los textos y el material de tu marca; el software se planea por etapas. Revisa los [planes y lo que incluyen](/precios) o cuéntanos qué necesita tu negocio en el formulario de contacto.
 
@@ -223,6 +256,7 @@ Este caso describe nuestra colaboración en el desarrollo de la plataforma del e
     { q: "¿Cómo es el pago?", a: "50% al iniciar el diseño y 50% después de las pruebas y el lanzamiento. Aceptamos transferencia, Nequi, Daviplata y tarjeta." },
     { q: "¿Podemos reunirnos?", a: c.meet },
     { q: "¿Cuánto tarda?", a: "Una landing entre 7 y 12 días, un sitio corporativo entre 15 y 25 días y una tienda virtual entre 25 y 40 días." },
+    ...(c.answer ? [{ q: c.answer.q, a: c.answer.a }] : []),
     ...(c.slug === "cucuta" ? [
       { q: "¿Qué incluye el precio de partida?", a: "Una landing incluye diseño a la medida, hasta cinco secciones, WhatsApp, formulario y SEO inicial. Para los demás planes, acordamos las páginas, el catálogo y las integraciones en la cotización. Dominio, hosting y comisiones de las pasarelas se pagan aparte." },
       { q: "¿Qué necesitan para cotizar mi página web?", a: "Cuéntanos a qué se dedica tu negocio, si necesitas recibir consultas o vender en línea, y qué páginas o funciones buscas. Revisamos el alcance y confirmamos precio y entrega. Los plazos de las páginas web empiezan cuando tenemos los textos y el material de tu marca." },

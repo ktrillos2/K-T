@@ -2,6 +2,16 @@
 
 Lo más nuevo arriba. Formato: fecha · mejora · archivos · cómo se verificó · resultado (antes → después si hay medición).
 
+## 2026-12-18 · Respuesta directa «¿Qué agencia hace desarrollo web en…?» en Medellín y Bogotá (Search Console)
+
+- Search Console (18 nov–15 dic 2026, todo el sitio): 50 clics, 11.592 impresiones, CTR 0,43 %, posición media 13,3.
+- Qué (AEO + GEO + SEO): `/desarrollo-web-medellin` y `/desarrollo-web-bogota`. H2 nuevo debajo de la tabla de planes, «¿Qué agencia hace desarrollo web en Medellín?» / «… en Bogotá?», con respuesta directa de 57–59 palabras (servicios, cómo trabajamos, proyectos entregados en la ciudad y precios de partida) y una lista de proyectos reales de esa ciudad con enlace a su caso (Medellín: Telas Real y Psicowork; Bogotá: CXellence Group, Motofox y Noskygroup), con los datos que ya están en `src/lib/projects.ts` (PageSpeed antes → después). La misma pregunta se suma a las preguntas frecuentes (FAQPage de 4 a 5). Campo opcional `answer` en `CityData` para repetirlo en otras ciudades. La versión en inglés no cambia.
+  - Dato: Medellín, «desarrollo web medellin» 54 impresiones, «desarrollo web en medellin» 38, «desarrollo web medellín» 29, «agencia desarrollo web medellin» 7, posición 14–17 y 0 clics. Bogotá, «desarrollo web bogota» 103 impresiones (posición 32,7) y «desarrollo web en bogota» 36 (36,1), 0 clics. Ninguna de las dos páginas tenía un encabezado propio de la ciudad ni nombraba sus proyectos en el texto (punto 6 y 25 del plan).
+  - Nota: los enlaces `[texto](url)` dentro de `**negrita**` no se procesan en el cuerpo de las landings (igual que `{{cop:…}}`); el enlace va sin negrita.
+- Archivos: `src/content/landings/cities.ts`.
+- Verificación: `pnpm typecheck` y `pnpm build` limpios; servidor local con 200 en las dos páginas, en los 5 casos enlazados y en Cúcuta, Cali y Barranquilla (sin cambios); H2 y FAQPage revisados en el HTML (JSON-LD válido); capturas antes y después en 1440 y 390 px, un solo H1, sin scroll horizontal; en consola solo los recursos externos que bloquea el entorno de pruebas (flagcdn, Google Tag Manager, Sanity), igual que antes.
+- Revisar en enero: posición de «desarrollo web medellin» (meta: top 10) y de «desarrollo web bogota».
+
 ## 2026-12-15 · Respuestas directas en la comparativa de pasarelas y en la guía de precio de página web (Search Console)
 
 - Search Console (15 nov–12 dic 2026, todo el sitio): 60 clics, 11.690 impresiones, CTR 0,51 %, posición media 12,9.
