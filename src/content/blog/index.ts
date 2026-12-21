@@ -9,6 +9,18 @@ import { fromMarkdown } from "./markdown";
 import { formatCOP } from "@/lib/money";
 import md_cuanto_cuesta_una_pagina_web_datos_reales from "./posts/es/cuanto-cuesta-una-pagina-web-datos-reales";
 import en_cuanto_cuesta_una_pagina_web_datos_reales from "./posts/en/cuanto-cuesta-una-pagina-web-datos-reales";
+import md_cuanto_cuesta_una_tienda_en_linea_mexico from "./posts/es/cuanto-cuesta-una-tienda-en-linea-mexico";
+import en_cuanto_cuesta_una_tienda_en_linea_mexico from "./posts/en/cuanto-cuesta-una-tienda-en-linea-mexico";
+import md_rediseno_de_pagina_web from "./posts/es/rediseno-de-pagina-web";
+import en_rediseno_de_pagina_web from "./posts/en/rediseno-de-pagina-web";
+import md_pagina_web_para_agencia_de_viajes from "./posts/es/pagina-web-para-agencia-de-viajes";
+import en_pagina_web_para_agencia_de_viajes from "./posts/en/pagina-web-para-agencia-de-viajes";
+import md_sistema_de_inventario_para_pequenos_negocios from "./posts/es/sistema-de-inventario-para-pequenos-negocios";
+import en_sistema_de_inventario_para_pequenos_negocios from "./posts/en/sistema-de-inventario-para-pequenos-negocios";
+import md_pagina_web_para_constructora from "./posts/es/pagina-web-para-constructora";
+import en_pagina_web_para_constructora from "./posts/en/pagina-web-para-constructora";
+import md_pagina_web_para_colegio from "./posts/es/pagina-web-para-colegio";
+import en_pagina_web_para_colegio from "./posts/en/pagina-web-para-colegio";
 import md_pagina_web_para_hotel from "./posts/es/pagina-web-para-hotel";
 import en_pagina_web_para_hotel from "./posts/en/pagina-web-para-hotel";
 import md_precio_pagina_web_mexico from "./posts/es/precio-pagina-web-mexico";
@@ -86,6 +98,12 @@ const BODIES: Record<string, Partial<Record<Lang, PostBody>> & { es: PostBody }>
   "desarrollo-web-medida-vs-plantillas": medida,
   "geo-vs-seo-diferencias-motores-ia": geo,
   // Tendencias de búsqueda (es + en), generadas con la skill blog-tendencias.
+  "cuanto-cuesta-una-tienda-en-linea-mexico": { es: fromMarkdown(md_cuanto_cuesta_una_tienda_en_linea_mexico), en: fromMarkdown(en_cuanto_cuesta_una_tienda_en_linea_mexico) },
+  "rediseno-de-pagina-web": { es: fromMarkdown(md_rediseno_de_pagina_web), en: fromMarkdown(en_rediseno_de_pagina_web) },
+  "pagina-web-para-agencia-de-viajes": { es: fromMarkdown(md_pagina_web_para_agencia_de_viajes), en: fromMarkdown(en_pagina_web_para_agencia_de_viajes) },
+  "sistema-de-inventario-para-pequenos-negocios": { es: fromMarkdown(md_sistema_de_inventario_para_pequenos_negocios), en: fromMarkdown(en_sistema_de_inventario_para_pequenos_negocios) },
+  "pagina-web-para-constructora": { es: fromMarkdown(md_pagina_web_para_constructora), en: fromMarkdown(en_pagina_web_para_constructora) },
+  "pagina-web-para-colegio": { es: fromMarkdown(md_pagina_web_para_colegio), en: fromMarkdown(en_pagina_web_para_colegio) },
   "pagina-web-para-hotel": { es: fromMarkdown(md_pagina_web_para_hotel), en: fromMarkdown(en_pagina_web_para_hotel) },
   "cuanto-cuesta-una-pagina-web-datos-reales": { es: fromMarkdown(md_cuanto_cuesta_una_pagina_web_datos_reales), en: fromMarkdown(en_cuanto_cuesta_una_pagina_web_datos_reales) },
   "precio-pagina-web-mexico": { es: fromMarkdown(md_precio_pagina_web_mexico), en: fromMarkdown(en_precio_pagina_web_mexico) },

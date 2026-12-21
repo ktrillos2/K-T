@@ -7,7 +7,7 @@ const post: MdPost = {
     "No es obligatorio por ley, pero sin mantenimiento el sitio acumula vulnerabilidades, se vuelve lento y pierde posiciones en Google.",
   ],
   md: `
-Tu web o tienda en línea necesita supervisión constante: que los formularios funcionen, que el certificado de seguridad se renueve, que la base de datos esté protegida. Estos son los precios y lo que debe incluir un plan profesional.
+El **mantenimiento de una página web en Colombia** cuesta entre $180.000 y $350.000 COP al mes en un plan básico, y entre $450.000 y $850.000 COP si es una tienda. Son rangos de referencia para presupuestar. Lo que justifica el pago es que alguien revise copias, seguridad, formularios y pagos antes de que lo haga un cliente molesto.
 
 ## Planes de mantenimiento en Colombia {#planes}
 
@@ -35,11 +35,34 @@ Tabla: Rangos de precio de mantenimiento web (2026).
 - Mi sitio carga en menos de 3 segundos en móvil
 :::
 
+## ¿Todas las páginas necesitan un plan mensual? {#lo-necesito}
+
+No. Una landing sin base de datos ni panel puede pasar meses sin tocarse, y pagar una mensualidad por ella no tiene sentido. Una tienda, un WordPress con varios plugins o un sistema con usuarios sí lo necesitan, porque ahí un fallo cuesta ventas o datos.
+
+El fallo más silencioso es el del formulario que dejó de enviar correos. Nadie recibe un error; simplemente dejan de llegar clientes. Mándate un mensaje de prueba cada mes y te ahorras esa sorpresa.
+
+Hay un punto en que mantener sale más caro que rehacer: cuando cada cambio rompe otra cosa. Si estás ahí, lee [cuánto cuesta rediseñar una página web y cómo no perder visitas](/blog/rediseno-de-pagina-web).
+
 ## ¿Qué pasa si no lo mantienes? {#riesgos}
 
 Vulnerabilidades acumuladas, caídas que nadie detecta, formularios rotos que no avisan y una web cada vez más lenta. Todo eso termina en clientes perdidos y en peor posicionamiento.
 
-En K&T Code el mantenimiento es opcional y se ajusta a lo que necesita tu sitio. Mira nuestro servicio de [mantenimiento web](/servicios/mantenimiento-web).
+## ¿Cómo te ayuda K&T Code con el mantenimiento? {#k-t-code}
+
+El mantenimiento con nosotros es opcional y se cotiza según tu sitio: primero lo revisamos y luego te decimos si necesitas un plan mensual o solo un arreglo.
+
+Tabla: Servicios relacionados y precios de partida en tu moneda.
+| Necesitas | Servicio | Desde |
+|---|---|---|
+| Copias, seguridad y cambios cada mes | [Mantenimiento web](/servicios/mantenimiento-web) | Según alcance |
+| Arreglar velocidad e indexación | [SEO técnico](/servicios/seo-tecnico) | Según alcance |
+| Rehacer un sitio que ya no da más | [Diseño web corporativo](/servicios/diseno-web-corporativo) | {{cop:2500000}} |
+
+Mira los [precios](/precios) y la guía de [cuánto cuesta una página web en Colombia](/blog/cuanto-cuesta-una-pagina-web-en-colombia).
+
+## Conclusión {#conclusion}
+
+Paga mantenimiento si tu web cobra, guarda datos o depende de plugins. Si es una página sencilla, una revisión de vez en cuando alcanza. ¿No sabes en cuál estás? [Escríbenos](/#contacto) y la miramos.
 `,
   faq: [
     { q: "¿Es obligatorio pagar mantenimiento mensual por una página web?", a: "No es obligatorio por ley, pero es clave para la continuidad: sin mantenimiento el sitio acumula vulnerabilidades, sufre caídas sin detectar, se vuelve lento y pierde posiciones en Google." },

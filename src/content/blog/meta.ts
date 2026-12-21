@@ -17,6 +17,12 @@ type Seed = [slug: string, category: BlogCategory, date: string, minutes: number
 
 /** Artículos migrados del blog anterior (en español; la versión en inglés está en ./meta.en.ts y ./posts/en) (mismos slugs para conservar el posicionamiento). */
 const ES_ONLY: Seed[] = [
+  ["cuanto-cuesta-una-tienda-en-linea-mexico", "precios", "2026-12-21", 7, "Cuánto Cuesta una Tienda en Línea en México: Precios (2026)", "Cuánto cuesta una tienda en línea en México: desarrollo, dominio, hosting, comisiones por venta, envíos y factura, con precios de partida en pesos mexicanos.", ["cuánto cuesta una tienda en línea", "tienda en línea", "México", "precios"], true],
+  ["rediseno-de-pagina-web", "desarrollo-web", "2026-12-21", 7, "Rediseño de Página Web: Cuánto Cuesta y Cómo Hacerlo (2026)", "Cuánto cuesta el rediseño de una página web, cuándo vale la pena, cuánto tarda y cómo hacerlo sin perder tus visitas ni tus posiciones en Google.", ["rediseño de página web", "website redesign", "redirecciones", "SEO"], true],
+  ["pagina-web-para-agencia-de-viajes", "desarrollo-web", "2026-12-20", 7, "Página Web para Agencia de Viajes: Qué Debe Tener y Precios (2026)", "Qué debe tener la página web de una agencia de viajes en México y EE. UU.: destinos, cotización, WhatsApp, registro turístico, reglas y precios de partida.", ["página web para agencia de viajes", "travel agency website", "México", "Estados Unidos", "turismo"], true],
+  ["sistema-de-inventario-para-pequenos-negocios", "software", "2026-12-20", 7, "Sistema de Inventario para Pequeños Negocios: Cuál Elegir (2026)", "Cómo elegir un sistema de inventario para pequeños negocios: Excel, tienda en línea o a la medida, cómo empezar, qué funciones pedir y cuánto cuesta.", ["sistema de inventario", "pequeños negocios", "México", "inventario en Excel"], true],
+  ["pagina-web-para-constructora", "desarrollo-web", "2026-12-19", 7, "Página Web para Constructora: Qué Debe Tener y Precios (2026)", "Qué debe tener la página web de una constructora en Perú y EE. UU.: portafolio de obras, servicios, registro, información obligatoria y precios de partida.", ["página web para constructora", "construction company website", "Perú", "Estados Unidos"], true],
+  ["pagina-web-para-colegio", "desarrollo-web", "2026-12-19", 7, "Página Web para Colegio: Qué Debe Tener y Precios (2026)", "Qué debe tener la página web de un colegio en Colombia: admisiones, calendario, circulares, permiso para fotos de estudiantes y precios de partida.", ["página web para colegio", "school website design", "Colombia", "educación"], true],
   ["cuanto-cuesta-una-pagina-web-datos-reales", "precios", "2026-11-30", 6, "Cuánto Cuesta una Página Web: Datos Reales de 26 Proyectos (2026)", "Lo que costaron y cuánto tardaron 26 páginas web reales: landing pages, tiendas virtuales, sitios corporativos y sistemas a medida, y qué subió el precio.", ["cuánto cuesta una página web", "precio página web", "datos reales", "Colombia"], true],
   ["pagina-web-para-hotel", "desarrollo-web", "2026-11-30", 7, "Página Web para Hotel: Qué Debe Tener y Precios (2026)", "Qué debe tener la página web de un hotel en México, Perú y EE. UU.: habitaciones, reservas directas, Google Hotel Center, reglas de precio y precios de partida.", ["página web para hotel", "hotel website design", "México", "Perú", "Estados Unidos"], true],
   ["precio-pagina-web-mexico", "precios", "2026-11-29", 7, "Precio de una Página Web en México: Cuánto Cuesta (2026)", "Cuánto cuesta una página web en México: qué define el precio, costos extra como dominio .mx, hosting, OXXO, SPEI y CFDI, y precios de partida en pesos.", ["precio página web méxico", "cuánto cuesta una página web", "México", "tienda en línea"], true],
@@ -77,6 +83,10 @@ const ES_ONLY: Seed[] = [
  * La usa la skill actualizar-blog: el artículo muestra "Actualizado" con esta fecha y el sitemap la toma.
  */
 const REFRESHED: Record<string, string> = {
+  "como-crear-una-tienda-online-desde-cero": "2026-12-21",
+  "cuanto-cuesta-una-tienda-virtual-en-colombia-2026": "2026-12-21",
+  "cuanto-cuesta-mantenimiento-pagina-web-colombia": "2026-12-21",
+  "shopify-vs-woocommerce-colombia": "2026-12-21",
   "como-aparecer-en-chatgpt-2026": "2026-11-14",
   "wompi-vs-mercado-pago-vs-payu-colombia": "2026-12-15",
   "cuanto-cuesta-administrar-facebook-ads-colombia": "2026-12-04",

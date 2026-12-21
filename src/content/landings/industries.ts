@@ -93,7 +93,7 @@ const RAW: Landing[] = [
     plan: "corporativo",
     serviceType: "Desarrollo web para ingeniería y construcción",
     projects: ["eccocia", "nosky-group", "eccodotaciones"],
-    posts: ["como-crear-una-pagina-web-desde-cero-2026", "como-elegir-empresa-desarrollo-web-colombia"],
+    posts: ["pagina-web-para-constructora", "como-crear-una-pagina-web-desde-cero-2026", "como-elegir-empresa-desarrollo-web-colombia"],
     related: ["/servicios/diseno-web-corporativo", I("ecommerce-b2b"), I("desarrollo-web-inmobiliarias")],
     copy: {
       es: base({
@@ -163,7 +163,7 @@ const RAW: Landing[] = [
     plan: "corporativo",
     serviceType: "Desarrollo web para turismo",
     projects: ["aerolinea-santander", "estrella-de-david"],
-    posts: ["pagina-web-para-hotel", "landing-page-vs-tienda-virtual"],
+    posts: ["pagina-web-para-agencia-de-viajes", "pagina-web-para-hotel", "landing-page-vs-tienda-virtual"],
     related: ["/servicios/landing-pages", "/servicios/diseno-web-corporativo", I("desarrollo-web-estetica")],
     copy: {
       es: base({
