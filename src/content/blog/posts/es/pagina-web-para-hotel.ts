@@ -12,7 +12,7 @@ Quien busca **página web para hotel** casi nunca quiere «una página bonita»:
 
 ## ¿Qué debe tener la página web de un hotel? {#que-debe-tener}
 
-Lo mínimo es que el huésped vea la habitación, sepa cuánto paga en total y pueda reservar desde el celular sin salir de tu web.
+La página web de un hotel debe tener una página por tipo de habitación, el precio total por noche, reserva directa, mapa y políticas claras. Lo mínimo es que el huésped vea la habitación, sepa cuánto paga en total y pueda reservar desde el celular sin salir de tu web.
 
 - **Una página por tipo de habitación**, con fotos reales, metros, camas, vista y lo que incluye. Es lo que más se mira antes de reservar.
 - **Precio total por noche.** Si cobras impuestos o cargos aparte, dilo desde el primer precio, no en el último paso.

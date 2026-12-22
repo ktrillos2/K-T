@@ -12,7 +12,7 @@ const post: MdPost = {
 
 ## What does a hotel website need? {#que-debe-tener}
 
-At minimum, guests should see the room, know what they'll pay in total and book from their phone without leaving your site.
+A hotel website needs a page for each room type, the total nightly price, direct booking, a map and clear policies. At minimum, guests should see the room, know what they'll pay in total and book from their phone without leaving your site.
 
 - **A page for each room type**, with real photos, square footage, beds, view and what's included. It's what people study before they book.
 - **The total nightly price.** If taxes or fees are extra, show them from the first price, not at the last step.

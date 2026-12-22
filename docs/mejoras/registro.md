@@ -2,6 +2,14 @@
 
 Lo más nuevo arriba. Formato: fecha · mejora · archivos · cómo se verificó · resultado (antes → después si hay medición).
 
+## 2026-12-22 · Auditoría SEO, GEO y AEO de diciembre
+
+- Qué: 1 enlace roto y 11 con redirección, dos subtítulos en español en `/en/servicios/landing-pages`, desplazamiento horizontal en celular (páginas de servicio y país en inglés y `/nosotros`), respuesta directa de 40–60 palabras en 7 guías por sector (es/en) y en el artículo de dominios, enlace del autor en los artículos y 7 títulos de más de 65 caracteres. Los artículos no cambian de fecha.
+- Títulos cambiados (no volver a tocarlos antes del 2027-01-19): `/servicios/tiendas-virtuales`, `/servicios/desarrollo-web-a-medida`, `/servicios/desarrollo-nextjs`, `/en/servicios/administracion-de-ads`, `/industrias/desarrollo-web-inmobiliarias`, `/blog/pagina-web-para-consultorio-dental`, `/en/blog/precio-pagina-web-peru`.
+- Archivos: `src/content/landings/{services,industries}.ts`, `src/content/blog/meta*.ts`, artículos del blog, `ArticleView.tsx`, `Article.module.css`, `LandingView.module.css`, `GitLog.module.css`. Detalle en `docs/seo/auditoria-2026-12-22.md`.
+- Verificación: typecheck y build limpios; 184 URL del sitemap con 200; 0 enlaces rotos o con redirección; 0 páginas con desplazamiento horizontal en 360, 375 y 390 px (sin contar artículos ni proyectos); `revisar-texto-blog.mjs` en OK; capturas en 1440, 390 y 360 px.
+- Resultado: Lighthouse móvil inicio 76–77 → 79, blog 72 → 79, precios 77 → 82 (variación entre corridas, no efecto de los cambios); accesibilidad, SEO y agentes 100 en todas.
+
 ## 2026-12-22 · Aviso de prácticas, reseñas junto a los botones, títulos con precio en ciudades y enlaces a los servicios (Search Console)
 
 - Search Console (exportación del dueño, 14–20 dic 2026, 7 días, todo el sitio): 4 clics, 2.030 impresiones, CTR 0,2 %, posición media diaria entre 16,1 y 17,7. El 75 % de las impresiones son artículos del blog y el 54 % queda después de la posición 10: faltan clics sobre todo por posición, no solo por el título. La baja coincide con la actualización principal de Google del 2 al 18 de diciembre (coincidencia, no causa probada).

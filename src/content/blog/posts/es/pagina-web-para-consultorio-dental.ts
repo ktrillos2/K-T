@@ -12,7 +12,7 @@ Si buscas **página web para consultorio dental**, lo que necesitas es que un pa
 
 ## ¿Qué debe tener la página web de un consultorio dental? {#que-debe-tener}
 
-La respuesta corta: que el paciente entienda qué haces, confíe en quién lo va a atender y pueda agendar en menos de un minuto desde el celular.
+La página web de un consultorio dental debe tener una página por tratamiento, el perfil de cada odontólogo, agenda de citas, ubicación con horarios y aviso de privacidad. El paciente tiene que entender qué haces, confiar en quién lo va a atender y poder agendar en menos de un minuto desde el celular.
 
 - **Una página por tratamiento**: limpieza, resinas, endodoncia, ortodoncia, implantes, blanqueamiento. Explica en lenguaje simple qué es, cuántas sesiones toma y si duele.
 - **Perfil de cada odontólogo** con foto real, universidad, cédula profesional o licencia y especialidad.

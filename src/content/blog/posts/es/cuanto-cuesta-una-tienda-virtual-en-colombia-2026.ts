@@ -73,7 +73,7 @@ Tabla: Servicios relacionados y precios de partida en tu moneda.
 | Inventario, bodegas o reglas propias | [Software a medida](/servicios/software-a-medida) | {{cop:4500000}} |
 | Copias, seguridad y cambios cada mes | [Mantenimiento web](/servicios/mantenimiento-web) | Según alcance |
 
-Revisa los [precios](/precios) en tu moneda y la [guía de precios de tienda virtual](/precios/precio-tienda-virtual-colombia).
+Revisa los [precios](/precios) en tu moneda y lo que incluye nuestro servicio de [tiendas virtuales](/servicios/tiendas-virtuales).
 
 ## Conclusión {#conclusion}
 

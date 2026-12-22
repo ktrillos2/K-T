@@ -12,7 +12,7 @@ A **real estate website** has one job: when someone is looking for a home, they 
 
 ## What does a real estate website need? {#que-debe-tener}
 
-Two things matter most: a search that works on a phone and one page per property. Everything else helps, but without those two the site won't sell.
+A real estate website needs a filtered search that works on a phone, one page per property, a WhatsApp or text button and a listings manager. The search and the property pages matter most: everything else helps, but without those two the site won't sell.
 
 - **Search with filters** for sale or rent, property type, neighborhood or city, and price range.
 - **A page for each property** with its own URL, large photos, lot and building size, bedrooms, bathrooms, parking and an approximate map.
@@ -49,7 +49,7 @@ Table: Which type of site fits your business.
 | A brokerage with a team and weekly inventory changes | [Custom web development](/servicios/desarrollo-web-a-medida) | {{cop:2500000}} |
 | A multi-office network with CRM, commissions or an owner portal | [Custom software](/servicios/software-a-medida) | {{cop:4500000}} |
 
-For a new development (a tower or a subdivision), a dedicated landing page usually works better than burying it inside the main site. You can point Meta and Google ads at it and see how many leads each campaign brings. New to the idea? Read [what a landing page is and what it's for](/blog/que-es-una-landing-page-y-para-que-sirve).
+For a new development (a tower or a subdivision), a dedicated landing page usually works better than burying it inside the main site. You can point Meta and Google ads at it and see how many leads each campaign brings. New to the idea? See [what a landing page is and what it includes](/servicios/landing-pages).
 
 ## What we learned building real estate sites {#experiencia}
 
@@ -112,7 +112,7 @@ Table: Related services and starting prices in your currency.
 | CRM, commissions or an owner portal | [Custom software](/servicios/software-a-medida) | {{cop:4500000}} |
 | Meta and Google ads for each development | [Ads management](/servicios/administracion-de-ads) | {{cop:450000,usd:200}} / month |
 
-See everything on [pricing](/precios) (pick your country and currency: USD, MXN and more), our guide on [what a website costs in Latin America](/blog/cuanto-cuesta-una-pagina-web-latinoamerica), our [real estate websites](/industrias/desarrollo-web-inmobiliarias) page or [web development in the United States](/desarrollo-web-estados-unidos).
+See everything on [pricing](/precios) (pick your country and currency: USD, MXN and more), our guide on [small business website costs in the US](/blog/pagina-web-pequeno-negocio-estados-unidos), our [custom web development](/servicios/desarrollo-web-a-medida) page or [web development in the United States](/desarrollo-web-estados-unidos).
 
 ## Wrapping up {#conclusion}
 

@@ -12,7 +12,7 @@ A **travel agency website** has two rivals. Booking giants beat you on inventory
 
 ## What should a travel agency website include? {#que-debe-tener}
 
-Travelers should see where you'll take them, what it costs in total and who answers if something goes wrong. Then they should be able to ask for a quote from a phone in about a minute.
+A travel agency website should include a page per destination, a total or starting price, a short planning form, a text or WhatsApp button and clear cancellation terms. Travelers should see where you'll take them, what it costs and who answers if something goes wrong, then ask for a quote from their phone.
 
 - **A page per destination or trip type.** People search "Cartagena bachelorette trip." Nobody searches "our packages."
 - **A total or starting price**, with what's included, what isn't and which dates it covers.

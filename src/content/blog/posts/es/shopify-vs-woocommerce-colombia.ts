@@ -76,7 +76,7 @@ Tabla: Servicios relacionados y precios de partida en tu moneda.
 | Conservar WooCommerce con más velocidad | [WooCommerce headless](/servicios/woocommerce-headless) | Según alcance |
 | Inventario o reglas que ninguna plataforma trae | [Software a medida](/servicios/software-a-medida) | {{cop:4500000}} |
 
-Compara en [precios](/precios) y en la [guía de precios de tienda virtual](/precios/precio-tienda-virtual-colombia).
+Compara en [precios](/precios) y en la [guía de precios de tienda virtual](/blog/cuanto-cuesta-una-tienda-virtual-en-colombia-2026).
 
 ## Conclusión {#conclusion}
 

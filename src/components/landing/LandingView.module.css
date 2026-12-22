@@ -374,10 +374,12 @@
   }
 }
 @media (max-width: 640px) {
-  /* Los botones del cierre no caben en una línea en celular (sobre todo en inglés): que partan el texto en vez de salirse. */
+  /* Los botones de la portada y del cierre no caben en una línea en celular (sobre todo en inglés): que partan el texto en vez de salirse. */
+  .heroInner,
   .cta {
     grid-template-columns: minmax(0, 1fr);
   }
+  .heroInner .ctas :global(.btn),
   .cta .ctas :global(.btn) {
     max-width: 100%;
     height: auto;

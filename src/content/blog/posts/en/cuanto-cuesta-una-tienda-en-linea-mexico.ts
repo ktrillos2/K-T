@@ -110,7 +110,7 @@ Table: Related services and starting prices in your currency.
 | To connect inventory, branches or invoicing | [Custom software](/servicios/software-a-medida) | {{cop:4500000}} |
 | To bring buyers in with ads | [Ads management](/servicios/administracion-de-ads) | {{cop:450000,usd:200}} / month |
 
-Pick your country on [pricing](/precios) to see everything in your currency. If you don't need a cart, read [what a website costs in Mexico](/blog/precio-pagina-web-mexico), or see our [Mexico page](/desarrollo-web-mexico).
+Pick your country on [pricing](/precios) to see everything in your currency. If you don't need a cart, read [what a website costs in Mexico](/blog/precio-pagina-web-mexico), or see our [custom online stores](/servicios/tiendas-virtuales).
 
 ::cta Get a quote for my online store | Hi K&T Code, I read your guide on online store costs in Mexico and I'd like a quote for mine. | tiendas-virtuales
 
