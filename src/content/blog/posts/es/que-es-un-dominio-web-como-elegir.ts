@@ -77,6 +77,8 @@ Un hosting lento afecta la velocidad, y la velocidad afecta tus ventas y tu posi
 :::
 
 En todos nuestros proyectos te asesoramos para elegir el dominio y configurar el DNS, el correo corporativo y el certificado SSL. Mira [cómo crear una web desde cero](/blog/como-crear-una-pagina-web-desde-cero-2026).
+
+Si ya tienes el dominio y te falta la página, una [landing page](/servicios/landing-pages) parte de {{cop:450000}} y la entregamos en 7 a 12 días.
 `,
   faq: [
     { q: "¿Cuánto cuesta registrar un dominio en Colombia?", a: "Un .com cuesta aproximadamente entre USD 12 y 18 al año. Un .co o .com.co, entre USD 20 y 35 al año, según el registrador." },

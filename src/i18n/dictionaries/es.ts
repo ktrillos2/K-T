@@ -533,6 +533,8 @@ const es = {
       [`Hola K&T Code, soy ${o.name}.`, `Quiero construir: ${o.what}.`, o.biz ? `Negocio: ${o.biz}.` : "", o.when ? `Plazo: ${o.when}.` : "", o.email ? `Correo: ${o.email}.` : "", o.phone ? `WhatsApp: ${o.phone}.` : ""].filter(Boolean).join("\n"),
     mailSubject: (what: string) => `Nuevo proyecto: ${what}`,
     direct: "¿Prefieres escribir directo?",
+    mailQuote: "Cotización de un proyecto",
+    noInterns: "Este correo es solo para proyectos de clientes. No ofrecemos prácticas ni pasantías.",
   },
 
   footer: {

@@ -3,13 +3,14 @@
 import dynamic from "next/dynamic";
 import { useEffect, useRef, useState } from "react";
 import { ROUTES } from "@/lib/routes";
-import { SITE, wa } from "@/lib/site";
+import { SITE, mail, wa } from "@/lib/site";
 import { useI18n } from "@/i18n/I18nProvider";
 import { SplitTitle } from "@/components/motion/SplitTitle";
 import { Reveal } from "@/components/motion/Reveal";
 import { Magnetic } from "@/components/motion/Magnetic";
 import { CopyField } from "@/components/ui/CopyField";
 import { Logo } from "@/components/ui/Logo";
+import { ReviewQuote } from "@/components/ui/ReviewQuote";
 import { TLink } from "@/components/transition/TLink";
 import { ContactWizard } from "@/components/contact/ContactWizard";
 import { LocaleSelector } from "./LocaleSelector";
@@ -94,7 +95,12 @@ export function Footer({ links }: { links: ShellLinks }) {
               </a>
             </Magnetic>
             <CopyField label={t.common.email} value={SITE.email} />
+            {/* data-nosnippet: que Google no use este aviso como texto del resultado. */}
+            <p className={styles.directNote}>
+              <span data-nosnippet>{c.noInterns}</span>
+            </p>
             <CopyField label={t.common.phone} value={SITE.phone} />
+            <ReviewQuote review={links.review} />
           </Reveal>
         </div>
       </section>
@@ -130,7 +136,10 @@ export function Footer({ links }: { links: ShellLinks }) {
         </nav>
         <div className={styles.col}>
           <p className={styles.colTitle}>{f.contact}</p>
-          <a href={`mailto:${SITE.email}`}>{SITE.email}</a>
+          <a href={mail(c.mailQuote)}>{SITE.email}</a>
+          <span className="muted" data-nosnippet>
+            {c.noInterns}
+          </span>
           <a href={wa(t.wa.default)} target="_blank" rel="noopener noreferrer">
             {SITE.phone}
           </a>

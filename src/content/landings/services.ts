@@ -11,6 +11,7 @@ export const SERVICES: Landing[] = [
   {
     kind: "servicio",
     slug: "landing-pages",
+    updated: "2026-11-19",
     path: S("landing-pages"),
     color: "red",
     plan: "landing",
@@ -75,6 +76,7 @@ export const SERVICES: Landing[] = [
   {
     kind: "servicio",
     slug: "tiendas-virtuales",
+    updated: "2026-12-11",
     path: S("tiendas-virtuales"),
     color: "yellow",
     plan: "tienda",
@@ -189,6 +191,7 @@ Con eso armamos la cotización final y el plan de entrega.`,
   {
     kind: "servicio",
     slug: "desarrollo-web-a-medida",
+    updated: "2026-11-30",
     path: S("desarrollo-web-a-medida"),
     color: "green",
     plan: "corporativo",
@@ -306,6 +309,7 @@ Ampliamos estos criterios en la guía [cómo elegir una empresa de desarrollo we
   {
     kind: "servicio",
     slug: "software-a-medida",
+    updated: "2026-11-30",
     path: S("software-a-medida"),
     color: "red",
     plan: "software",
@@ -407,6 +411,7 @@ Lo construimos **por etapas**: primero lo indispensable para que tu equipo lo us
   {
     kind: "servicio",
     slug: "diseno-web-corporativo",
+    updated: "2026-11-19",
     path: S("diseno-web-corporativo"),
     color: "green",
     plan: "corporativo",
@@ -469,6 +474,7 @@ Lo construimos **por etapas**: primero lo indispensable para que tu equipo lo us
   {
     kind: "servicio",
     slug: "desarrollo-nextjs",
+    updated: "2026-11-19",
     path: S("desarrollo-nextjs"),
     color: "yellow",
     plan: "corporativo",
@@ -531,6 +537,7 @@ Lo construimos **por etapas**: primero lo indispensable para que tu equipo lo us
   {
     kind: "servicio",
     slug: "woocommerce-headless",
+    updated: "2026-12-11",
     path: S("woocommerce-headless"),
     color: "yellow",
     plan: "tienda",
@@ -662,6 +669,7 @@ A headless store with K&T Code starts at ${headlessUsd}, the base price of the S
   {
     kind: "servicio",
     slug: "seo-tecnico",
+    updated: "2026-11-19",
     path: S("seo-tecnico"),
     color: "green",
     serviceType: "SEO técnico y GEO",
@@ -723,6 +731,7 @@ A headless store with K&T Code starts at ${headlessUsd}, the base price of the S
   {
     kind: "servicio",
     slug: "mantenimiento-web",
+    updated: "2026-11-19",
     path: S("mantenimiento-web"),
     color: "red",
     serviceType: "Mantenimiento y soporte web",
@@ -784,6 +793,7 @@ A headless store with K&T Code starts at ${headlessUsd}, the base price of the S
   {
     kind: "servicio",
     slug: "administracion-de-ads",
+    updated: "2026-11-19",
     path: S("administracion-de-ads"),
     color: "green",
     serviceType: "Administración mensual de campañas publicitarias (Meta Ads, TikTok Ads y Google Ads)",
@@ -889,6 +899,7 @@ No page to send the ads to yet? A [landing page](/servicios/landing-pages) from 
   {
     kind: "servicio",
     slug: "chatbot-whatsapp",
+    updated: "2026-11-19",
     path: S("chatbot-whatsapp"),
     color: "green",
     serviceType: "Chatbot de WhatsApp con inteligencia artificial para negocios (API oficial de WhatsApp Business)",

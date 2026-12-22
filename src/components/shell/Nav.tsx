@@ -3,7 +3,7 @@
 import { useEffect, useLayoutEffect, useRef } from "react";
 import { gsap } from "@/lib/gsap";
 import { ROUTES, COLOR_VAR, navKeyFor } from "@/lib/routes";
-import { SITE, wa } from "@/lib/site";
+import { SITE, mail, wa } from "@/lib/site";
 import { live, store, useUI } from "@/lib/store";
 import { cx, vars } from "@/lib/utils";
 import { useI18n } from "@/i18n/I18nProvider";
@@ -187,7 +187,7 @@ export function Nav() {
             {t.nav.quote} · WhatsApp <span aria-hidden="true">→</span>
           </a>
           <span className={styles.menuContact}>
-            <a href={`mailto:${SITE.email}`} tabIndex={menuOpen ? 0 : -1}>
+            <a href={mail(t.contact.mailQuote)} tabIndex={menuOpen ? 0 : -1}>
               {SITE.email}
             </a>
             <span>{SITE.phone}</span>

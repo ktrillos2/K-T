@@ -8,6 +8,7 @@ import type { Landing, LandingCopy } from "./types";
  */
 type CountryData = {
   slug: string;
+  updated: string;
   code: string;
   name: { es: string; en: string };
   lat: number;
@@ -29,6 +30,7 @@ type CountryData = {
 const COUNTRIES: CountryData[] = [
   {
     slug: "mexico",
+    updated: "2026-11-30",
     code: "MX",
     name: { es: "México", en: "Mexico" },
     lat: 19.4326,
@@ -57,6 +59,7 @@ const COUNTRIES: CountryData[] = [
   },
   {
     slug: "estados-unidos",
+    updated: "2026-11-19",
     code: "US",
     name: { es: "Estados Unidos", en: "the United States" },
     lat: 38.9072,
@@ -85,6 +88,7 @@ const COUNTRIES: CountryData[] = [
   },
   {
     slug: "peru",
+    updated: "2026-12-01",
     code: "PE",
     name: { es: "Perú", en: "Peru" },
     lat: -12.0464,
@@ -113,6 +117,7 @@ const COUNTRIES: CountryData[] = [
   },
   {
     slug: "ecuador",
+    updated: "2026-12-15",
     code: "EC",
     name: { es: "Ecuador", en: "Ecuador" },
     lat: -0.1807,
@@ -141,6 +146,7 @@ const COUNTRIES: CountryData[] = [
   },
   {
     slug: "chile",
+    updated: "2026-12-15",
     code: "CL",
     name: { es: "Chile", en: "Chile" },
     lat: -33.4489,
@@ -273,6 +279,7 @@ export const COUNTRY_LANDINGS: Landing[] = COUNTRIES.map((c) => ({
   kind: "pais",
   slug: `desarrollo-web-${c.slug}`,
   path: `/desarrollo-web-${c.slug}`,
+  updated: c.updated,
   color: c.color,
   plan: "corporativo",
   serviceType: `Desarrollo web en ${c.name.es}`,

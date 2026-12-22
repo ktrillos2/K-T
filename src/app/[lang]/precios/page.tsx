@@ -6,7 +6,9 @@ import { pageMeta } from "@/lib/seo";
 import { breadcrumbs, faqPage, graph } from "@/lib/schema";
 import { PLANS, offerPrice } from "@/lib/pricing";
 import { SITE } from "@/lib/site";
+import { reviewQuote } from "@/lib/reviewQuote";
 import { JsonLd } from "@/components/seo/JsonLd";
+import { ReviewQuote } from "@/components/ui/ReviewQuote";
 import { PricingHero } from "@/components/pricing/PricingHero";
 import { Plans } from "@/components/pricing/Plans";
 import { AdsBanner } from "@/components/ads/AdsBanner";
@@ -28,6 +30,9 @@ export default async function PricingPage({ params }: LangParams) {
     <>
       <PricingHero />
       <Plans />
+      <div className="wrap" style={{ paddingBottom: "clamp(40px, 5vw, 72px)" }}>
+        <ReviewQuote review={reviewQuote("estrella-de-david-ruby-mendoza", lang)} />
+      </div>
       <AdsBanner />
       <QuoteBuilder />
       <CompareTable />
