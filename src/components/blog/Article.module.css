@@ -90,6 +90,13 @@
   border-radius: 50%;
   object-fit: cover;
 }
+
+.authorLink {
+  font-weight: 700;
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
 .metaChip {
   padding: 4px 10px;
   border-radius: 999px;

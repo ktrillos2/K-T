@@ -12,7 +12,7 @@ Una **página web para agencia de viajes** compite con dos rivales a la vez: los
 
 ## ¿Qué debe tener la página web de una agencia de viajes? {#que-debe-tener}
 
-Lo básico es que el viajero entienda a dónde lo llevas, cuánto cuesta en total y quién responde si algo sale mal, y que pueda pedir su cotización en un minuto desde el celular.
+La página web de una agencia de viajes debe tener una página por destino, el precio total o desde, un formulario corto de planeación, WhatsApp y las condiciones de cancelación. El viajero tiene que entender a dónde lo llevas, cuánto cuesta y quién responde si algo sale mal, y pedir su cotización desde el celular.
 
 - **Una página por destino o por tipo de viaje.** «Luna de miel en Cartagena» se busca en Google; «nuestros paquetes» no.
 - **Precio total o desde.** Con lo que incluye, lo que no y para qué fechas aplica.

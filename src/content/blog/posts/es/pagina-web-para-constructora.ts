@@ -12,7 +12,7 @@ Quien busca una **página web para constructora** suele tener dos públicos y un
 
 ## ¿Qué debe tener la página web de una constructora? {#que-debe-tener}
 
-Obras terminadas con datos, servicios explicados uno por uno, credenciales verificables y un contacto que no obligue a buscar. Todo lo demás es adorno.
+La página web de una constructora debe tener una ficha por obra terminada, una página por cada servicio, credenciales verificables y un formulario para pedir presupuesto que no obligue a buscar. Con eso, quien va a contratar comprueba qué has construido, dónde trabajas y cómo contactarte. Todo lo demás es adorno.
 
 - **Ficha por obra**: ubicación, alcance, área, año, fotos del antes y el después. Una galería de fotos sueltas sin contexto no demuestra nada.
 - **Una página por servicio**: obra civil, remodelación, pisos, estructura metálica. Cada una se busca distinto en Google.

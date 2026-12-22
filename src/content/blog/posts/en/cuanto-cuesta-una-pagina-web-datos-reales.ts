@@ -100,7 +100,7 @@ Table: K&T Code services (starting prices in your currency).
 | To present your company | [Corporate site](/servicios/diseno-web-corporativo) | {{cop:2500000}} |
 | A system to run your operation | [Custom software](/servicios/software-a-medida) | {{cop:4500000}} |
 
-See every plan on [pricing](/precios) or compare countries in [how much a website costs in Latin America](/blog/cuanto-cuesta-una-pagina-web-latinoamerica).
+See every plan on [pricing](/precios) or compare countries: [what a website costs in Mexico](/blog/precio-pagina-web-mexico) and [in Peru](/blog/precio-pagina-web-peru).
 
 ## So, how much should you budget? {#conclusion}
 

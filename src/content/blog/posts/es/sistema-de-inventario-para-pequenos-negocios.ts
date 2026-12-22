@@ -12,7 +12,7 @@ Buscar un **sistema de inventario para pequeños negocios** casi siempre empieza
 
 ## ¿Qué debe hacer un sistema de inventario? {#que-debe-hacer}
 
-Decirte cuánto hay, dónde está y cuándo pedir más, sin que nadie tenga que acordarse de anotarlo. Para un negocio pequeño, esto es lo que importa:
+Un sistema de inventario debe decirte cuánto hay, dónde está y cuándo pedir más, sin que nadie tenga que acordarse de anotarlo. Para un negocio pequeño importan cinco cosas: código por producto, descuento automático con cada venta, aviso de existencias bajas, historial de movimientos y registro de costo y precio.
 
 - **Código único por producto y variante.** La playera azul talla M es distinta de la azul talla G.
 - **Descuento automático** con cada venta, sea en mostrador, en línea o por WhatsApp.
@@ -102,7 +102,7 @@ Tabla: Servicios relacionados y precios de partida en tu moneda.
 | Inventario, pedidos y reportes a tu manera | [Software a medida](/servicios/software-a-medida) | {{cop:4500000}} |
 | Seguir en WooCommerce con una tienda más rápida | [WooCommerce headless](/servicios/woocommerce-headless) | Según alcance |
 
-Mira [precios](/precios) en tu moneda y la [guía de precios de software a la medida](/precios/precio-software-a-medida). Si vas a abrir tienda en México, lee [cuánto cuesta una tienda en línea en México](/blog/cuanto-cuesta-una-tienda-en-linea-mexico).
+Mira [precios](/precios) en tu moneda y la [guía de precios de software a la medida](/blog/cuanto-cuesta-desarrollar-software-a-medida-colombia). Si vas a abrir tienda en México, lee [cuánto cuesta una tienda en línea en México](/blog/cuanto-cuesta-una-tienda-en-linea-mexico).
 
 ::cta Cotizar mi sistema de inventario | Hola K&T Code, leí la guía de sistema de inventario y quiero ordenar el de mi negocio. Vendo: | software-a-medida
 

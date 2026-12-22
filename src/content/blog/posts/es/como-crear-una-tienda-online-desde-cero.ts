@@ -59,7 +59,7 @@ Tabla: Servicios relacionados y precios de partida en tu moneda.
 | Tienda con catálogo, pagos y envíos | [Tienda virtual](/servicios/tiendas-virtuales) | {{cop:1300000}} |
 | Llevar visitas con anuncios | [Administración de Ads](/servicios/administracion-de-ads) | {{cop:450000,usd:200}} / mes |
 
-Compara todo en [precios](/precios) o en la [guía de precios de tienda virtual](/precios/precio-tienda-virtual-colombia).
+Compara todo en [precios](/precios) o en la [guía de precios de tienda virtual](/blog/cuanto-cuesta-una-tienda-virtual-en-colombia-2026).
 
 ## Conclusión {#conclusion}
 

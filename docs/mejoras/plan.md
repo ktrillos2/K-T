@@ -35,7 +35,7 @@ Base: auditoría del 14 nov 2026 (`docs/seo/kytcode.lat-audit/`, 74/100) y Searc
 6. ✅ 2026-12-18 (en parte) · **Bogotá y Medellín** se parecen en un 58 %: diferenciar con datos propios de cada ciudad (sectores, proyectos, preguntas locales). Hecho el 2026-12-18: H2 «¿Qué agencia hace desarrollo web en Medellín/Bogotá?» con respuesta directa, proyectos reales de cada ciudad y FAQ. Falta: textos de sectores y `local` más distintos; hecho el 2026-12-22: Cali y Barranquilla con respuesta directa, y título con precio en las cuatro ciudades.
 7. ✅ 2026-12-04 · **/desarrollo-web-cucuta:** título con precio (2026-11-30), caso local (Olimpiadas de Robótica), preguntas locales y H2 «¿Qué empresa hace desarrollo de software en Cúcuta?». Falta: medir en enero «diseño de paginas web en cucuta» (posición 10).
 8. **Imagen OG propia por artículo** con `next/og` (título + marca), para que se vea bien al compartir en WhatsApp y redes.
-9. **Rendimiento del inicio:** reducir CSS/JS inline (~540 KB de HTML) y cargar la demo, el juego y el carrusel solo al acercarse. Medir antes y después.
+9. **Rendimiento del inicio:** reducir CSS/JS inline (~540 KB de HTML) y cargar la demo, el juego y el carrusel solo al acercarse. Medir antes y después. Dato del 2026-12-22: TBT de 890 a 950 ms en `/`, `/blog`, `/en` y ciudades, por animaciones y cálculo de estilos; LCP y CLS ya están bien (1,1 s y 0). Bajar el TBT a menos de 300 ms es lo único que separa al inicio de 90 o más.
 10. **Cabecera Content-Security-Policy** en modo `Report-Only` primero; revisar que GA4, el píxel de Meta y Sanity sigan funcionando.
 11. **Política de privacidad completa** (Ley 1581 de 2012): datos que se recogen, para qué, derechos y contacto. Sin inventar razón social ni NIT (dejar marcador para el dueño).
 12. **H2 en forma de pregunta** con la respuesta en la primera frase en las páginas de servicio (mejor para Google y buscadores con IA).
@@ -56,14 +56,16 @@ Base: auditoría del 14 nov 2026 (`docs/seo/kytcode.lat-audit/`, 74/100) y Searc
 
 29. **«ia para crear paginas web»** (`/blog/mejores-herramientas-ia-crear-paginas-web-2026`, 36 impresiones en posición 14,4, 0 clics): lo maneja `actualizar-blog`; respuesta directa arriba («¿Qué IA sirve para crear páginas web?») con la lista de herramientas que ya compara el artículo.
 30. **«landing page colombia»** (`/servicios/landing-pages`, 21 impresiones en posición 19,9): H2 «¿Cuánto cuesta una landing page en Colombia?» con respuesta directa y precio con `pricing.ts`, si no existe ya.
-31. ✅ 2026-12-22 (en parte) · **Dominios** (`/blog/que-es-un-dominio-web-como-elegir`, «dominios de internet» 31, «dominios para paginas web» 24, «dominio web» 23, posición 25–31; y la copia vieja en `fabrica.kytcode.lat` con 39 impresiones): respuesta directa «¿Qué es un dominio web?» arriba; revisar por qué `fabrica.kytcode.lat` sigue en Google (¿redirige al dominio principal?). Hecho el 2026-12-22: `fabrica` y `webs` redirigen con 308 a `www`. Falta la respuesta directa.
+31. ✅ 2026-12-22 (en parte) · **Dominios** (`/blog/que-es-un-dominio-web-como-elegir`, «dominios de internet» 31, «dominios para paginas web» 24, «dominio web» 23, posición 25–31; y la copia vieja en `fabrica.kytcode.lat` con 39 impresiones): respuesta directa «¿Qué es un dominio web?» arriba; revisar por qué `fabrica.kytcode.lat` sigue en Google (¿redirige al dominio principal?). Hecho el 2026-12-22: `fabrica` y `webs` redirigen con 308 a `www`. La respuesta directa quedó el 2026-12-22 (auditoría mensual).
+
+32. **Respuesta de una frase bajo los H2 en pregunta** de servicios e industrias («¿Qué incluye una landing page?», «¿Qué debe tener una página web para el sector…?»): 32 encabezados pasan directo a las tarjetas, sin un párrafo que un buscador con IA pueda citar. Requiere decidir el diseño (un párrafo de 40–60 palabras entre el título y las tarjetas).
 
 ### Baja
 
 13. `llms.txt` en inglés y versión Markdown de las páginas principales.
 14. ✅ 2026-11-19 · Revisar enlaces internos rotos o con redirección en todo el sitio (4 en inglés corregidos; la auditoría mensual lo vuelve a revisar).
 15. Accesibilidad: contraste y foco visible en botones del menú, paleta y formulario.
-16. **Títulos de 66 a 70 caracteres** (23 páginas, sobre todo del blog): acortarlos a 64 o menos al actualizar cada artículo, sin tocar los que están en observación (Wompi, guía de precios de Colombia, «How to Appear in ChatGPT Search»).
+16. **Títulos de 66 a 75 caracteres** (18 páginas al 2026-12-22, sobre todo del blog): acortarlos a 64 o menos al actualizar cada artículo, sin tocar los que están en observación (Wompi, guía de precios de Colombia, «How to Appear in ChatGPT Search»).
 17. **/en/proyectos/ecg-construction** está en `noindex` (en inglés solo se indexa GMX Gaming). Indexarlo junto con el punto 3: es el cliente de EE. UU.
 
 ## Necesita al dueño (no lo hacen los agentes)

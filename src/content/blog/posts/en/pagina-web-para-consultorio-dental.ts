@@ -12,7 +12,7 @@ const post: MdPost = {
 
 ## What does a dental practice website need? {#que-debe-tener}
 
-Short answer: patients should understand what you do, trust who will treat them and be able to book in under a minute from their phone.
+A dental practice website needs a page for each treatment, a bio for each dentist, booking, location with hours, accepted insurance and a privacy notice. Patients should understand what you do, trust who will treat them and be able to book in under a minute from their phone.
 
 - **A page for each treatment**: cleanings, fillings, root canals, braces or aligners, implants, whitening. Explain in plain words what it is, how many visits it takes and whether it hurts.
 - **A bio for each dentist** with a real photo, school, license and specialty.
@@ -96,7 +96,7 @@ Table: Related services and starting prices in your currency.
 | A patient portal, records or a connected booking system | [Custom software](/servicios/software-a-medida) | {{cop:4500000}} |
 | Showing up for searches like "dentist near me" | [Technical SEO](/servicios/seo-tecnico) | Based on scope |
 
-See everything on [pricing](/precios) (pick your country and currency: USD, MXN and more), our guide to [small business website costs in the US](/blog/pagina-web-pequeno-negocio-estados-unidos), our [healthcare websites](/industrias/desarrollo-web-salud) page or [web development in the United States](/desarrollo-web-estados-unidos).
+See everything on [pricing](/precios) (pick your country and currency: USD, MXN and more), our guide to [small business website costs in the US](/blog/pagina-web-pequeno-negocio-estados-unidos), our [corporate websites](/servicios/diseno-web-corporativo) page or [web development in the United States](/desarrollo-web-estados-unidos).
 
 ## Wrapping up {#conclusion}
 

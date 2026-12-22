@@ -12,7 +12,7 @@ La **página web para colegio** típica tiene un saludo del rector, la misión, 
 
 ## ¿Qué debe tener la página web de un colegio? {#que-debe-tener}
 
-Una zona de admisiones para familias nuevas y otra de información para las que ya están. Son dos públicos con prisa distinta, y conviene separarlos desde el menú.
+La página web de un colegio debe tener una zona de admisiones para familias nuevas, con niveles, costos, cupos y pasos, y otra para las familias actuales, con calendario, circulares y documentos. Son dos públicos con prisa distinta, y conviene separarlos desde el menú.
 
 **Para familias nuevas**
 

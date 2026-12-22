@@ -12,7 +12,7 @@ Una **página web para inmobiliaria** sirve para una cosa: que alguien que busca
 
 ## ¿Qué debe tener la página web de una inmobiliaria? {#que-debe-tener}
 
-Lo indispensable es un buscador que funcione en el celular y una ficha por propiedad. El resto ayuda, pero sin esas dos cosas la web no vende.
+La página web de una inmobiliaria debe tener un buscador con filtros que funcione en el celular, una ficha por propiedad, botón de WhatsApp y un gestor para actualizar el inventario. Lo indispensable son el buscador y las fichas: el resto ayuda, pero sin esas dos cosas la web no vende.
 
 - **Buscador con filtros** por operación (venta o renta), tipo de inmueble, colonia o ciudad y rango de precio.
 - **Ficha de cada propiedad** con su propia URL, fotos grandes, metros de terreno y construcción, recámaras, baños, estacionamientos y mapa aproximado.

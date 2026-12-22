@@ -17,7 +17,7 @@ const RAW: Landing[] = [
   {
     kind: "industria",
     slug: "desarrollo-web-inmobiliarias",
-    updated: "2026-11-30",
+    updated: "2026-12-22",
     path: I("desarrollo-web-inmobiliarias"),
     color: "yellow",
     plan: "corporativo",
@@ -27,7 +27,7 @@ const RAW: Landing[] = [
     related: ["/servicios/desarrollo-web-a-medida", "/servicios/seo-tecnico", I("desarrollo-web-ingenieria")],
     copy: {
       es: base({
-        title: "Páginas web para inmobiliarias en Colombia con buscador de propiedades",
+        title: "Páginas web para inmobiliarias en Colombia con buscador",
         description: "Portales inmobiliarios: buscador por ciudad, estrato y precio, fichas que Google indexa y contacto por WhatsApp. Casos en Villavicencio (Colombia) y Jalisco (México).",
         eyebrow: "industrias · inmobiliario",
         h1: "Páginas web para inmobiliarias que muestran y venden",

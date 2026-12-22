@@ -11,9 +11,9 @@ const post: MdPost = {
   md: `
 El dominio es la dirección de tu negocio en internet. Elegirlo bien es una decisión de marca que te acompañará por años. Esta guía te ayuda a escoger el nombre y la extensión correctos, y a entender qué tipo de hosting necesitas.
 
-## Qué es un dominio y cómo funciona {#que-es}
+## ¿Qué es un dominio web y cómo funciona? {#que-es}
 
-Cuando alguien escribe \`tuempresa.com\`, el sistema de nombres de dominio (DNS) traduce esa dirección al servidor donde está alojada tu web. El dominio es el nombre; el hosting es el lugar donde viven los archivos.
+Un dominio web es la dirección única con la que las personas llegan a tu página, como \`tuempresa.com\`. Cuando alguien la escribe, el sistema de nombres de dominio (DNS) la traduce al servidor donde está alojada tu web. El dominio es el nombre; el hosting es el lugar donde viven los archivos.
 
 ## Consejos para elegir tu dominio {#consejos}
 

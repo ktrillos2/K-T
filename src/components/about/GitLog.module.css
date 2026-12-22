@@ -2,6 +2,8 @@
   position: relative;
   padding-left: 56px;
   max-width: 980px;
+  /* Las etapas entran desde la derecha: sin esto el celular se puede desplazar de lado. */
+  overflow-x: clip;
 }
 .railBg,
 .rail {

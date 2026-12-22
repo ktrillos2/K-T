@@ -12,7 +12,7 @@ People start looking for an **inventory management system for small business** a
 
 ## What should an inventory management system do? {#que-debe-hacer}
 
-Tell you how much you have, where it is and when to reorder, without anyone having to remember to write it down. For a small business, these are the parts that matter:
+An inventory management system should tell you how much you have, where it is and when to reorder, without anyone having to write it down. For a small business five parts matter: a unique SKU per product, automatic updates with every sale, low stock alerts, a log of movements, and cost and price.
 
 - **A unique SKU for every product and variant.** A blue shirt in medium isn't the same item as a blue shirt in large.
 - **Automatic updates** with every sale, whether it's at the counter, online or by text.
@@ -102,7 +102,7 @@ Table: Related services and starting prices in your currency.
 | Inventory, orders and reports built your way | [Custom software](/servicios/software-a-medida) | {{cop:4500000}} |
 | To stay on WooCommerce with a faster storefront | [Headless WooCommerce](/servicios/woocommerce-headless) | Based on scope |
 
-See [pricing](/precios) in your currency and the [custom software price guide](/precios/precio-software-a-medida). If you plan to sell in Mexico, read [what an online store costs there](/blog/cuanto-cuesta-una-tienda-en-linea-mexico).
+See [pricing](/precios) in your currency and our [custom software](/servicios/software-a-medida) page. If you plan to sell in Mexico, read [what an online store costs there](/blog/cuanto-cuesta-una-tienda-en-linea-mexico).
 
 ::cta Get a quote for my inventory system | Hi K&T Code, I read your inventory system guide and I'd like to get mine under control. I sell: | software-a-medida
 

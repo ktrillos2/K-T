@@ -12,7 +12,7 @@ Most **school website design** starts with a welcome letter from the principal. 
 
 ## What should a school website include? {#que-debe-tener}
 
-One area for new families and one for the families you already have. They're in different kinds of hurry, so split them right in the menu.
+A school website should include one area for new families, with grades, tuition, open spots and admission steps, and another for current families, with the calendar, notices and documents. They're in different kinds of hurry, so split them right in the menu.
 
 **For new families**
 

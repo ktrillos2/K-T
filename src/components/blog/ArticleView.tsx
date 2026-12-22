@@ -177,7 +177,7 @@ export function ArticleView({ post, words, plain }: Props) {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src={SITE.founder.photo} alt="" width={40} height={40} className={styles.author} />
               <span>
-                {a.by} <strong>{SITE.founder.name}</strong>
+                {a.by} <TLink href="/autores/keyner-trillos" className={styles.authorLink}>{SITE.founder.name}</TLink>
                 <br />
                 <time dateTime={post.date}>{formatDate(post.date, lang)}</time> · {a.updated} <time dateTime={post.updated}>{formatDate(post.updated, lang)}</time>
               </span>

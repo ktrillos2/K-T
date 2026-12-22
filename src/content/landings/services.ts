@@ -11,7 +11,7 @@ export const SERVICES: Landing[] = [
   {
     kind: "servicio",
     slug: "landing-pages",
-    updated: "2026-11-19",
+    updated: "2026-12-22",
     path: S("landing-pages"),
     color: "red",
     plan: "landing",
@@ -53,7 +53,7 @@ export const SERVICES: Landing[] = [
         h1: "Landing pages that turn visits into customers",
         lead: "A landing page is a simple, single-page website focused on one goal: getting the visitor to message you, sign up or buy. At K&T Code we design it from scratch for your brand and campaign, it loads in under a second and connects straight to your WhatsApp. From 200 USD, ready in 7 to 12 days.",
         facts: [["From", "200 USD"], ["Delivery", "7 to 12 days"], ["Sections", "Up to 5"], ["Speed", "Under 1 s"]],
-        includesTitle: "¿Qué incluye una landing page?",
+        includesTitle: "What's included in a landing page?",
         includes: [
           { t: "Unique design", d: "Built for your ideal customer and campaign, not a recycled template." },
           { t: "Up to 5 sections", d: "Hero, benefits, social proof, FAQ and call to action." },
@@ -62,7 +62,7 @@ export const SERVICES: Landing[] = [
           { t: "Domain and SSL", d: "We help you get a domain in your company's name and secure it." },
           { t: "Tracking", d: "Ready to connect your Meta and Google pixels and measure the campaign." },
         ],
-        forWhoTitle: "¿Para quién es una landing page?",
+        forWhoTitle: "Who is a landing page for?",
         forWho: ["Meta Ads or Google Ads campaigns", "Product or service launches", "Professionals who need a fast presence", "Validating an idea before a full website"],
         faqs: [
           { q: "How much does a landing page cost?", a: "At K&T Code a custom landing page starts at 200 USD and includes unique design, up to 5 sections, WhatsApp, form and initial SEO." },
@@ -76,7 +76,7 @@ export const SERVICES: Landing[] = [
   {
     kind: "servicio",
     slug: "tiendas-virtuales",
-    updated: "2026-12-11",
+    updated: "2026-12-22",
     path: S("tiendas-virtuales"),
     color: "yellow",
     plan: "tienda",
@@ -86,7 +86,7 @@ export const SERVICES: Landing[] = [
     related: [S("woocommerce-headless"), S("landing-pages")],
     copy: {
       es: {
-        title: "Tiendas virtuales a la medida en Colombia con PSE, Nequi y tarjeta",
+        title: "Tiendas virtuales a la medida en Colombia con PSE y Nequi",
         description: "Desarrollamos tiendas virtuales a la medida con Wompi, Bold o PayU, catálogo autogestionable, envíos nacionales y pedidos por WhatsApp. Sin comisión de plataforma. Desde $1.300.000 COP.",
         eyebrow: "servicios · tiendas virtuales",
         h1: "Tiendas virtuales que venden mientras duermes",
@@ -191,7 +191,7 @@ Con eso armamos la cotización final y el plan de entrega.`,
   {
     kind: "servicio",
     slug: "desarrollo-web-a-medida",
-    updated: "2026-11-30",
+    updated: "2026-12-22",
     path: S("desarrollo-web-a-medida"),
     color: "green",
     plan: "corporativo",
@@ -201,7 +201,7 @@ Con eso armamos la cotización final y el plan de entrega.`,
     related: [S("diseno-web-corporativo"), S("software-a-medida"), S("seo-tecnico")],
     copy: {
       es: {
-        title: "Desarrollo web a la medida en Colombia: diseño único, sin plantillas",
+        title: "Desarrollo web a la medida en Colombia, sin plantillas",
         description: "Diseñamos y programamos sitios web a la medida desde cero: diseño único, carga en menos de un segundo, SEO desde la raíz y el código a nombre de tu empresa. Estudio en Cúcuta para toda Colombia.",
         eyebrow: "servicios · desarrollo web a la medida",
         h1: "Desarrollo web a la medida: tu marca, no una plantilla",
@@ -474,7 +474,7 @@ Lo construimos **por etapas**: primero lo indispensable para que tu equipo lo us
   {
     kind: "servicio",
     slug: "desarrollo-nextjs",
-    updated: "2026-11-19",
+    updated: "2026-12-22",
     path: S("desarrollo-nextjs"),
     color: "yellow",
     plan: "corporativo",
@@ -484,7 +484,7 @@ Lo construimos **por etapas**: primero lo indispensable para que tu equipo lo us
     related: [S("desarrollo-web-a-medida"), S("woocommerce-headless"), S("seo-tecnico")],
     copy: {
       es: {
-        title: "Desarrollo con Next.js en Colombia: webs rápidas y listas para SEO",
+        title: "Desarrollo con Next.js en Colombia: webs rápidas y con SEO",
         description: "Desarrollamos sitios, tiendas y plataformas con Next.js: renderizado en el servidor, carga en menos de un segundo y SEO técnico. Migramos tu WordPress lento a una arquitectura moderna.",
         eyebrow: "servicios · desarrollo con Next.js",
         h1: "Desarrollo con Next.js: velocidad y SEO de serie",
@@ -652,7 +652,7 @@ The question we get most is whether products have to be uploaded again. They do 
 
 ## When is headless not worth it? {#when-not}
 
-If your store has a small catalog, loads well and the theme does what you need, you can skip it. A [custom online store](/en/servicios/tiendas-virtuales) or a well-tuned WooCommerce gets you there with less work. Headless starts to pay off when plugins have made the store slow, when the theme no longer allows the design you want, or when you sell on several channels.
+If your store has a small catalog, loads well and the theme does what you need, you can skip it. A [custom online store](/servicios/tiendas-virtuales) or a well-tuned WooCommerce gets you there with less work. Headless starts to pay off when plugins have made the store slow, when the theme no longer allows the design you want, or when you sell on several channels.
 
 A headless store with K&T Code starts at ${headlessUsd}, the base price of the Store plan. The final price depends on catalog size and integrations.`,
         faqs: [
@@ -793,7 +793,7 @@ A headless store with K&T Code starts at ${headlessUsd}, the base price of the S
   {
     kind: "servicio",
     slug: "administracion-de-ads",
-    updated: "2026-11-19",
+    updated: "2026-12-22",
     path: S("administracion-de-ads"),
     color: "green",
     serviceType: "Administración mensual de campañas publicitarias (Meta Ads, TikTok Ads y Google Ads)",
@@ -849,7 +849,7 @@ Tabla: Qué campaña usamos según tu objetivo.
         keywords: ["administración de ads", "administración de Facebook Ads", "gestión de Meta Ads", "manejo de pauta digital", "TikTok Ads", "remarketing", "Google Ads Colombia"],
       },
       en: {
-        title: "Monthly ads management: Meta, TikTok and Google Ads with remarketing",
+        title: "Monthly ads management: Meta, TikTok and Google Ads",
         description: "We manage your Facebook, Instagram, TikTok and Google Ads campaigns every month around your goal: strategy, targeting, remarketing, ads and reports. From 200 USD a month.",
         eyebrow: "services · Ads management",
         h1: "Ads management that brings customers, not just likes",

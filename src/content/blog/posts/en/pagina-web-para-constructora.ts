@@ -12,7 +12,7 @@ A **construction company website** has two readers. A homeowner wants to see wor
 
 ## What should a construction company website include? {#que-debe-tener}
 
-Finished jobs with facts, one page per service, credentials people can verify and an estimate form that's easy to find. The rest is decoration.
+A construction company website should include finished projects with facts, one page per service, credentials people can verify and an estimate form that's easy to find. With those four, a customer can check what you've built, where you work and how to reach you. The rest is decoration.
 
 - **A page or card per project**: location, scope, size, year, before and after photos.
 - **One page per service**: concrete, remodeling, epoxy floors, excavation. Each gets searched differently.
