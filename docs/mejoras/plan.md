@@ -12,7 +12,7 @@ Base: auditoría del 14 nov 2026 (`docs/seo/kytcode.lat-audit/`, 74/100) y Searc
 - Animaciones sutiles; nada que haga lento el scroll en PC. Revisar en escritorio (1440 px) y celular (390 px).
 - K&T Code no ofrece prácticas ni pasantías y no publica vacantes: no crear contenido que atraiga hojas de vida y no quitar el aviso junto al correo.
 - Al editar una página de servicio, industria, ciudad o país, poner la fecha del día en su campo `updated` (es la fecha del sitemap).
-- No cambiar el título de una página más de una vez cada 4 semanas. **En observación hasta finales de enero:** Wompi, Cúcuta, Facebook Ads, software a medida, GEO vs. SEO, headless, y desde el 2026-12-22 Bogotá, Medellín, Cali, Barranquilla, mantenimiento web, automatizar con IA y chatbot de citas.
+- No cambiar el título de una página más de una vez cada 4 semanas. **En observación hasta finales de enero:** Wompi, Cúcuta, Facebook Ads, software a medida, GEO vs. SEO, headless, y desde el 2026-12-22 Bogotá, Medellín, Cali, Barranquilla, mantenimiento web, automatizar con IA, chatbot de citas y `/servicios/landing-pages`.
 - No inventar cifras, clientes, reseñas, direcciones, NIT ni precios de terceros. Lo que necesita datos del dueño va en «Necesita al dueño».
 - Precios propios con `src/lib/pricing.ts` y el marcador `{{cop:N}}` en el blog.
 - Textos según `docs/blog/escritura-natural.md` (que no suenen a IA).
@@ -55,11 +55,13 @@ Base: auditoría del 14 nov 2026 (`docs/seo/kytcode.lat-audit/`, 74/100) y Searc
 28. **Planes de Wompi** (`/blog/wompi-vs-mercado-pago-vs-payu-colombia`): «wompi planes y tarifas» 33 impresiones en posición 25,7 y «wompi plan avanzado» 20 en posición 18; el artículo solo nombra el plan avanzado. Sumar un H2 «¿Qué planes tiene Wompi?» solo con datos de wompi.com/es/co/planes-tarifas (desde este entorno no se puede abrir; usar una corrida con acceso o pedirlo al dueño).
 
 29. **«ia para crear paginas web»** (`/blog/mejores-herramientas-ia-crear-paginas-web-2026`, 36 impresiones en posición 14,4, 0 clics): lo maneja `actualizar-blog`; respuesta directa arriba («¿Qué IA sirve para crear páginas web?») con la lista de herramientas que ya compara el artículo.
-30. **«landing page colombia»** (`/servicios/landing-pages`, 21 impresiones en posición 19,9): H2 «¿Cuánto cuesta una landing page en Colombia?» con respuesta directa y precio con `pricing.ts`, si no existe ya.
+30. ✅ 2026-12-22 · **«landing page colombia»** (`/servicios/landing-pages`, 21 impresiones en posición 19,9): H2 «¿Cuánto cuesta una landing page en Colombia?» con respuesta directa y precio con `pricing.ts`, si no existe ya. Hecho: precio, casos, comparación y título nuevo. Medir a finales de enero.
 31. ✅ 2026-12-22 (en parte) · **Dominios** (`/blog/que-es-un-dominio-web-como-elegir`, «dominios de internet» 31, «dominios para paginas web» 24, «dominio web» 23, posición 25–31; y la copia vieja en `fabrica.kytcode.lat` con 39 impresiones): respuesta directa «¿Qué es un dominio web?» arriba; revisar por qué `fabrica.kytcode.lat` sigue en Google (¿redirige al dominio principal?). Hecho el 2026-12-22: `fabrica` y `webs` redirigen con 308 a `www`. La respuesta directa quedó el 2026-12-22 (auditoría mensual).
 
 32. **Respuesta de una frase bajo los H2 en pregunta** de servicios e industrias («¿Qué incluye una landing page?», «¿Qué debe tener una página web para el sector…?»): 28 encabezados pasan directo a las tarjetas, sin un párrafo que un buscador con IA pueda citar. Requiere decidir el diseño (un párrafo de 40–60 palabras entre el título y las tarjetas).
 33. **Calculadora de ROI que no se ve:** 4 artículos usan `::widget roi-calculator` (`calcular-roi-automatizacion-software-ia`, `cuanto-cuesta-automatizar-procesos-ia-colombia` y `excel-vs-erp-vs-software-a-medida` en español e inglés), pero `src/components/blog/ArticleBody.tsx` no tiene ese componente y no se dibuja nada. En el primero el texto dice «Pon tus propios números». Crear el componente (como `price-calculator`) o quitar la llamada y esa frase.
+34. **«pauta facebook»** (`/servicios/administracion-de-ads`, 16 impresiones en posición 30, 0 clics): H2 «¿Cuánto cuesta la pauta en Facebook?» que separe el pago a Meta de la administración mensual, sin repetir el artículo de Facebook Ads (en observación).
+35. **«agencia de inteligencia artificial»** (12 impresiones en posición 16,3, 0 clics): revisar qué página sale y si conviene responderla desde un servicio con proyectos reales.
 
 ### Baja
 

@@ -2,6 +2,16 @@
 
 Lo más nuevo arriba. Formato: fecha · mejora · archivos · cómo se verificó · resultado (antes → después si hay medición).
 
+## 2026-12-22 · Precio, casos reales y comparación en /servicios/landing-pages (Search Console)
+
+- Search Console (22 nov–19 dic 2026, 28 días, todo el sitio): 41 clics, 11.044 impresiones, CTR 0,37 %, posición media 14,1. Antes (18 nov–15 dic): 50 clics, 11.592 impresiones, CTR 0,43 %, posición 13,3. El periodo incluye la actualización principal de Google del 2 al 18 de diciembre: no sirve para juzgar cambios.
+- Qué (SEO + AEO + contactos, punto 30 del plan): cuatro secciones nuevas en la versión en español. «¿Cuánto cuesta una landing page en Colombia?» con respuesta directa y tabla de lo que se paga (incluye el rango real de las entregadas, $450.000 a $900.000, y lo que va aparte); «¿Qué landing pages ha hecho K&T Code?» con Aerolínea Santander y Causalidad Dinámica; «¿Landing page o página web completa?» con tabla y enlaces a sitio corporativo, tiendas y Ads; y «¿Qué necesito para empezar mi landing page?». Preguntas frecuentes de 4 a 5. La versión en inglés no cambia.
+- Título: «Landing page en Colombia desde $450.000: diseño a la medida» (antes «Landing pages a la medida en Colombia: diseño que convierte»). No volver a cambiarlo antes del 2027-01-19.
+- Dato: 60 impresiones, 0 clics, posición 13,9; «landing page colombia» 22 impresiones (posición 20,3), «landing pages colombia» 5 (12,8), «diseño web y páginas de aterrizaje bogotá» 4 (22). La página solo hablaba del precio en la entrada, la tarjeta y una pregunta, y no contaba ningún caso en el texto.
+- Archivos: `src/content/landings/services.ts`.
+- Verificación: `pnpm typecheck` y `pnpm build` limpios; 200 en la página (es/en) y en los 5 enlaces nuevos; un solo H1; FAQPage con 5 preguntas; precios bien mostrados; capturas en 1440 y 390 px sin scroll horizontal; en consola solo los recursos externos que bloquea el entorno, igual que antes; `revisar-texto-blog.mjs` en OK.
+- Revisar a finales de enero: posición de «landing page colombia» (meta: top 10) y primeros clics de la página.
+
 ## 2026-12-22 · Auditoría SEO, GEO y AEO de diciembre
 
 - Qué: 1 enlace roto y 11 con redirección, dos subtítulos en español en `/en/servicios/landing-pages`, desplazamiento horizontal en celular (páginas de servicio y país en inglés y `/nosotros`), respuesta directa de 40–60 palabras en 7 guías por sector (es/en) y en el artículo de dominios, enlace del autor en los artículos y 7 títulos de más de 65 caracteres. Los artículos no cambian de fecha.

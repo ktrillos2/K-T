@@ -21,7 +21,7 @@ export const SERVICES: Landing[] = [
     related: [S("tiendas-virtuales"), S("diseno-web-corporativo")],
     copy: {
       es: {
-        title: "Landing pages a la medida en Colombia: diseño que convierte",
+        title: "Landing page en Colombia desde $450.000: diseño a la medida",
         description: "Diseñamos landing pages a la medida para campañas y captación de clientes: diseño único, carga en menos de un segundo y WhatsApp integrado. Desde $450.000 COP, entrega en 7 a 12 días.",
         eyebrow: "servicios · landing pages",
         h1: "Landing pages que convierten visitas en clientes",
@@ -38,9 +38,56 @@ export const SERVICES: Landing[] = [
         ],
         forWhoTitle: "¿Para quién es una landing page?",
         forWho: ["Campañas en Meta Ads o Google Ads", "Lanzamientos de productos o servicios", "Profesionales que necesitan presencia rápida", "Validar una idea antes de invertir en un sitio completo"],
+        body: `## ¿Cuánto cuesta una landing page en Colombia? {#precios}
+
+En K&T Code una landing page a la medida cuesta desde {{cop:450000}}, en un pago único. Las que hemos entregado costaron entre $450.000 y $900.000 COP. El precio incluye diseño propio, hasta 5 secciones, botón de WhatsApp, formulario y SEO inicial. El dominio y el hosting se pagan aparte y quedan a tu nombre.
+
+Tabla: Qué pagas al hacer una landing page con K&T Code (2026).
+| Concepto | Costo estimado | Frecuencia |
+|---|---|---|
+| Diseño y desarrollo de la landing | Desde {{cop:450000}} | Una sola vez: 50% al iniciar y 50% al entregar |
+| WhatsApp, formulario y SEO inicial | Incluidos | – |
+| Dominio .com, .co o .com.co | $60.000 – $120.000 COP | Anual |
+| Hosting en red global | USD 0 – 20 al mes | Mensual |
+| Pauta en Meta o Google | La defines tú | Solo si haces campañas |
+
+El precio sube cuando la página necesita más secciones, animaciones hechas a la medida, otro idioma o conexión con un CRM o una pasarela de pagos.
+
+## ¿Qué landing pages ha hecho K&T Code? {#casos}
+
+Dos ejemplos publicados, los dos de Bogotá:
+
+- [Aerolínea Santander](/proyectos/aerolinea-santander): transporte aéreo regional. Una sola página con la flota, los destinos y botones hacia los canales de contacto. Tomó 4 semanas.
+- [Causalidad Dinámica](/proyectos/causalidad-dinamica): el libro y la marca personal de su autor. Pasó de 55 a 99 en PageSpeed y su contenido principal aparece en 0,58 segundos. Tomó 3 semanas.
+
+Las dos llevan animaciones y un recorrido visual hechos para esa marca, que piden más semanas de trabajo. Los 7 a 12 días de entrega son para una landing de hasta 5 secciones, contados desde que tenemos tus textos y fotos.
+
+## ¿Landing page o página web completa? {#landing-o-pagina-web}
+
+Elige una landing page si vendes un solo servicio, vas a pagar anuncios o quieres probar una idea con poco presupuesto. Elige una página web completa si tienes varios servicios, quieres aparecer en Google por cada uno o tus clientes necesitan conocer la empresa antes de escribirte. Si vas a vender un catálogo con pago en línea, necesitas una tienda.
+
+Tabla: Landing page, sitio corporativo y tienda virtual.
+| | Landing page | Sitio corporativo | Tienda virtual |
+|---|---|---|---|
+| Precio de partida | {{cop:450000}} | {{cop:2500000}} | {{cop:1300000}} |
+| Entrega | 7 a 12 días | 15 a 25 días | 25 a 40 días |
+| Tamaño | Una página | Varias páginas | Catálogo y carrito |
+| Sirve para | Anuncios y contactos por WhatsApp | Mostrar la empresa y salir en Google | Vender y cobrar en línea |
+
+Mira en detalle el [sitio corporativo](/servicios/diseno-web-corporativo) y la [tienda virtual](/servicios/tiendas-virtuales). Si vas a pautar, también podemos encargarnos de la [administración de tus anuncios](/servicios/administracion-de-ads).
+
+## ¿Qué necesito para empezar mi landing page? {#que-necesito}
+
+- Una frase con lo que vendes y a quién.
+- Tu logo y 3 a 6 fotos propias del producto, el equipo o tu trabajo.
+- El número de WhatsApp o el correo donde quieres recibir los contactos.
+- Las preguntas que más te hacen tus clientes antes de comprar.
+
+Si no tienes los textos listos, escríbenos igual: con esas respuestas armamos juntos la estructura.`,
         faqs: [
-          { q: "¿Cuánto cuesta una landing page en Colombia?", a: "En K&T Code una landing page a la medida parte de $450.000 COP e incluye diseño único, hasta 5 secciones, WhatsApp, formulario y SEO inicial." },
-          { q: "¿Cuánto tarda?", a: "Entre 7 y 12 días desde que tenemos los textos y el material de tu marca." },
+          { q: "¿Cuánto cuesta una landing page en Colombia?", a: "En K&T Code una landing page a la medida parte de $450.000 COP, en pago único, e incluye diseño propio, hasta 5 secciones, WhatsApp, formulario y SEO inicial. Las que hemos entregado costaron entre $450.000 y $900.000 COP. El dominio y el hosting se pagan aparte." },
+          { q: "¿Cuánto tarda en estar lista una landing page?", a: "Entre 7 y 12 días desde que tenemos los textos y el material de tu marca. Con animaciones a la medida puede tomar de 3 a 4 semanas." },
+          { q: "¿Necesito una landing page o una página web completa?", a: "Una landing page alcanza si vendes un solo servicio o vas a pagar anuncios. Si tienes varios servicios y quieres salir en Google por cada uno, conviene un sitio corporativo, desde $2.500.000 COP." },
           { q: "¿Puedo convertirla después en un sitio completo?", a: "Sí. Como el código es propio, se pueden agregar páginas, blog o tienda sin rehacerla." },
           { q: "¿Sirve para pauta en Meta y Google?", a: "Sí, es su uso principal. Carga rápido, tiene un solo objetivo y queda lista para medir conversiones." },
         ],
