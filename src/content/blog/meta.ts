@@ -49,7 +49,7 @@ const ES_ONLY: Seed[] = [
   ["que-es-un-servidor-mcp", "ia", "2026-10-08", 6, "¿Qué es un Servidor MCP y Para Qué Sirve? Guía para Empresas", "Qué es el Model Context Protocol, cómo un servidor MCP conecta la IA con Power BI, GitHub o tu base de datos, cómo se crea y cómo usarlo con seguridad.", ["MCP", "servidor MCP", "agentes de IA"], true],
   ["que-es-vibe-coding", "desarrollo-web", "2026-10-03", 6, "¿Qué es el Vibe Coding? Lovable, AI Studio y tu Empresa (2026)", "Qué es el vibe coding, las herramientas más usadas, sus riesgos reales y cuándo sirve (o no) para crear la página web de tu negocio.", ["vibe coding", "Lovable", "IA"], true],
   ["que-es-n8n-para-que-sirve", "ia", "2026-09-29", 7, "¿Qué es n8n y Para Qué Sirve? ¿Es Gratis o de Pago? (2026)", "Qué es n8n, ejemplos de automatización en pymes, si es gratis o de pago, cómo crear agentes de IA y cuándo pasar a un desarrollo a medida.", ["n8n", "automatización", "agentes de IA"], true],
-  ["calcular-roi-automatizacion-software-ia", "software", "2026-09-25", 6, "Calcular el ROI de Software a Medida y Automatización con IA", "Fórmula de ROI, periodo de recuperación y un caso real con cifras en pesos para saber cuándo se paga un software a medida o una automatización con IA.", ["ROI", "software a medida", "automatización"], true],
+  ["calcular-roi-automatizacion-software-ia", "software", "2026-09-25", 6, "Calcular el ROI de Software a Medida y Automatización con IA", "Fórmula de ROI, periodo de recuperación y un ejemplo con cifras en pesos para saber cuándo se paga un software a medida o una automatización con IA.", ["ROI", "software a medida", "automatización"], true],
   ["landing-page-vs-tienda-virtual", "comparativas", "2026-09-17", 9, "Landing Page vs. Tienda Virtual: Diferencias y Cuál Elegir", "Comparamos landing page y tienda virtual en objetivo, embudo, pagos, mantenimiento y precio en Colombia, con el modelo híbrido que mejor convierte.", ["landing page", "tienda virtual", "conversión"], true],
   ["que-es-una-landing-page-y-para-que-sirve", "desarrollo-web", "2026-09-17", 9, "¿Qué es una Landing Page y Para Qué Sirve? Guía Práctica (2026)", "Qué es una landing page, su anatomía de alta conversión, cinco usos clave, diferencias con un sitio corporativo, precios en Colombia y errores a evitar.", ["landing page", "conversión", "Meta Ads"], true],
   ["mejores-agencias-software-a-medida-cucuta-2026", "estrategia", "2026-09-16", 9, "Software a Medida en Cúcuta: Precios y Cómo Elegir (2026)", "Cómo elegir una empresa de software a medida en Cúcuta y Norte de Santander: criterios, tipos de proveedor, comparativa, proyectos típicos y precios.", ["Cúcuta", "software a medida", "agencias"], true],
@@ -83,6 +83,7 @@ const ES_ONLY: Seed[] = [
  * La usa la skill actualizar-blog: el artículo muestra "Actualizado" con esta fecha y el sitemap la toma.
  */
 const REFRESHED: Record<string, string> = {
+  "calcular-roi-automatizacion-software-ia": "2026-12-22",
   "chatbot-para-agendar-citas-whatsapp": "2026-12-22",
   "cuanto-cuesta-automatizar-procesos-ia-colombia": "2026-12-22",
   "como-crear-una-tienda-online-desde-cero": "2026-12-21",

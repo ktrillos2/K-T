@@ -5,7 +5,7 @@ const post: MdPost = {
     "ROI (%) = ((beneficio neto total − inversión total) ÷ inversión total) × 100.",
     "El beneficio neto suma dos cosas: el ahorro en horas y costos operativos, y los ingresos nuevos que llegan por responder más rápido o atender 24/7.",
     "En pymes colombianas, un software a medida bien planteado suele recuperar la inversión entre 2 y 8 meses, según cuánto trabajo manual reemplace.",
-    "En el caso de una distribuidora con 16 horas diarias de trabajo manual, la inversión de $9.500.000 se recuperó en menos de dos meses.",
+    "Ejemplo con números supuestos: si una distribuidora con 16 horas diarias de trabajo manual invierte $9.500.000, los recupera en menos de dos meses.",
   ],
   md: `
 Antes de invertir en un software a medida o en una automatización con inteligencia artificial, la pregunta correcta no es *cuánto cuesta*, sino **en cuánto tiempo se paga**. La buena noticia: se puede calcular con datos que ya tienes.
@@ -34,7 +34,9 @@ Pon tus propios números. El resultado se muestra en la moneda del país que ten
 
 ::widget roi-calculator
 
-## Caso práctico: una distribuidora en Colombia {#caso}
+## Ejemplo de cálculo: una distribuidora en Colombia {#caso}
+
+Los números de este ejemplo son supuestos, no de un cliente real. Sirven para que veas cómo se hace la cuenta y la repitas con los tuyos.
 
 ### Datos del escenario
 
@@ -52,7 +54,7 @@ Pon tus propios números. El resultado se muestra en la moneda del país que ten
 
 ### Resultados
 
-Tabla: Resultados financieros del caso (valores en pesos colombianos).
+Tabla: Resultados del ejemplo (valores supuestos, en pesos colombianos).
 | Indicador | Cálculo | Resultado |
 |---|---|---|
 | Beneficio neto mensual | $3.960.000 + $2.400.000 − $250.000 | $6.110.000 |
@@ -61,7 +63,7 @@ Tabla: Resultados financieros del caso (valores en pesos colombianos).
 | ROI del primer año | $63.820.000 ÷ $9.500.000 | ≈ 672% |
 
 :::info ¿Por qué tan rápido?
-Este caso tenía mucho trabajo manual repetitivo y ventas perdidas de noche. Cuando la operación es más pequeña o el proceso ya está parcialmente automatizado, lo normal es recuperar la inversión entre 3 y 8 meses. Por eso conviene medir la línea base antes de cotizar.
+El ejemplo supone mucho trabajo manual repetitivo y ventas perdidas de noche. Cuando la operación es más pequeña o el proceso ya está parcialmente automatizado, lo normal es recuperar la inversión entre 3 y 8 meses. Por eso conviene medir la línea base antes de cotizar.
 :::
 
 ## Errores comunes al calcular el ROI {#errores}
