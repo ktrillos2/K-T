@@ -9,7 +9,9 @@ const post: MdPost = {
   md: `
 «¿Cuánto cuesta poner IA en mi empresa?» depende de qué tan lejos quieras llegar: no es lo mismo responder preguntas frecuentes que tener agentes conectados a tu ERP y a la facturación electrónica.
 
-## Precios por nivel de complejidad {#niveles}
+## ¿Cuánto cuesta automatizar procesos con IA en Colombia? {#niveles}
+
+Automatizar un proceso con IA en Colombia cuesta desde $3.500.000 COP si es algo puntual, como responder preguntas frecuentes, y puede pasar de $35.000.000 si son varios agentes conectados a tu ERP. A eso súmale entre USD 30 y 500 al mes por los modelos de IA, los servidores y los mensajes de WhatsApp.
 
 Tabla: Rangos de referencia en Colombia (2026).
 | Nivel | Alcance | Implementación (COP) | Recurrente (USD/mes) | Tiempo |

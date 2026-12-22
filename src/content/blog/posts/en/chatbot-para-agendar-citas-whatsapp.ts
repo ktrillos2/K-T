@@ -26,11 +26,11 @@ A booking chatbot can be a button flow (pick service, day and time) or an AI age
 ## 3 ways to book appointments on WhatsApp {#opciones}
 
 Table: Options for booking appointments on WhatsApp.
-| Option | How it works | Best for |
-|---|---|---|
-| WhatsApp Business app + quick replies | Automatic greeting, then a person books by hand | Businesses with few appointments a day |
-| Link to a booking tool | The greeting or bot sends a link to your online calendar | Automating without a big build |
-| Bot on the official API connected to your calendar | Everything happens inside the chat: slots, booking, reminders | Clinics, chains and busy schedules |
+| Option | How it works | Best for | Cost |
+|---|---|---|---|
+| WhatsApp Business app + quick replies | Automatic greeting, then a person books by hand | Businesses with few appointments a day | The app is free |
+| Link to a booking tool | The greeting or bot sends a link to your online calendar | Automating without a big build | Whatever the tool charges. A landing page with bookings, from {{cop:450000}} |
+| Bot on the official API connected to your calendar | Everything happens inside the chat: slots, booking, reminders | Clinics, chains and busy schedules | From {{cop:4500000}}, plus API usage |
 
 The free WhatsApp Business app offers greeting messages, away messages and quick replies, but it **doesn't read your calendar**. A bot that books on its own runs on the **WhatsApp Business Platform** (Meta's official API), either directly or through a provider.
 

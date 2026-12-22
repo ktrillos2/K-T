@@ -83,6 +83,8 @@ const ES_ONLY: Seed[] = [
  * La usa la skill actualizar-blog: el artículo muestra "Actualizado" con esta fecha y el sitemap la toma.
  */
 const REFRESHED: Record<string, string> = {
+  "chatbot-para-agendar-citas-whatsapp": "2026-12-22",
+  "cuanto-cuesta-automatizar-procesos-ia-colombia": "2026-12-22",
   "como-crear-una-tienda-online-desde-cero": "2026-12-21",
   "cuanto-cuesta-una-tienda-virtual-en-colombia-2026": "2026-12-21",
   "cuanto-cuesta-mantenimiento-pagina-web-colombia": "2026-12-21",

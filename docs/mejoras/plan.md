@@ -1,6 +1,6 @@
 # Plan de mejoras de www.kytcode.lat
 
-Plan vivo para la web de K&T Code. Los agentes lo leen, toman de 1 a 3 pendientes por corrida, los aplican, los registran en `registro.md` y los marcan aquí con ✅ y la fecha.
+Plan vivo para la web de K&T Code. La tarea programada «Mejora diaria» (todos los días a las 14:17, hora de Bogotá, desde el 2026-12-22) toma 1 pendiente por corrida, lo aplica, lo registra en `registro.md` y lo marca aquí con ✅ y la fecha.
 
 Base: auditoría del 14 nov 2026 (`docs/seo/kytcode.lat-audit/`, 74/100) y Search Console (`docs/seo/gsc-*.md`).
 
@@ -71,6 +71,7 @@ Base: auditoría del 14 nov 2026 (`docs/seo/kytcode.lat-audit/`, 74/100) y Searc
 - **Google Business Profile** (búsqueda del 2026-12-22): sin dirección ni área de servicio visibles y con el punto del mapa en el centro del país. Poner Cúcuta y su área metropolitana como área de servicio y pedir reseñas; por eso no sale en el mapa de «paginas web en cucuta».
 - Renombrar la página de Facebook a «K&T Code».
 - Perfiles con reseñas: Clutch, GoodFirms, Google Business Profile, LinkedIn de empresa y de Keyner.
+- **Caso sin respaldo** en `/blog/cuanto-cuesta-automatizar-procesos-ia-colombia`: «una distribuidora en Bogotá… recuperó $8.500.000 en menos de 3,4 meses» no aparece en ningún proyecto del repositorio. Confirmar que es real o quitarlo.
 - Cifras reales por proyecto (contactos, pedidos, ventas) con su periodo.
 - Enlace de calendario (Cal.com o Calendly) para el botón «Agendar llamada» en /en.
 - Razón social y NIT; credenciales del autor para su página.
