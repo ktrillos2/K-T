@@ -8,6 +8,9 @@ import { FaqPage, type FaqGroup } from "@/components/landing/FaqPage";
 
 const EXTRA = {
   es: {
+    general: [
+      { q: "¿Ofrecen prácticas o pasantías?", a: "No. K&T Code no tiene prácticas, pasantías ni programa de practicantes. El correo y el WhatsApp son solo para clientes y proyectos." },
+    ],
     process: [
       { q: "¿Cómo es el proceso de trabajo?", a: "Seis etapas: descubrimiento, diseño, arquitectura, desarrollo, calidad y lanzamiento. En cada una ves avances en línea y das tu aprobación antes de seguir." },
       { q: "¿Qué necesito para empezar?", a: "Tu logo, los textos o la información de tu negocio, fotos si las tienes y claridad sobre el objetivo de la web. Si no tienes textos, te ayudamos a construirlos." },
@@ -20,6 +23,9 @@ const EXTRA = {
     ],
   },
   en: {
+    general: [
+      { q: "Do you offer internships?", a: "No. K&T Code has no internships or trainee programs. Our email and WhatsApp are for clients and projects only." },
+    ],
     process: [
       { q: "What is the work process like?", a: "Six stages: discovery, design, architecture, development, quality and launch. At each one you see progress online and approve before moving on." },
       { q: "What do I need to start?", a: "Your logo, copy or business information, photos if you have them and a clear goal for the site. If you don't have copy, we help you write it." },
@@ -37,7 +43,7 @@ function groupsFor(lang: "es" | "en"): FaqGroup[] {
   const t = getDict(lang);
   const g = t.landing.faqPage.groups;
   return [
-    { id: "general", title: g.general, items: t.home.facts.items },
+    { id: "general", title: g.general, items: [...t.home.facts.items, ...EXTRA[lang].general] },
     { id: "pricing", title: g.pricing, items: t.pricing.faq.items },
     { id: "process", title: g.process, items: EXTRA[lang].process },
     { id: "tech", title: g.tech, items: EXTRA[lang].tech },

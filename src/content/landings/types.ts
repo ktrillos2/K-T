@@ -29,6 +29,8 @@ export type Landing = {
   slug: string;
   /** Ruta pública sin idioma. */
   path: string;
+  /** Fecha (AAAA-MM-DD) del último cambio de contenido: es el <lastmod> del sitemap. Cámbiala al editar la página. */
+  updated?: string;
   color: "red" | "yellow" | "green";
   plan?: PlanId;
   /** Nombre del servicio para schema.org (en español). */

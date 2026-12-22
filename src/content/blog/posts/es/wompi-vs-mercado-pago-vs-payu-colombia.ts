@@ -51,6 +51,8 @@ Wompi es la pasarela de Bancolombia: cobra 2,65% + $700 + IVA por venta exitosa,
 
 PSE y las transferencias móviles (Nequi, Daviplata) están entre los medios favoritos, junto con las tarjetas. Tu pasarela debe ofrecer el botón PSE con verificación automática del pago para no perder ventas.
 
+Si todavía no tienes tienda, una [tienda virtual a la medida](/servicios/tiendas-virtuales) parte de {{cop:1300000}} e incluye la integración de la pasarela.
+
 ## Retenciones tributarias {#impuestos}
 
 Si eres persona jurídica o responsable de IVA, las pasarelas pueden aplicar retenciones en la fuente (ReteFuente, ReteICA y ReteIVA) sobre los valores cobrados. Consulta con tu contador cómo afectan tu flujo de caja.

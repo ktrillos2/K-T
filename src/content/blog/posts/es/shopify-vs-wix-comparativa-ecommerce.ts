@@ -39,7 +39,7 @@ Tabla: Wix frente a WordPress.
 - **Wix:** si tienes menos de unos 50 productos sencillos y no esperas crecer rápido.
 - **Shopify:** si manejas variantes, inventario dinámico y volumen alto.
 - **WordPress:** si quieres poder llevarte el sitio a otro hosting y aceptas más mantenimiento técnico.
-- **A la medida:** si quieres una tienda rápida, sin comisión de plataforma, conectada a WhatsApp y con un diseño propio.
+- **A la medida:** si quieres una tienda rápida, sin comisión de plataforma, conectada a WhatsApp y con un diseño propio. Mira qué incluye una [tienda virtual a la medida](/servicios/tiendas-virtuales), desde {{cop:1300000}}.
 
 Compara costos reales en [cuánto cuesta una tienda virtual en Colombia](/blog/cuanto-cuesta-una-tienda-virtual-en-colombia-2026) y en [Shopify vs. WooCommerce](/blog/shopify-vs-woocommerce-colombia).
 `,

@@ -2,6 +2,7 @@ import type { Lang } from "@/i18n/config";
 import { getDict } from "@/i18n";
 import { postsFor } from "@/content/blog/meta";
 import { CITY_LANDINGS, COUNTRY_LANDINGS, INDUSTRIES, SERVICES, landingCopy, landingLangs, type Landing } from "@/content/landings";
+import { reviewQuote, type ReviewQuoteData } from "./reviewQuote";
 
 /** Artículos de precios que responden las búsquedas de costo en Colombia (solo en español). */
 const PRICE_ARTICLES: ShellLink[] = [
@@ -17,6 +18,8 @@ export type ShellLinks = {
   cities: ShellLink[];
   countries: ShellLink[];
   guides: ShellLink[];
+  /** Reseña de un cliente al lado del formulario de contacto. */
+  review?: ReviewQuoteData;
   /** Entradas de búsqueda del ⌘K: servicios e industrias, y artículos del blog. */
   searchLandings: ShellLink[];
   searchPosts: (ShellLink & { minutes: number })[];
@@ -40,6 +43,7 @@ export function shellLinks(lang: Lang): ShellLinks {
     cities: published(CITY_LANDINGS).map((l) => ({ href: l.path, label: `${t.landing.crumbs.ciudad} ${l.city!.name}` })),
     countries: published(COUNTRY_LANDINGS).map((l) => ({ href: l.path, label: `${t.landing.crumbs.pais} ${lang === "en" ? l.country!.nameEn : l.country!.name}` })),
     guides: lang === "es" ? PRICE_ARTICLES : [],
+    review: reviewQuote("brambila-inmobiliaria-gerardo", lang),
     searchLandings: [...SERVICES, ...published(INDUSTRIES)].map((l) => ({ href: l.path, label: landingCopy(l, lang).copy.h1 })),
     searchPosts: postsFor(lang).map((b) => ({ href: b.href, label: b.title, minutes: b.minutes })),
   };

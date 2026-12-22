@@ -89,7 +89,7 @@ const es: PostBody = {
     { type: "h2", id: "llms-txt", text: "¿Qué es llms.txt?" },
     { type: "p", text: "Es una propuesta de 2024 para que los sitios publiquen en `/llms.txt` un resumen en texto plano pensado para modelos de lenguaje: quién eres, qué ofreces y enlaces a lo más importante. No es un estándar oficial ni garantiza nada, pero es barato de mantener y ayuda a que la información correcta esté a mano. Este sitio tiene el suyo en [/llms.txt](/llms.txt)." },
     { type: "h2", id: "como-lo-aplicamos", text: "Cómo lo aplicamos en nuestros proyectos" },
-    { type: "p", text: "Cada sitio que entregamos sale con datos estructurados, jerarquía semántica, carga rápida y textos que responden preguntas reales. En [CXellence Group](/proyectos/cxellence-group), por ejemplo, estructuramos el SEO semántico desde la raíz y en pocas semanas empezaron a llegar leads B2B calificados." },
+    { type: "p", text: "Cada sitio que entregamos sale con datos estructurados, jerarquía semántica, carga rápida y textos que responden preguntas reales. En [CXellence Group](/proyectos/cxellence-group), por ejemplo, estructuramos el SEO semántico desde la raíz y en pocas semanas empezaron a llegar leads B2B calificados. Si tu sitio ya está publicado, mira qué revisamos en el servicio de [SEO técnico y GEO](/servicios/seo-tecnico)." },
     {
       type: "widget",
       name: "quiz",
@@ -204,7 +204,7 @@ const en: PostBody = {
     { type: "h2", id: "llms-txt", text: "What is llms.txt?" },
     { type: "p", text: "It's a 2024 proposal for websites to publish a plain-text summary at `/llms.txt` aimed at language models: who you are, what you offer and links to what matters most. It's not an official standard and guarantees nothing, but it's cheap to maintain and helps keep the right information at hand. This site has its own at [/llms.txt](/llms.txt)." },
     { type: "h2", id: "how-we-apply-it", text: "How we apply it in our projects" },
-    { type: "p", text: "Every site we deliver ships with structured data, semantic hierarchy, fast loading and copy that answers real questions. At [CXellence Group](/proyectos/cxellence-group), for example, we built semantic SEO from the ground up and qualified B2B leads started arriving within weeks." },
+    { type: "p", text: "Every site we deliver ships with structured data, semantic hierarchy, fast loading and copy that answers real questions. At [CXellence Group](/proyectos/cxellence-group), for example, we built semantic SEO from the ground up and qualified B2B leads started arriving within weeks. If your site is already live, see what our [technical SEO and GEO service](/servicios/seo-tecnico) covers." },
     {
       type: "widget",
       name: "quiz",

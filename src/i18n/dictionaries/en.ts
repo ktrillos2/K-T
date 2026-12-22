@@ -531,6 +531,8 @@ const en: Dict = {
       [`Hi K&T Code, this is ${o.name}.`, `I want to build: ${o.what}.`, o.biz ? `Business: ${o.biz}.` : "", o.when ? `Timeline: ${o.when}.` : "", o.email ? `Email: ${o.email}.` : "", o.phone ? `WhatsApp: ${o.phone}.` : ""].filter(Boolean).join("\n"),
     mailSubject: (what: string) => `New project: ${what}`,
     direct: "Prefer to write directly?",
+    mailQuote: "Project quote",
+    noInterns: "This inbox is for client projects only. We don't offer internships.",
   },
 
   footer: {

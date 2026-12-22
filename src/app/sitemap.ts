@@ -15,8 +15,8 @@ type Freq = "weekly" | "monthly" | "yearly";
 
 /**
  * Una entrada por URL e idioma, con sus alternativas hreflang.
- * Las fechas (<lastmod>) salen del contenido real (fecha del artículo, del proyecto o
- * CONTENT_UPDATED), no de la hora del build: así Google sigue confiando en ellas.
+ * Las fechas (<lastmod>) salen del contenido real (fecha del artículo, del proyecto, de la
+ * landing o CONTENT_UPDATED), no de la hora del build: así Google sigue confiando en ellas.
  */
 function entry(path: string, o: { lastModified: Date; priority: number; changeFrequency: Freq; langs?: readonly Lang[]; images?: string[] }) {
   const langs = o.langs ?? LOCALES;
@@ -55,11 +55,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...PROJECTS.flatMap((p) => entry(p.href, { lastModified: day(`${p.date}-15`), priority: 0.7, changeFrequency: "yearly", images: shot(p), langs: p.slug === EN_INDEXED_PROJECT ? LOCALES : ["es"] })),
     ...POSTS.flatMap((p) => entry(`/blog/${p.slug}`, { lastModified: day(p.updated ?? p.date), priority: 0.7, changeFrequency: "monthly", langs: p.langs })),
     ...LANDINGS.flatMap((l) =>
-      entry(l.path, { lastModified: content, priority: l.kind === "servicio" ? 0.8 : 0.7, changeFrequency: "monthly", langs: landingLangs(l) }),
+      entry(l.path, { lastModified: latest(CONTENT_UPDATED, l.updated ?? ""), priority: l.kind === "servicio" ? 0.8 : 0.7, changeFrequency: "monthly", langs: landingLangs(l) }),
     ),
     ...entry("/industrias", { lastModified: content, priority: 0.7, changeFrequency: "monthly", langs: ["es"] }),
     ...entry("/testimonios", { lastModified: content, priority: 0.6, changeFrequency: "monthly" }),
-    ...entry("/preguntas-frecuentes", { lastModified: content, priority: 0.7, changeFrequency: "monthly" }),
+    // 2026-12-22: pregunta sobre prácticas y pasantías.
+    ...entry("/preguntas-frecuentes", { lastModified: latest(CONTENT_UPDATED, "2026-12-22"), priority: 0.7, changeFrequency: "monthly" }),
     ...entry("/autores/keyner-trillos", { lastModified: lastPost, priority: 0.5, changeFrequency: "monthly" }),
     ...entry("/politica-de-privacidad", { lastModified: content, priority: 0.2, changeFrequency: "yearly" }),
   ];

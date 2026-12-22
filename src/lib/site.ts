@@ -33,7 +33,8 @@ export const SITE = {
 export const GOOGLE_VERIFICATION = "dqsrEf4u6-TWpy3i2r3S-BJbGb7LV6J7cWob35JSKD4";
 
 /**
- * Fecha de la última revisión del contenido de las páginas fijas (servicios, ciudades, precios…).
+ * Fecha de la última revisión del contenido de las páginas fijas (nosotros, precios, industrias…).
+ * Cada landing (servicio, industria, ciudad o país) lleva la suya en `updated`.
  * Va en el <lastmod> del sitemap: cámbiala solo cuando edites ese contenido. Si cambiara en cada
  * despliegue, Google dejaría de confiar en las fechas del sitemap.
  */
@@ -42,6 +43,9 @@ export const CONTENT_UPDATED = "2026-11-11";
 /** Enlace de WhatsApp con mensaje prellenado. */
 export const wa = (text = "Hola K&T Code, quiero cotizar un proyecto.") =>
   `https://wa.me/${SITE.phoneRaw}?text=${encodeURIComponent(text)}`;
+
+/** Enlace de correo con el asunto ya escrito: separa a los clientes de los demás mensajes de la bandeja. */
+export const mail = (subject: string) => `mailto:${SITE.email}?subject=${encodeURIComponent(subject)}`;
 
 export const INDUSTRIES = [
   "Salud y clínicas",

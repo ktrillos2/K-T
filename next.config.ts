@@ -129,6 +129,12 @@ const toSpanishArticle = ([source, destination]: [string, string]): [string, str
   return [source, LEGACY_MAP.get(es) ?? es];
 };
 
+/**
+ * Subdominios que muestran una copia completa del sitio (Google llegó a mostrar fabrica.kytcode.lat).
+ * Cada dirección pasa a la misma en www. /api queda fuera por si algún servicio llama a esas direcciones.
+ */
+const COPY_HOSTS = ["webs.kytcode.lat", "fabrica.kytcode.lat"];
+
 const nextConfig: NextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
@@ -136,6 +142,12 @@ const nextConfig: NextConfig = {
   experimental: { inlineCss: true },
   async redirects() {
     return [
+      ...COPY_HOSTS.map((value) => ({
+        source: "/:path((?!api/).*)",
+        has: [{ type: "host" as const, value }],
+        destination: "https://www.kytcode.lat/:path",
+        permanent: true,
+      })),
       ...EN_RETIRED.map(toSpanishArticle).map(([source, destination]) => ({ source, destination, permanent: true })),
       // Las mismas URL en inglés que estaban en LEGACY: aquí van primero, con el artículo en español como destino.
       ...LEGACY.filter(([source, destination]) => source.startsWith("/en/blog/") && destination === "/en/blog")

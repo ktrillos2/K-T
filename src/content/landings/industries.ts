@@ -17,6 +17,7 @@ const RAW: Landing[] = [
   {
     kind: "industria",
     slug: "desarrollo-web-inmobiliarias",
+    updated: "2026-11-30",
     path: I("desarrollo-web-inmobiliarias"),
     color: "yellow",
     plan: "corporativo",
@@ -53,6 +54,7 @@ const RAW: Landing[] = [
   {
     kind: "industria",
     slug: "desarrollo-web-salud",
+    updated: "2026-11-19",
     path: I("desarrollo-web-salud"),
     color: "green",
     plan: "corporativo",
@@ -88,6 +90,7 @@ const RAW: Landing[] = [
   {
     kind: "industria",
     slug: "desarrollo-web-ingenieria",
+    updated: "2026-12-21",
     path: I("desarrollo-web-ingenieria"),
     color: "red",
     plan: "corporativo",
@@ -123,6 +126,7 @@ const RAW: Landing[] = [
   {
     kind: "industria",
     slug: "ecommerce-b2b",
+    updated: "2026-11-19",
     path: I("ecommerce-b2b"),
     color: "yellow",
     plan: "tienda",
@@ -158,6 +162,7 @@ const RAW: Landing[] = [
   {
     kind: "industria",
     slug: "desarrollo-web-turismo",
+    updated: "2026-12-21",
     path: I("desarrollo-web-turismo"),
     color: "green",
     plan: "corporativo",
@@ -193,6 +198,7 @@ const RAW: Landing[] = [
   {
     kind: "industria",
     slug: "desarrollo-web-automotriz",
+    updated: "2026-11-19",
     path: I("desarrollo-web-automotriz"),
     color: "red",
     plan: "tienda",
@@ -228,6 +234,7 @@ const RAW: Landing[] = [
   {
     kind: "industria",
     slug: "desarrollo-web-estetica",
+    updated: "2026-11-19",
     path: I("desarrollo-web-estetica"),
     color: "yellow",
     plan: "corporativo",
@@ -263,6 +270,7 @@ const RAW: Landing[] = [
   {
     kind: "industria",
     slug: "desarrollo-web-editorial",
+    updated: "2026-11-19",
     path: I("desarrollo-web-editorial"),
     color: "green",
     plan: "corporativo",

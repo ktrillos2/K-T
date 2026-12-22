@@ -1,13 +1,18 @@
 import type { Landing, LandingCopy } from "./types";
 
-/** Pregunta con respuesta directa (AEO): H2 en la página y la misma pregunta en el FAQPage. Solo con proyectos reales de la ciudad. */
+/** Pregunta con respuesta directa (AEO): H2 en la página y la misma pregunta en el FAQPage. Solo con proyectos reales; si ninguno es de la ciudad, la respuesta lo dice. */
 type CityAnswer = { id: string; q: string; a: string; points: string[] };
 
-type CityData = { slug: string; name: string; region: string; lat: number; lng: number; color: Landing["color"]; projects: string[]; sectors: string[]; intro: string; local: string; meet: string; answer?: CityAnswer };
+/** `title` y `description` van a Google: usan la búsqueda real de cada ciudad (Search Console) y el precio de partida. */
+type CityData = { slug: string; updated: string; title: string; description: string; name: string; region: string; lat: number; lng: number; color: Landing["color"]; projects: string[]; sectors: string[]; intro: string; local: string; meet: string; answer?: CityAnswer };
 
 const CITIES: CityData[] = [
   {
     slug: "cucuta",
+    updated: "2026-12-04",
+    // Es la sede: precio, plazo y «agencia local» para ganar el clic (Search Console, nov 2026: posición 1-2 en «paginas web en cucuta» con 0 clics).
+    title: "Páginas Web en Cúcuta desde $450.000 | Agencia Local",
+    description: "Agencia de páginas web con sede en Cúcuta: landing desde $450.000 COP lista en 7 a 12 días, tiendas virtuales y software a la medida. Reunión presencial o virtual.",
     name: "Cúcuta",
     region: "Norte de Santander",
     lat: 7.8939,
@@ -21,6 +26,9 @@ const CITIES: CityData[] = [
   },
   {
     slug: "bogota",
+    updated: "2026-12-22",
+    title: "Desarrollo web en Bogotá desde $450.000",
+    description: "Desarrollo web en Bogotá: landing desde $450.000 COP en 7 a 12 días, sitios corporativos, tiendas y software. Proyectos reales: CXellence Group y Motofox.",
     name: "Bogotá",
     region: "Cundinamarca",
     lat: 4.711,
@@ -45,6 +53,9 @@ const CITIES: CityData[] = [
   },
   {
     slug: "medellin",
+    updated: "2026-12-22",
+    title: "Desarrollo web en Medellín desde $450.000",
+    description: "Desarrollo web en Medellín: landing desde $450.000 COP en 7 a 12 días, tiendas virtuales y software a la medida. Proyectos reales: Telas Real y Psicowork.",
     name: "Medellín",
     region: "Antioquia",
     lat: 6.2442,
@@ -68,6 +79,9 @@ const CITIES: CityData[] = [
   },
   {
     slug: "cali",
+    updated: "2026-12-22",
+    title: "Páginas web en Cali desde $450.000",
+    description: "Páginas web en Cali hechas a tu medida: landing desde $450.000 COP en 7 a 12 días y tienda virtual desde $1.300.000 COP. En remoto, con avances en línea.",
     name: "Cali",
     region: "Valle del Cauca",
     lat: 3.4516,
@@ -78,9 +92,23 @@ const CITIES: CityData[] = [
     intro: "Trabajamos en remoto con empresas de Cali y del Valle del Cauca que necesitan una web propia: sitios corporativos, tiendas virtuales con pagos colombianos y software a la medida, con el mismo método y los mismos tiempos que en el resto del país.",
     local: "Para un negocio caleño, una web rápida con WhatsApp integrado y SEO local es la forma más directa de captar clientes en la ciudad y vender a todo Colombia.",
     meet: "Por videollamada, con entregas por etapas y revisiones en línea.",
+    // Search Console (14–20 dic 2026): «paginas web en cali» 19 impresiones (posición 46), «sitios web en cali» 11, «paginas web cali» 9, 0 clics.
+    answer: {
+      id: "cali-paginas-web",
+      q: "¿Quién hace páginas web en Cali?",
+      a: "K&T Code hace páginas web para empresas de Cali y del Valle del Cauca en remoto, desde Cúcuta. Una landing parte de $450.000 COP, una tienda virtual de $1.300.000 COP y un sitio corporativo de $2.500.000 COP. No tenemos oficina en Cali: nos reunimos por videollamada, revisas cada avance en línea y el código queda a tu nombre.",
+      points: [
+        "Si vendes al por mayor, mira [Telas Real](/proyectos/telas-real), de Medellín: catálogo de más de 850 referencias con filtros por composición y color y cotización por WhatsApp.",
+        "Si tienes una inmobiliaria, mira [Casa Medina](/proyectos/casa-medina), de Villavicencio: buscador por tipo, ubicación y operación, con una ficha por propiedad que Google puede mostrar.",
+        "Si organizas eventos con inscripciones, mira [GMX Gaming](/proyectos/gmx-gaming), de México: inscripción automática de equipos y panel para administrar los torneos.",
+      ],
+    },
   },
   {
     slug: "barranquilla",
+    updated: "2026-12-22",
+    title: "Desarrollo web en Barranquilla desde $450.000",
+    description: "Desarrollo web en Barranquilla: landing desde $450.000 COP en 7 a 12 días, catálogos B2B y tiendas virtuales. En remoto, con avances que revisas en línea.",
     name: "Barranquilla",
     region: "Atlántico",
     lat: 10.9685,
@@ -91,6 +119,17 @@ const CITIES: CityData[] = [
     intro: "Trabajamos en remoto con empresas de Barranquilla y la región Caribe: sitios corporativos para el sector logístico e industrial, catálogos B2B, tiendas virtuales y software a la medida.",
     local: "Para empresas de logística, industria y comercio, un catálogo técnico rápido y bien posicionado es una herramienta comercial que trabaja todos los días.",
     meet: "Por videollamada, con avances revisables en línea en cada etapa.",
+    // Search Console (14–20 dic 2026): «paginas web en barranquilla» 11 impresiones (posición 29), «desarrollo web en barranquilla» 10 (20), «agencia de desarrollo web en barranquilla» 8 (28), 0 clics.
+    answer: {
+      id: "barranquilla-agencia",
+      q: "¿Qué agencia hace desarrollo web en Barranquilla?",
+      a: "K&T Code hace desarrollo web para empresas de Barranquilla y del Atlántico en remoto, desde Cúcuta. Una landing parte de $450.000 COP, una tienda virtual de $1.300.000 COP y un sitio corporativo de $2.500.000 COP. No tenemos oficina en Barranquilla: las reuniones son por videollamada y revisas cada avance en línea antes de aprobarlo.",
+      points: [
+        "Si vendes repuestos o equipos, mira [OCC Partes](/proyectos/occ-partes), de Bogotá: buscador por referencia, ficha técnica por número de parte y cotización en pocos pasos.",
+        "Si manejas un catálogo industrial, mira [Eccodotaciones](/proyectos/eccodotaciones): equipos de protección en cinco áreas, filtros técnicos, pagos en línea e inventario.",
+        "Si transportas pasajeros o carga, mira [Aerolínea Santander](/proyectos/aerolinea-santander): una sola página con la flota, los destinos y los canales de contacto.",
+      ],
+    },
   },
 ];
 
@@ -193,12 +232,8 @@ This case describes our development collaboration on the event platform; it does
 };
 
 const copy = (c: CityData): LandingCopy => ({
-  // Cúcuta es la sede: título y descripción con precio, plazo y "agencia local" para ganar el clic
-  // (Search Console, nov 2026: posición 1-2 en "paginas web en cucuta" con 0 clics).
-  title: c.slug === "cucuta" ? "Páginas Web en Cúcuta desde $450.000 | Agencia Local" : `Diseño y desarrollo de páginas web en ${c.name}`,
-  description: c.slug === "cucuta"
-    ? "Agencia de páginas web con sede en Cúcuta: landing desde $450.000 COP lista en 7 a 12 días, tiendas virtuales y software a la medida. Reunión presencial o virtual."
-    : `Páginas web, tiendas virtuales y software a la medida para empresas de ${c.name}, ${c.region}. Diseño único, carga en menos de un segundo y SEO local. Landing desde $450.000 COP.`,
+  title: c.title,
+  description: c.description,
   eyebrow: `desarrollo web · ${c.name.toLowerCase()}, ${c.region.toLowerCase()}`,
   h1: `Desarrollo de páginas web en ${c.name}`,
   lead: c.intro,
@@ -270,6 +305,7 @@ export const CITY_LANDINGS: Landing[] = CITIES.map((c) => ({
   kind: "ciudad",
   slug: `desarrollo-web-${c.slug}`,
   path: `/desarrollo-web-${c.slug}`,
+  updated: c.updated,
   color: c.color,
   plan: "corporativo",
   serviceType: `Desarrollo web en ${c.name}`,
