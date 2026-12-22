@@ -59,6 +59,7 @@ Base: auditoría del 14 nov 2026 (`docs/seo/kytcode.lat-audit/`, 74/100) y Searc
 31. ✅ 2026-12-22 (en parte) · **Dominios** (`/blog/que-es-un-dominio-web-como-elegir`, «dominios de internet» 31, «dominios para paginas web» 24, «dominio web» 23, posición 25–31; y la copia vieja en `fabrica.kytcode.lat` con 39 impresiones): respuesta directa «¿Qué es un dominio web?» arriba; revisar por qué `fabrica.kytcode.lat` sigue en Google (¿redirige al dominio principal?). Hecho el 2026-12-22: `fabrica` y `webs` redirigen con 308 a `www`. La respuesta directa quedó el 2026-12-22 (auditoría mensual).
 
 32. **Respuesta de una frase bajo los H2 en pregunta** de servicios e industrias («¿Qué incluye una landing page?», «¿Qué debe tener una página web para el sector…?»): 28 encabezados pasan directo a las tarjetas, sin un párrafo que un buscador con IA pueda citar. Requiere decidir el diseño (un párrafo de 40–60 palabras entre el título y las tarjetas).
+33. **Calculadora de ROI que no se ve:** 4 artículos usan `::widget roi-calculator` (`calcular-roi-automatizacion-software-ia`, `cuanto-cuesta-automatizar-procesos-ia-colombia` y `excel-vs-erp-vs-software-a-medida` en español e inglés), pero `src/components/blog/ArticleBody.tsx` no tiene ese componente y no se dibuja nada. En el primero el texto dice «Pon tus propios números». Crear el componente (como `price-calculator`) o quitar la llamada y esa frase.
 
 ### Baja
 
@@ -73,7 +74,6 @@ Base: auditoría del 14 nov 2026 (`docs/seo/kytcode.lat-audit/`, 74/100) y Searc
 - **Google Business Profile** (búsqueda del 2026-12-22): sin dirección ni área de servicio visibles y con el punto del mapa en el centro del país. Poner Cúcuta y su área metropolitana como área de servicio y pedir reseñas; por eso no sale en el mapa de «paginas web en cucuta».
 - Renombrar la página de Facebook a «K&T Code».
 - Perfiles con reseñas: Clutch, GoodFirms, Google Business Profile, LinkedIn de empresa y de Keyner.
-- Confirmar cifra y periodo del ejemplo de la distribuidora en `/blog/cuanto-cuesta-automatizar-procesos-ia-colombia` antes de volver a editar ese artículo.
 - Cifras reales por proyecto (contactos, pedidos, ventas) con su periodo.
 - Enlace de calendario (Cal.com o Calendly) para el botón «Agendar llamada» en /en.
 - Razón social y NIT; credenciales del autor para su página.
