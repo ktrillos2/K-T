@@ -26,11 +26,11 @@ Un chatbot de citas puede ser un flujo de botones (elige servicio, día y hora) 
 ## Las 3 formas de agendar por WhatsApp {#opciones}
 
 Tabla: Opciones para agendar citas por WhatsApp.
-| Opción | Cómo funciona | Para quién | Cuánto cuesta |
+| Opción | Cuánto cuesta | Cómo funciona | Para quién |
 |---|---|---|---|
-| App WhatsApp Business + respuestas rápidas | Mensaje de bienvenida automático y una persona agenda a mano | Negocios con pocas citas al día | La app es gratis |
-| Enlace a una herramienta de reservas | El bot o el mensaje de bienvenida envía un enlace a tu agenda en línea | Quien quiere automatizar sin desarrollo grande | Lo que cobre la herramienta. Una landing con reservas, desde {{cop:450000}} |
-| Bot con la API oficial conectado a tu calendario | Todo ocurre dentro del chat: horarios, reserva, recordatorios | Clínicas, cadenas y negocios con muchas citas | Desde {{cop:4500000}}, más el uso de la API |
+| App WhatsApp Business + respuestas rápidas | La app es gratis | Mensaje de bienvenida automático y una persona agenda a mano | Negocios con pocas citas al día |
+| Enlace a una herramienta de reservas | Lo que cobre la herramienta. Una landing con reservas, desde {{cop:450000}} | El bot o el mensaje de bienvenida envía un enlace a tu agenda en línea | Quien quiere automatizar sin desarrollo grande |
+| Bot con la API oficial conectado a tu calendario | Desde {{cop:4500000}}, más el uso de la API | Todo ocurre dentro del chat: horarios, reserva, recordatorios | Clínicas, cadenas y negocios con muchas citas |
 
 La app gratuita de WhatsApp Business permite mensajes de bienvenida, de ausencia y respuestas rápidas, pero **no consulta tu calendario**. Para un bot que reserve por sí solo se usa la **WhatsApp Business Platform** (la API oficial de Meta), directamente o a través de un proveedor.
 
