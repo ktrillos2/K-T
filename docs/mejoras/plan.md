@@ -71,7 +71,7 @@ Base: auditoría del 14 nov 2026 (`docs/seo/kytcode.lat-audit/`, 74/100) y Searc
 - **Google Business Profile** (búsqueda del 2026-12-22): sin dirección ni área de servicio visibles y con el punto del mapa en el centro del país. Poner Cúcuta y su área metropolitana como área de servicio y pedir reseñas; por eso no sale en el mapa de «paginas web en cucuta».
 - Renombrar la página de Facebook a «K&T Code».
 - Perfiles con reseñas: Clutch, GoodFirms, Google Business Profile, LinkedIn de empresa y de Keyner.
-- **Caso sin respaldo** en `/blog/cuanto-cuesta-automatizar-procesos-ia-colombia`: «una distribuidora en Bogotá… recuperó $8.500.000 en menos de 3,4 meses» no aparece en ningún proyecto del repositorio. Confirmar que es real o quitarlo.
+- Confirmar cifra y periodo del ejemplo de la distribuidora en `/blog/cuanto-cuesta-automatizar-procesos-ia-colombia` antes de volver a editar ese artículo.
 - Cifras reales por proyecto (contactos, pedidos, ventas) con su periodo.
 - Enlace de calendario (Cal.com o Calendly) para el botón «Agendar llamada» en /en.
 - Razón social y NIT; credenciales del autor para su página.
