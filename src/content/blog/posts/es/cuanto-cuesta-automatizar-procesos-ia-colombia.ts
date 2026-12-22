@@ -38,8 +38,6 @@ Tabla: Rangos de referencia en Colombia (2026).
 - **Ahorro mensual** = (horas ahorradas × costo por hora) + ventas capturadas fuera de horario.
 - **Periodo de recuperación** = inversión inicial ÷ (ahorro mensual − costo de operación).
 
-Ejemplo: una distribuidora en Bogotá con 60 cotizaciones diarias que perdía contactos de noche recuperó **$8.500.000 en menos de 3,4 meses** con un agente de ventas por WhatsApp 24/7.
-
 ::widget roi-calculator
 
 Mira el paso a paso en [cómo calcular el ROI](/blog/calcular-roi-automatizacion-software-ia) o qué es un [agente de IA para empresas](/blog/agentes-ia-empresas-colombia).
