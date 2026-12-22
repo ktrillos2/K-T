@@ -33,7 +33,7 @@ LCP 1,1–1,3 s y CLS 0 en todas. Las correcciones no tocan el rendimiento: las 
 | Enlaces internos que redirigen | 11 | 0 |
 | Páginas del sitemap sin ningún enlace interno | 2 (autor, es/en) | 0 |
 | Páginas en inglés con subtítulos en español | 1 | 0 |
-| Páginas que se desplazan de lado en celular (360–390 px; sin contar artículos ni proyectos) | 16 | 0 |
+| Páginas que se desplazan de lado en celular (360–390 px; sin contar artículos ni proyectos) | 17 | 0 |
 | Títulos de más de 65 caracteres | 25 | 18 |
 | Preguntas en H2/H3 con respuesta de 40–60 palabras | 17 de 76 | 32 de 77 |
 | JSON-LD inválido, H1 repetido, canonical o hreflang con fallas | 0 | 0 |
@@ -49,7 +49,7 @@ Las 141 páginas con `FAQPage` (553 preguntas) muestran exactamente el mismo tex
 | Autoridad de dominio | 13 | 10 |
 | Enlaces / dominios que enlazan | 800 / 37 | 1.219 / 141 |
 
-De las 57, 47 están fuera del top 50 aproximado (último grupo que reporta la herramienta) y la mayoría de las que muestra son de «qué es una API».
+De las 57, 47 están en el grupo de peores posiciones que reporta la herramienta, y la mayoría de las que muestra son de «qué es una API».
 
 ## Qué se corrigió
 

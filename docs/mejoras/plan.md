@@ -58,7 +58,7 @@ Base: auditoría del 14 nov 2026 (`docs/seo/kytcode.lat-audit/`, 74/100) y Searc
 30. **«landing page colombia»** (`/servicios/landing-pages`, 21 impresiones en posición 19,9): H2 «¿Cuánto cuesta una landing page en Colombia?» con respuesta directa y precio con `pricing.ts`, si no existe ya.
 31. ✅ 2026-12-22 (en parte) · **Dominios** (`/blog/que-es-un-dominio-web-como-elegir`, «dominios de internet» 31, «dominios para paginas web» 24, «dominio web» 23, posición 25–31; y la copia vieja en `fabrica.kytcode.lat` con 39 impresiones): respuesta directa «¿Qué es un dominio web?» arriba; revisar por qué `fabrica.kytcode.lat` sigue en Google (¿redirige al dominio principal?). Hecho el 2026-12-22: `fabrica` y `webs` redirigen con 308 a `www`. La respuesta directa quedó el 2026-12-22 (auditoría mensual).
 
-32. **Respuesta de una frase bajo los H2 en pregunta** de servicios e industrias («¿Qué incluye una landing page?», «¿Qué debe tener una página web para el sector…?»): 32 encabezados pasan directo a las tarjetas, sin un párrafo que un buscador con IA pueda citar. Requiere decidir el diseño (un párrafo de 40–60 palabras entre el título y las tarjetas).
+32. **Respuesta de una frase bajo los H2 en pregunta** de servicios e industrias («¿Qué incluye una landing page?», «¿Qué debe tener una página web para el sector…?»): 28 encabezados pasan directo a las tarjetas, sin un párrafo que un buscador con IA pueda citar. Requiere decidir el diseño (un párrafo de 40–60 palabras entre el título y las tarjetas).
 
 ### Baja
 
