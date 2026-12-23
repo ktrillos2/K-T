@@ -12,7 +12,7 @@ Base: auditoría del 14 nov 2026 (`docs/seo/kytcode.lat-audit/`, 74/100) y Searc
 - Animaciones sutiles; nada que haga lento el scroll en PC. Revisar en escritorio (1440 px) y celular (390 px).
 - K&T Code no ofrece prácticas ni pasantías y no publica vacantes: no crear contenido que atraiga hojas de vida y no quitar el aviso junto al correo.
 - Al editar una página de servicio, industria, ciudad o país, poner la fecha del día en su campo `updated` (es la fecha del sitemap).
-- No cambiar el título de una página más de una vez cada 4 semanas. **En observación hasta finales de enero:** Wompi, Cúcuta, Facebook Ads, software a medida, GEO vs. SEO, headless, y desde el 2026-12-22 Bogotá, Medellín, Cali, Barranquilla, mantenimiento web, automatizar con IA, chatbot de citas y `/servicios/landing-pages`.
+- No cambiar el título de una página más de una vez cada 4 semanas. **En observación hasta finales de enero:** Wompi, Cúcuta, Facebook Ads, software a medida, GEO vs. SEO, headless, y desde el 2026-12-22 Bogotá, Medellín, Cali, Barranquilla, mantenimiento web, automatizar con IA, chatbot de citas y `/servicios/landing-pages`, y desde el 2026-12-23 `/servicios/tiendas-virtuales`.
 - No inventar cifras, clientes, reseñas, direcciones, NIT ni precios de terceros. Lo que necesita datos del dueño va en «Necesita al dueño».
 - Precios propios con `src/lib/pricing.ts` y el marcador `{{cop:N}}` en el blog.
 - Textos según `docs/blog/escritura-natural.md` (que no suenen a IA).
@@ -62,6 +62,9 @@ Base: auditoría del 14 nov 2026 (`docs/seo/kytcode.lat-audit/`, 74/100) y Searc
 33. **Calculadora de ROI que no se ve:** 4 artículos usan `::widget roi-calculator` (`calcular-roi-automatizacion-software-ia`, `cuanto-cuesta-automatizar-procesos-ia-colombia` y `excel-vs-erp-vs-software-a-medida` en español e inglés), pero `src/components/blog/ArticleBody.tsx` no tiene ese componente y no se dibuja nada. En el primero el texto dice «Pon tus propios números». Crear el componente (como `price-calculator`) o quitar la llamada y esa frase.
 34. **«pauta facebook»** (`/servicios/administracion-de-ads`, 16 impresiones en posición 30, 0 clics): H2 «¿Cuánto cuesta la pauta en Facebook?» que separe el pago a Meta de la administración mensual, sin repetir el artículo de Facebook Ads (en observación).
 35. **«agencia de inteligencia artificial»** (12 impresiones en posición 16,3, 0 clics): revisar qué página sale y si conviene responderla desde un servicio con proyectos reales.
+36. ✅ 2026-12-23 · **Tiendas virtuales** (`/servicios/tiendas-virtuales`, 91 impresiones, 3 clics, posición 19,8): casos reales con rango de precio, «¿Tienda con pago en línea o catálogo con WhatsApp?» y pregunta sobre otras ciudades. Medir a finales de enero.
+37. **«seo para empresas de desarrollo de software nearshore»** (67 impresiones entre tres variantes, posición 15–23, 0 clics): sale el artículo de nearshore, que habla de contratar desarrolladores y no de SEO. Decidir si conviene una sección en `/servicios/seo-tecnico` sobre SEO para empresas de software.
+38. **Precio de página web en México** (`/blog/precio-pagina-web-mexico`, 105 impresiones, posición 17,4, 0 clics): «precio pagina web» 15 (12,6) y «cuanto cuesta una pagina web en mexico» 8 (20,9). Revisar la respuesta directa y sumar los proyectos de México (GMX Gaming, Brambila's Inmobiliaria).
 
 ### Baja
 

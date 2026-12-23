@@ -123,7 +123,7 @@ Si no tienes los textos listos, escríbenos igual: con esas respuestas armamos j
   {
     kind: "servicio",
     slug: "tiendas-virtuales",
-    updated: "2026-12-22",
+    updated: "2026-12-23",
     path: S("tiendas-virtuales"),
     color: "yellow",
     plan: "tienda",
@@ -167,6 +167,31 @@ Tabla: Costos de tener una tienda virtual a la medida en Colombia (2026).
 
 Si ya tienes una tienda en WooCommerce o Shopify y el problema es que carga lento, no hay que empezar de cero: mira [qué es headless commerce y cuándo conviene](/servicios/woocommerce-headless#que-es).
 
+## ¿Qué tiendas virtuales ha hecho K&T Code? {#casos}
+
+K&T Code ha publicado siete tiendas y catálogos en línea para empresas de Colombia, de sectores como telas, accesorios para moto, moda, cortinas y repuestos. Las siete costaron entre $1.300.000 y $1.650.000 COP, sin contar dominio, hosting ni comisiones de la pasarela. Estas son cinco de ellas:
+
+- [Telas Real](/proyectos/telas-real), Medellín: catálogo mayorista con más de 850 referencias, filtros por composición y color, y cotización por WhatsApp. Reemplazó un WordPress lento y pasó de 32 a 97 en PageSpeed.
+- [Motofox](/proyectos/motofox), Bogotá: accesorios para motociclistas, con búsqueda instantánea y una compra de pocos pasos.
+- [Eccodotaciones](/proyectos/eccodotaciones): equipos de protección para empresas en cinco áreas, con pasarela de pagos y gestor de inventario.
+- [Eklipse Home Textil](/proyectos/eklipse-home-textil), Chía: cortinas en un catálogo visual sin carrito, que lleva a cada interesado con un asesor por WhatsApp.
+- [OCC Partes](/proyectos/occ-partes), Bogotá: repuestos para maquinaria Volvo, con buscador por referencia y solicitud de cotización.
+
+## ¿Tienda con pago en línea o catálogo con WhatsApp? {#pago-o-catalogo}
+
+Elige una tienda con pago en línea si tus precios son fijos y el cliente puede decidir sin hablar contigo. Elige un catálogo con WhatsApp si vendes por mayor, a la medida o con precios que cambian según la cantidad. También puedes tener los dos: carrito para el público y cotización para mayoristas.
+
+Tabla: Cuándo conviene una tienda con pago en línea y cuándo un catálogo con pedidos por WhatsApp.
+| | Tienda con pago en línea | Catálogo con WhatsApp |
+|---|---|---|
+| Precio del producto | Fijo y visible | Depende de cantidad, medidas o cliente |
+| Quién cierra la venta | El cliente, a cualquier hora | Un asesor, en horario de atención |
+| Cómo te pagan | PSE, Nequi o tarjeta | Lo acuerdas en el chat |
+| Comisión de pasarela | Sí, por cada venta | No, si te pagan por fuera de una pasarela |
+| Ejemplo nuestro | Motofox | Telas Real y Eklipse Home Textil |
+
+Si dudas, revisa tus últimos pedidos por WhatsApp. Cuando casi todos terminan en «¿cuánto vale y cómo pago?», el pago en línea te quita ese trabajo. Cuando cada uno necesita una cotización distinta, empieza por el catálogo.
+
 ## Tienda a la medida vs. Shopify vs. vender solo por Instagram o WhatsApp {#comparativa}
 
 Tabla: Diferencias entre una tienda virtual a la medida, una tienda en Shopify y vender solo por redes sociales.
@@ -198,7 +223,9 @@ Si vendes pocos productos y apenas empiezas, vender por WhatsApp puede bastar. C
 
 Con eso armamos la cotización final y el plan de entrega.`,
         faqs: [
-          { q: "¿Cuánto cuesta una tienda virtual en Colombia?", a: "Con K&T Code parte de $1.300.000 COP, con pasarelas colombianas integradas y sin comisión de plataforma por cada venta. A eso se suman el dominio, el hosting y la comisión de la pasarela." },
+          { q: "¿Cuánto cuesta una tienda virtual en Colombia?", a: "Con K&T Code parte de $1.300.000 COP, con pasarelas colombianas integradas y sin comisión de plataforma por cada venta. Las que hemos entregado costaron entre $1.300.000 y $1.650.000 COP. A eso se suman el dominio, el hosting y la comisión de la pasarela." },
+          { q: "¿Hacen tiendas virtuales en Medellín, Bogotá y otras ciudades?", a: "Sí. Estamos en Cúcuta y trabajamos en remoto con empresas de toda Colombia, por videollamada y WhatsApp. Telas Real es de Medellín, Motofox y OCC Partes son de Bogotá, y Eklipse Home Textil es de Chía. El precio de partida es el mismo en cualquier ciudad: $1.300.000 COP." },
+          { q: "¿Puedo tener un catálogo sin pago en línea?", a: "Sí. El catálogo muestra tus productos y cada interesado te escribe por WhatsApp para cotizar. Conviene si vendes por mayor o a la medida. El pago en línea se puede agregar después sin rehacer la tienda." },
           { q: "¿Cuánto tarda en estar lista una tienda virtual?", a: "Entre 25 y 40 días, contados desde que tenemos los productos, las fotos y los textos. Un catálogo con cientos de referencias o venta mayorista puede tomar más." },
           { q: "¿Cobran comisión por cada venta?", a: "No. K&T Code no cobra comisión por tus ventas. Solo pagas la comisión de la pasarela de pagos (Wompi, Bold, PayU o Mercado Pago) por cada transacción." },
           { q: "¿Es mejor una tienda a la medida o Shopify?", a: "Shopify cobra una suscripción mensual en dólares (desde USD 39) y una comisión extra de 0,6% a 2% si usas una pasarela externa. Una tienda a la medida tiene un pago único, sin comisión de plataforma, con diseño propio y los datos de tus clientes a tu nombre." },

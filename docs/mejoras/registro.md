@@ -2,6 +2,15 @@
 
 Lo más nuevo arriba. Formato: fecha · mejora · archivos · cómo se verificó · resultado (antes → después si hay medición).
 
+## 2026-12-23 · Casos reales y «¿pago en línea o catálogo con WhatsApp?» en /servicios/tiendas-virtuales (Search Console)
+
+- Search Console (23 nov–20 dic 2026, 28 días, todo el sitio): 38 clics, 10.919 impresiones, CTR 0,35 %, posición media 14,2. Antes (22 nov–19 dic): 41 clics, 11.044 impresiones, CTR 0,37 %, posición 14,1. El periodo incluye la actualización principal de Google del 2 al 18 de diciembre: no sirve para juzgar cambios.
+- Qué (SEO + AEO + contactos): dos secciones nuevas en la versión en español. «¿Qué tiendas virtuales ha hecho K&T Code?» con respuesta directa, el rango real de lo que costaron ($1.300.000 a $1.650.000, dato ya publicado en el artículo de datos reales) y cinco proyectos enlazados a su caso; «¿Tienda con pago en línea o catálogo con WhatsApp?» con respuesta directa y tabla. Preguntas frecuentes de 7 a 9: otras ciudades (Medellín, Bogotá) y catálogo sin pago en línea; la de precio suma el rango real. La versión en inglés y el título no cambian.
+- Dato: es el servicio con más clics (3) y 91 impresiones, en posición 19,8; «tiendas virtuales» 11 impresiones (24,5) y «tiendas virtuales en medellin» 6 (26,8). La página solo nombraba un proyecto en el texto y no decía nada de Medellín.
+- Archivos: `src/content/landings/services.ts`.
+- Verificación: `pnpm typecheck` y `pnpm build` limpios; 200 en la página (es/en) y en los 5 casos enlazados; un solo H1; FAQPage con 9 preguntas; capturas en 1440 y 390 px sin scroll horizontal; en consola solo los recursos externos que bloquea el entorno, igual que antes; `revisar-texto-blog.mjs` en OK.
+- Revisar a finales de enero: posición de «tiendas virtuales» y «tiendas virtuales en medellin» (meta: top 15) y clics de la página.
+
 ## 2026-12-22 · Precio, casos reales y comparación en /servicios/landing-pages (Search Console)
 
 - Search Console (22 nov–19 dic 2026, 28 días, todo el sitio): 41 clics, 11.044 impresiones, CTR 0,37 %, posición media 14,1. Antes (18 nov–15 dic): 50 clics, 11.592 impresiones, CTR 0,43 %, posición 13,3. El periodo incluye la actualización principal de Google del 2 al 18 de diciembre: no sirve para juzgar cambios.
