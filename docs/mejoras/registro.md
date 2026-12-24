@@ -2,6 +2,16 @@
 
 Lo más nuevo arriba. Formato: fecha · mejora · archivos · cómo se verificó · resultado (antes → después si hay medición).
 
+## 2026-12-24 · Casos reales y «¿página web o aplicación web?» en /servicios/desarrollo-web-a-medida (Search Console)
+
+- Search Console (24 nov–21 dic 2026, 28 días, todo el sitio): 39 clics, 10.741 impresiones, CTR 0,36 %, posición media 14,4. Antes (23 nov–20 dic): 38 clics, 10.919 impresiones, CTR 0,35 %, posición 14,2. El periodo incluye la actualización principal de Google del 2 al 18 de diciembre: no sirve para juzgar cambios.
+- Qué (SEO + AEO + contactos, punto 1 del plan): dos secciones nuevas en la versión en español. «¿Qué páginas web a la medida ha hecho K&T Code?» con respuesta directa y cinco proyectos enlazados a su caso; «¿Necesitas una página web o una aplicación web a la medida?» con respuesta directa, tabla y enlaces a software a medida y sitio corporativo. Preguntas frecuentes de 7 a 9: rehacer una página de WordPress o Wix, y página web frente a aplicación web. La versión en inglés y el título (cambiado el 2026-12-22) no cambian.
+- Qué (enlaces internos): los artículos «a medida vs. plantillas» y «Wix vs. WordPress» (español) no enlazaban a este servicio y ahora sí. No cambian de fecha.
+- Dato: 36 impresiones, 0 clics, posición 24,6; «desarrollo web a medida» 15 impresiones (30,9), «diseño web a medida» 2 (40), «desarrollo aplicaciones web a medida» 1 (66). Google ya la muestra (antes estaba «rastreada sin indexar»), pero no contaba ningún caso en el texto.
+- Archivos: `src/content/landings/services.ts`, `src/content/blog/posts/desarrollo-web-medida-vs-plantillas.ts`, `src/content/blog/posts/es/wix-vs-wordpress-diferencias-precios.ts`.
+- Verificación: `pnpm typecheck` y `pnpm build` limpios; 200 en la página (es/en), en los dos artículos y en los enlaces nuevos; un solo H1; FAQPage con 9 preguntas; capturas en 1440 y 390 px sin scroll horizontal (el «antes», del sitio publicado); en consola solo los recursos externos que bloquea el entorno, igual que antes; `revisar-texto-blog.mjs` en OK.
+- Revisar a finales de enero: posición de «desarrollo web a medida» (meta: top 15) y primeros clics de la página.
+
 ## 2026-12-23 · Casos reales y «¿pago en línea o catálogo con WhatsApp?» en /servicios/tiendas-virtuales (Search Console)
 
 - Search Console (23 nov–20 dic 2026, 28 días, todo el sitio): 38 clics, 10.919 impresiones, CTR 0,35 %, posición media 14,2. Antes (22 nov–19 dic): 41 clics, 11.044 impresiones, CTR 0,37 %, posición 14,1. El periodo incluye la actualización principal de Google del 2 al 18 de diciembre: no sirve para juzgar cambios.

@@ -26,7 +26,7 @@ Con Wix, migrar significa reconstruir el sitio desde cero porque no hay forma de
 
 ## ¿Hay una tercera opción? {#a-la-medida}
 
-Un sitio a la medida no depende de ninguna plataforma: el código es tuyo, se optimiza para tu negocio y no pagas licencias. Compáralo con nuestro [análisis de desarrollo a la medida vs. plantillas](/blog/desarrollo-web-medida-vs-plantillas).
+Un sitio a la medida no depende de ninguna plataforma: el código es tuyo, se optimiza para tu negocio y no pagas licencias. Compáralo con nuestro [análisis de desarrollo a la medida vs. plantillas](/blog/desarrollo-web-medida-vs-plantillas) o mira cuánto cuesta un [desarrollo web a la medida](/servicios/desarrollo-web-a-medida).
 
 ::widget template-vs-custom
 `,

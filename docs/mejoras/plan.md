@@ -12,7 +12,7 @@ Base: auditoría del 14 nov 2026 (`docs/seo/kytcode.lat-audit/`, 74/100) y Searc
 - Animaciones sutiles; nada que haga lento el scroll en PC. Revisar en escritorio (1440 px) y celular (390 px).
 - K&T Code no ofrece prácticas ni pasantías y no publica vacantes: no crear contenido que atraiga hojas de vida y no quitar el aviso junto al correo.
 - Al editar una página de servicio, industria, ciudad o país, poner la fecha del día en su campo `updated` (es la fecha del sitemap).
-- No cambiar el título de una página más de una vez cada 4 semanas. **En observación hasta finales de enero:** Wompi, Cúcuta, Facebook Ads, software a medida, GEO vs. SEO, headless, y desde el 2026-12-22 Bogotá, Medellín, Cali, Barranquilla, mantenimiento web, automatizar con IA, chatbot de citas y `/servicios/landing-pages`, y desde el 2026-12-23 `/servicios/tiendas-virtuales`.
+- No cambiar el título de una página más de una vez cada 4 semanas. **En observación hasta finales de enero:** Wompi, Cúcuta, Facebook Ads, software a medida, GEO vs. SEO, headless, y desde el 2026-12-22 Bogotá, Medellín, Cali, Barranquilla, mantenimiento web, automatizar con IA, chatbot de citas y `/servicios/landing-pages`, y desde el 2026-12-23 `/servicios/tiendas-virtuales` y desde el 2026-12-24 `/servicios/desarrollo-web-a-medida`.
 - No inventar cifras, clientes, reseñas, direcciones, NIT ni precios de terceros. Lo que necesita datos del dueño va en «Necesita al dueño».
 - Precios propios con `src/lib/pricing.ts` y el marcador `{{cop:N}}` en el blog.
 - Textos según `docs/blog/escritura-natural.md` (que no suenen a IA).
@@ -24,7 +24,7 @@ Base: auditoría del 14 nov 2026 (`docs/seo/kytcode.lat-audit/`, 74/100) y Searc
 
 ### Alta
 
-1. **Servicio «Desarrollo web a medida»** (`/servicios/desarrollo-web-a-medida`): Google lo tenía «rastreado sin indexar». Darle contenido propio (para quién es, proceso, plazos reales, preguntas frecuentes, proyectos relacionados) y enlazarlo desde 3–5 artículos indexados.
+1. ✅ 2026-12-24 · **Servicio «Desarrollo web a medida»** (`/servicios/desarrollo-web-a-medida`): Google lo tenía «rastreado sin indexar». Darle contenido propio (para quién es, proceso, plazos reales, preguntas frecuentes, proyectos relacionados) y enlazarlo desde 3–5 artículos indexados. Hecho: ya aparece en Google (36 impresiones, posición 24,6); casos reales, página frente a aplicación web, 2 preguntas y 2 enlaces más desde artículos. Medir a finales de enero.
 2. **Páginas en inglés con poco valor propio:** listar las /en que son traducción de temas solo colombianos (PSE, Nequi, DIAN, ciudades). Ponerles `noindex` o ampliarlas para lectores de EE. UU. Revisar `/en/servicios`, `/en/industrias`, `/en/servicios/software-a-medida` (rastreadas sin indexar).
 3. **/en para empresas de EE. UU.:** ECG Construction como primer caso en `/en` y `/en/proyectos`; bloque «Cómo trabajamos con equipos de EE. UU.» (horario, idioma, pagos en USD, contrato). Paquetes en USD claros.
 4. ✅ 2026-12-15 (en parte) · **Comparativa de pasarelas** (`/blog/wompi-vs-mercado-pago-vs-payu-colombia`, la que más clics trae): sumar Bold y ePayco solo con tarifas de sus páginas oficiales, tabla por medio de pago y llamado a tienda virtual. Si en diciembre el CTR sigue bajo, probar el título «Wompi vs Mercado Pago vs PayU: comisiones 2026». Hecho el 2026-12-15: H2 «¿Cuál es la diferencia entre Wompi y Mercado Pago?» y «¿Qué pasarela cobra menos comisión en Colombia?» con respuesta directa y FAQ. El título se cambió el 2026-11-30, así que no se tocó: medir en enero. Falta: Bold y ePayco con tarifas oficiales.
@@ -65,6 +65,7 @@ Base: auditoría del 14 nov 2026 (`docs/seo/kytcode.lat-audit/`, 74/100) y Searc
 36. ✅ 2026-12-23 · **Tiendas virtuales** (`/servicios/tiendas-virtuales`, 91 impresiones, 3 clics, posición 19,8): casos reales con rango de precio, «¿Tienda con pago en línea o catálogo con WhatsApp?» y pregunta sobre otras ciudades. Medir a finales de enero.
 37. **«seo para empresas de desarrollo de software nearshore»** (67 impresiones entre tres variantes, posición 15–23, 0 clics): sale el artículo de nearshore, que habla de contratar desarrolladores y no de SEO. Decidir si conviene una sección en `/servicios/seo-tecnico` sobre SEO para empresas de software.
 38. **Precio de página web en México** (`/blog/precio-pagina-web-mexico`, 105 impresiones, posición 17,4, 0 clics): «precio pagina web» 15 (12,6) y «cuanto cuesta una pagina web en mexico» 8 (20,9). Revisar la respuesta directa y sumar los proyectos de México (GMX Gaming, Brambila's Inmobiliaria).
+39. **«seo técnico en colombia»** (`/servicios/seo-tecnico`, 11 impresiones entre dos variantes, posición 21, 0 clics): respuesta directa de qué incluye, antes y después reales de PageSpeed (Telas Real, GMX Gaming, Qvareli) y pregunta sobre qué proveedor cambia el código y no solo entrega un informe. Se puede hacer junto con el punto 37.
 
 ### Baja
 

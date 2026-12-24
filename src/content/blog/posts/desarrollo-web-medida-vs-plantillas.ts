@@ -50,7 +50,7 @@ const es: PostBody = {
       ],
     },
     { type: "callout", tone: "info", title: "Un caso real", text: "Telas Real tenía un WordPress lento con más de 850 referencias. Lo reconstruimos a la medida con filtros instantáneos y cotización por WhatsApp." },
-    { type: "p", text: "Puedes ver el caso completo de [Telas Real](/proyectos/telas-real) y el de [GMX Gaming](/proyectos/gmx-gaming), que también dejó atrás un WordPress limitado." },
+    { type: "p", text: "Puedes ver el caso completo de [Telas Real](/proyectos/telas-real) y el de [GMX Gaming](/proyectos/gmx-gaming), que también dejó atrás un WordPress limitado. Si quieres precios y plazos, están en nuestro servicio de [desarrollo web a la medida](/servicios/desarrollo-web-a-medida)." },
     { type: "h2", id: "test", text: "¿Qué te conviene a ti?" },
     { type: "p", text: "Marca las afirmaciones que se cumplen en tu negocio. Si marcas tres o más, un desarrollo a la medida probablemente te dará mejor retorno." },
     {

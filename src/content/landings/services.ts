@@ -265,7 +265,7 @@ Con eso armamos la cotización final y el plan de entrega.`,
   {
     kind: "servicio",
     slug: "desarrollo-web-a-medida",
-    updated: "2026-12-22",
+    updated: "2026-12-24",
     path: S("desarrollo-web-a-medida"),
     color: "green",
     plan: "corporativo",
@@ -306,6 +306,31 @@ Tabla: Precios de partida y plazos de entrega de un desarrollo web a la medida e
 
 **Qué no está incluido:** el dominio, el hosting y las comisiones de la pasarela de pagos se pagan aparte y quedan a tu nombre. El mantenimiento es opcional, desde $180.000 COP al mes. El pago es 50% al iniciar y 50% al entregar.
 
+## ¿Qué páginas web a la medida ha hecho K&T Code? {#casos}
+
+Desde octubre de 2025, K&T Code ha publicado 18 sitios corporativos y plataformas a la medida para clientes de Colombia, Perú, México y Estados Unidos. Los que tienen el plazo publicado en su caso tomaron de 3 a 4 semanas. Estos cinco muestran qué se puede resolver con código propio:
+
+- [CXellence Group](/proyectos/cxellence-group), Bogotá: un portal que reúne las cuatro divisiones de una consultora en un solo sitio.
+- [Qvareli](/proyectos/qvareli), Bogotá: sitio para captar clientes empresariales. Pasó de 48 a 98 en PageSpeed móvil y su contenido principal carga en 0,68 segundos; antes tardaba 3,9.
+- [Casa Medina](/proyectos/casa-medina), Villavicencio: inmobiliaria con buscador, filtros por tipo y ubicación, y un catálogo que el cliente actualiza sin ayuda.
+- [GMX Gaming](/proyectos/gmx-gaming), México: torneos de videojuegos con inscripción automática y panel de administración. Reemplazó un WordPress lento: de 38 a 98 en PageSpeed.
+- [ECG Construction](/proyectos/ecg-construction), estado de Washington: sitio en inglés y español para un contratista, con una página por cada servicio y por cada ciudad que atiende.
+
+## ¿Necesitas una página web o una aplicación web a la medida? {#pagina-o-aplicacion}
+
+Necesitas una página web si quieres que te encuentren, te conozcan y te escriban. Necesitas una aplicación web si la gente va a entrar a hacer algo: reservar, inscribirse, consultar un pedido o manejar el inventario. Puedes empezar por la página y agregar la aplicación después, sobre el mismo código.
+
+Tabla: Diferencias entre una página web y una aplicación web a la medida.
+| | Página web a la medida | Aplicación web a la medida |
+|---|---|---|
+| Para qué sirve | Mostrar la empresa y recibir contactos | Hacer una tarea o manejar un proceso |
+| Quién la usa | Cualquier visitante | Clientes o empleados, casi siempre con usuario |
+| Precio de partida | {{cop:450000}} una landing, {{cop:2500000}} un sitio corporativo | {{cop:4500000}} |
+| Entrega | 7 a 25 días | 4 a 12 semanas, por etapas |
+| Ejemplo nuestro | Qvareli | GMX Gaming |
+
+Una señal clara: si hoy llevas ese proceso en Excel o en chats de WhatsApp, lo que buscas es un [software a medida](/servicios/software-a-medida). Si lo que te falta es que te encuentren y te pidan cotización, empieza por un [sitio corporativo](/servicios/diseno-web-corporativo).
+
 ## ¿Qué cambia el precio de una página web a la medida? {#que-cambia-el-precio}
 
 1. **Número de páginas y secciones:** no es lo mismo una página de aterrizaje que un sitio de ocho páginas con portafolio y blog.
@@ -326,7 +351,7 @@ Tabla: Diferencias entre contratar un desarrollo web a la medida, usar una plant
 | Continuidad | Equipo con método, garantías y soporte | La haces tú | Depende de su disponibilidad |
 | Costo inicial | Más alto | Más bajo | Intermedio |
 
-Si solo necesitas presencia rápida y no vas a crecer, una plantilla puede bastar. Si la web es una herramienta de ventas, si necesitas funciones propias o si ya tienes una web lenta, el desarrollo a la medida se paga solo con el tiempo.
+Si solo necesitas presencia rápida y no vas a crecer, una plantilla puede bastar. Lo explicamos punto por punto en [desarrollo a la medida vs. plantillas](/blog/desarrollo-web-medida-vs-plantillas). Si la web es una herramienta de ventas, si necesitas funciones propias o si ya tienes una web lenta, el desarrollo a la medida se paga solo con el tiempo.
 
 ## ¿Cuánto tarda un desarrollo web a la medida? {#plazos}
 
@@ -348,6 +373,8 @@ Ampliamos estos criterios en la guía [cómo elegir una empresa de desarrollo we
           { q: "¿Cuánto cuesta un desarrollo web a la medida en Colombia?", a: "En K&T Code parte de $450.000 COP para una landing page, $2.500.000 COP para un sitio corporativo, $1.300.000 COP para una tienda virtual y $4.500.000 COP para un software a medida. El precio final depende de páginas, catálogo e integraciones." },
           { q: "¿Cuánto tarda en estar lista mi página web?", a: "Una landing page toma de 7 a 12 días, un sitio corporativo de 15 a 25 días y una tienda virtual de 25 a 40 días, contados desde que tenemos tus textos e imágenes. Un software a medida toma de 4 a 12 semanas según el alcance." },
           { q: "¿Es más caro que una plantilla?", a: "Al inicio sí, pero evita licencias, plugins y rediseños, y suele vender más por su velocidad y diseño. Una landing a la medida parte de $450.000 COP." },
+          { q: "¿Pueden rehacer mi página actual de WordPress o Wix?", a: "Sí. Rehacemos el sitio con código propio, como hicimos con GMX Gaming y Telas Real, que venían de un WordPress lento: pasaron de 38 a 98 y de 32 a 97 en PageSpeed móvil." },
+          { q: "¿Cuál es la diferencia entre una página web y una aplicación web?", a: "Una página web muestra tu empresa y recibe contactos. Una aplicación web permite hacer tareas, como reservar, inscribirse o manejar inventario, casi siempre con usuario y contraseña. En K&T Code la página corporativa parte de $2.500.000 COP y la aplicación de $4.500.000 COP." },
           { q: "¿El código y el dominio quedan a mi nombre?", a: "Sí. El código, el dominio y las cuentas de hosting, analítica y pagos quedan a nombre de tu empresa. No hay licencias ni ataduras con nosotros." },
           { q: "¿Cómo se paga el proyecto?", a: "50% al iniciar y 50% al entregar. El dominio, el hosting y el mantenimiento opcional se pagan aparte." },
           { q: "¿Trabajan con empresas fuera de Cúcuta?", a: "Sí. Trabajamos en remoto con empresas de toda Colombia, Latinoamérica, España y Estados Unidos." },
