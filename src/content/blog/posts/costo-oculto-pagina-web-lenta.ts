@@ -62,6 +62,7 @@ const es: PostBody = {
       ],
     },
     { type: "p", text: "Un ejemplo: [GMX Gaming](/proyectos/gmx-gaming) pasó de 4,9 s a 0,59 s de carga al dejar un WordPress limitado por una plataforma a la medida, y automatizó sus inscripciones." },
+    { type: "p", text: "Si tu sitio ya existe y carga lento, mira [qué corregimos en un SEO técnico](/servicios/seo-tecnico) y los puntajes de PageSpeed de antes y después de cuatro clientes." },
     {
       type: "widget",
       name: "quiz",

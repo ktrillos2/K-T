@@ -70,6 +70,8 @@ Tabla: Servicios y precios de partida en tu moneda.
 
 En [precios](/precios) elige Estados Unidos para ver todos los planes en dólares, o mira [nuestros proyectos](/proyectos) en línea.
 
+¿Tu empresa es la que vende desarrollo nearshore y quieres que te encuentren? Mira [cómo hacer SEO para una empresa de software o nearshore](/servicios/seo-tecnico#empresas-de-software).
+
 ## Pon a prueba lo que aprendiste {#quiz}
 
 :::quiz

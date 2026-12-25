@@ -2,6 +2,16 @@
 
 Lo más nuevo arriba. Formato: fecha · mejora · archivos · cómo se verificó · resultado (antes → después si hay medición).
 
+## 2026-12-25 · Quién corrige el código, casos con PageSpeed y precio en /servicios/seo-tecnico (Search Console)
+
+- Search Console (25 nov–22 dic 2026, 28 días, todo el sitio): 40 clics, 10.629 impresiones, CTR 0,38 %, posición media 14,6. Antes (24 nov–21 dic): 39 clics, 10.741 impresiones, CTR 0,36 %, posición 14,4. El periodo incluye la actualización principal de Google del 2 al 18 de diciembre: no sirve para juzgar cambios.
+- Qué (SEO + AEO + contactos, puntos 37 y 39 del plan): la página no tenía cuerpo de texto propio, solo tarjetas. Cuatro secciones nuevas en la versión en español, cada una con respuesta directa: «¿Qué proveedor de SEO hace los cambios en el código?» (tabla informe frente a correcciones), «¿Qué sitios ha hecho más rápidos K&T Code?» (PageSpeed móvil antes y después de Telas Real, GMX Gaming, OCC Partes y Qvareli, de `src/lib/projects.ts`), «¿Cuánto cuesta el SEO técnico en Colombia?» (se cotiza; no hay precio de partida definido) y «¿Cómo hacer SEO para una empresa de software o nearshore?». Preguntas frecuentes de 3 a 6. La versión en inglés y el título no cambian.
+- Qué (enlaces internos): el artículo de nearshore enlaza a la sección para empresas de software y el de página web lenta (español), al servicio. No cambian de fecha.
+- Dato: 19 impresiones, 0 clics, posición 21,6; «seo técnico en colombia» y sin tilde 11 impresiones (21), «¿qué proveedor de seo puede mejorar un sitio con cambios de código y pruebas?» 4 (6). «seo para empresas de desarrollo de software nearshore» y variantes suman 77 impresiones (16 a 22), pero sale el artículo de nearshore, que no habla de SEO.
+- Archivos: `src/content/landings/services.ts`, `src/content/blog/posts/es/nearshore-desarrollo-web-latinoamerica.ts`, `src/content/blog/posts/costo-oculto-pagina-web-lenta.ts`.
+- Verificación: `pnpm typecheck` y `pnpm build` limpios; 200 en la página (es/en), en los dos artículos y en los enlaces internos de la página; un solo H1; FAQPage con 6 preguntas; capturas en 1440 y 390 px sin scroll horizontal (el «antes», del sitio publicado); en consola solo los recursos externos que bloquea el entorno, igual que antes; `revisar-texto-blog.mjs` en OK (un aviso de negritas que ya tenía el artículo de nearshore).
+- Revisar a finales de enero: posición de «seo técnico en colombia» (meta: top 10) y si la página empieza a salir para las búsquedas de nearshore.
+
 ## 2026-12-24 · Casos reales y «¿página web o aplicación web?» en /servicios/desarrollo-web-a-medida (Search Console)
 
 - Search Console (24 nov–21 dic 2026, 28 días, todo el sitio): 39 clics, 10.741 impresiones, CTR 0,36 %, posición media 14,4. Antes (23 nov–20 dic): 38 clics, 10.919 impresiones, CTR 0,35 %, posición 14,2. El periodo incluye la actualización principal de Google del 2 al 18 de diciembre: no sirve para juzgar cambios.

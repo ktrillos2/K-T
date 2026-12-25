@@ -770,7 +770,7 @@ A headless store with K&T Code starts at ${headlessUsd}, the base price of the S
   {
     kind: "servicio",
     slug: "seo-tecnico",
-    updated: "2026-11-19",
+    updated: "2026-12-25",
     path: S("seo-tecnico"),
     color: "green",
     serviceType: "SEO técnico y GEO",
@@ -796,7 +796,56 @@ A headless store with K&T Code starts at ${headlessUsd}, the base price of the S
         ],
         forWhoTitle: "¿Para quién es el SEO técnico y GEO?",
         forWho: ["Webs que no aparecen en Google", "Empresas que perdieron tráfico", "Marcas que quieren que la IA las recomiende", "Sitios que se van a migrar o rediseñar"],
+        body: `## ¿Qué proveedor de SEO hace los cambios en el código? {#cambios-en-el-codigo}
+
+K&T Code revisa tu sitio y también corrige el código. Somos un estudio de desarrollo web de Cúcuta que trabaja en remoto con empresas de toda Colombia. Arreglamos la indexación, la velocidad y los datos estructurados, probamos cada cambio antes de publicarlo y te mostramos la medición de antes y la de después.
+
+Muchas auditorías de SEO terminan en un PDF con una lista de errores. Si nadie en tu empresa programa, esa lista se queda guardada.
+
+Tabla: Diferencias entre recibir solo un informe de SEO y contratar un SEO técnico que corrige el código.
+| | Solo informe | SEO técnico con cambios en el código |
+|---|---|---|
+| Qué recibes | Una lista de errores | La lista y las correcciones publicadas |
+| Quién hace los arreglos | Tu equipo o tu programador | Nosotros |
+| Cómo se comprueba | Hay que pedir otra revisión | Se mide antes y después de cada cambio |
+| Cuándo conviene | Tienes un programador disponible | No tienes equipo técnico |
+
+## ¿Qué sitios ha hecho más rápidos K&T Code? {#casos}
+
+Estos cuatro sitios de clientes pasaron de menos de 50 a más de 95 puntos en PageSpeed móvil, la prueba de velocidad de Google que va de 0 a 100. En los cuatro se construyó un sitio nuevo con código propio. PageSpeed mide velocidad, no la posición en Google: ayuda a competir, pero no asegura un puesto.
+
+Tabla: PageSpeed móvil antes y después en proyectos de K&T Code.
+| Proyecto | Antes | Después | Qué cambió |
+|---|---|---|---|
+| [Telas Real](/proyectos/telas-real), Medellín | 32 | 97 | Catálogo de más de 850 referencias en lugar de un WordPress lento |
+| [GMX Gaming](/proyectos/gmx-gaming), México | 38 | 98 | La carga bajó de 4,9 a 0,59 segundos |
+| [OCC Partes](/proyectos/occ-partes), Bogotá | 46 | 98 | Una página por número de parte, que Google puede mostrar |
+| [Qvareli](/proyectos/qvareli), Bogotá | 48 | 98 | Datos estructurados de la organización y sus servicios |
+
+## ¿Cuánto cuesta el SEO técnico en Colombia? {#precio}
+
+En K&T Code el SEO técnico se cotiza según tu sitio, porque no es lo mismo revisar cinco páginas que un catálogo de cientos de productos. El precio depende del número de páginas, de la plataforma y de cuántos errores haya que corregir. Te lo confirmamos por escrito antes de empezar.
+
+A veces arreglar el sitio cuesta casi lo mismo que hacerlo de nuevo, sobre todo con plantillas pesadas y muchos plugins. Si es tu caso, te lo decimos. Un [sitio corporativo a la medida](/servicios/diseno-web-corporativo) parte de {{cop:2500000}} y una [tienda virtual](/servicios/tiendas-virtuales), de {{cop:1300000}}.
+
+Para cotizar, escríbenos con esto:
+
+1. La dirección de tu sitio y en qué está hecho, si lo sabes.
+2. Las tres búsquedas en las que quieres aparecer y en qué ciudad o país.
+3. Si tienes Google Search Console. Si no, lo configuramos al empezar.
+4. Si el tráfico bajó, desde qué fecha y qué cambió en el sitio por esos días.
+
+¿Quieres revisar algo por tu cuenta primero? Usa la lista de [por qué tu página web no aparece en Google](/blog/por-que-mi-pagina-web-no-aparece-en-google).
+
+## ¿Cómo hacer SEO para una empresa de software o nearshore? {#empresas-de-software}
+
+Una empresa de software necesita una página por cada servicio, por cada industria que atiende y por cada país donde vende, con casos reales en cada una. Si vende nearshore a Estados Unidos, la versión en inglés se escribe para ese comprador, no se traduce. Lo técnico va primero: que Google pueda leer todo el sitio.
+
+El error que más pesa en estos sitios es tener una sola página de «Servicios» con diez tecnologías en lista. Quien contrata busca algo concreto, como «desarrollo de software para clínicas», y esa lista no responde ninguna búsqueda. Empieza por los dos servicios que más vendes y dales su propia página.`,
         faqs: [
+          { q: "¿Qué proveedor de SEO puede mejorar mi sitio con cambios de código?", a: "K&T Code. Somos un estudio de desarrollo web: revisamos la indexación, la velocidad y los datos estructurados, corregimos el código y medimos antes y después de cada cambio. Trabajamos en remoto con empresas de toda Colombia." },
+          { q: "¿Cuánto cuesta el SEO técnico en Colombia?", a: "En K&T Code se cotiza según el número de páginas, la plataforma y los errores que haya que corregir. El precio se confirma por escrito antes de empezar." },
+          { q: "¿Trabajan en sitios que no hicieron ustedes?", a: "Sí, después de una revisión técnica. En plataformas cerradas como Wix o Shopify hay partes del código que no se pueden cambiar; en ese caso te decimos qué se puede corregir y qué no." },
           { q: "¿Qué diferencia hay entre SEO y GEO?", a: "El SEO busca posicionar tus páginas en los resultados de Google; el GEO busca que los asistentes de IA citen tu negocio dentro de sus respuestas. El SEO técnico es la base de ambos." },
           { q: "¿Cuánto tarda en verse el resultado?", a: "Las correcciones técnicas se notan en semanas; el posicionamiento sólido suele tomar de 3 a 6 meses según la competencia." },
           { q: "¿Garantizan el primer lugar?", a: "Nadie puede garantizarlo honestamente. Sí garantizamos un sitio técnicamente impecable, rápido y bien estructurado, que es la base para competir." },
