@@ -410,7 +410,7 @@ Ampliamos estos criterios en la guía [cómo elegir una empresa de desarrollo we
   {
     kind: "servicio",
     slug: "software-a-medida",
-    updated: "2026-11-30",
+    updated: "2026-12-26",
     path: S("software-a-medida"),
     color: "red",
     plan: "software",
@@ -437,7 +437,26 @@ Ampliamos estos criterios en la guía [cómo elegir una empresa de desarrollo we
         ],
         forWhoTitle: "¿Para quién es el software a medida?",
         forWho: ["Empresas que viven en Excel y WhatsApp", "Equipos que pagan muchas licencias de SaaS", "Procesos que ningún software genérico resuelve", "Emprendimientos que quieren lanzar su propia plataforma"],
-        body: `## ¿Cuánto cuesta un software a medida en Colombia? {#precios}
+        body: `## ¿Qué empresa desarrolla software a la medida en Colombia? {#empresa}
+
+K&T Code es una empresa de desarrollo de software a la medida de Cúcuta que trabaja en remoto con negocios de toda Colombia. Hacemos paneles administrativos, portales para clientes, agendas, inventarios e inscripciones en línea. Un proyecto parte de {{cop:4500000}}, se entrega por etapas en 4 a 12 semanas y el código queda a nombre de tu empresa.
+
+## ¿Qué sistemas a la medida ha hecho K&T Code? {#casos}
+
+Entre octubre de 2025 y noviembre de 2026 entregamos siete plataformas y sistemas a la medida para clientes de Colombia, México y Perú. Hay un salón de belleza, dos inmobiliarias, un marketplace de vehículos, una academia en línea y dos plataformas de torneos y eventos. Estos cinco muestran qué proceso resolvió cada uno:
+
+Tabla: Sistemas a la medida entregados por K&T Code y el proceso que resuelven.
+| Proyecto | Qué hace el sistema |
+|---|---|
+| [Salón Brahneyker](/proyectos/brahneyker), Valledupar | Agenda en línea sin citas cruzadas, control de inventario y facturación electrónica |
+| [GMX Gaming](/proyectos/gmx-gaming), México | Inscribe jugadores y equipos sin intervención, arma las llaves del torneo y se maneja desde un panel |
+| [Olimpiadas de Robótica](/proyectos/olimpiadas-robotica-up), Cúcuta | Cuentas con correo verificado, preinscripción de equipos y carga del comprobante de pago |
+| [Brambila's Inmobiliaria](/proyectos/brambila-inmobiliaria), México | Gestión de propiedades y fichas técnicas que se generan solas y se comparten por WhatsApp |
+| [Auto Saldo](/proyectos/autos-saldo), Perú | Marketplace de vehículos con filtros que conecta al comprador con el vendedor |
+
+Stella, la dueña del Salón Brahneyker, lo contó así en su reseña: «Estoy contenta con el producto ya que pude realizar mi gestionamiento de inventario (…)».
+
+## ¿Cuánto cuesta un software a medida en Colombia? {#precios}
 
 En K&T Code un software a medida cuesta desde {{cop:4500000}}. Un panel administrativo o MVP interno suele estar entre $4.500.000 y $9.000.000 COP, un portal B2B entre $9.000.000 y $18.000.000 COP, y una plataforma SaaS completa desde $18.000.000 COP. El precio exacto sale del alcance que definimos contigo antes de empezar.
 
@@ -471,6 +490,28 @@ Tabla: Diferencias entre un software a medida y un software por suscripción (Sa
 
 Un SaaS conviene cuando tu proceso es estándar y hay pocos usuarios. Cuando pagas muchas licencias, combinas varias herramientas que no se hablan entre sí o tu proceso no encaja en ninguna, el software a medida se paga solo. Lo comparamos con cifras en [software a medida vs. SaaS](/blog/software-a-medida-vs-saas-comparativa).
 
+## ¿Qué preguntar antes de contratar una empresa de software a la medida? {#que-preguntar}
+
+Antes de contratar una empresa de software a la medida, pregunta quién será el dueño del código, qué recibes en cada etapa, qué costos quedan por fuera y qué sistemas ha entregado. Pide las respuestas por escrito. Si no te las quieren dar antes de firmar, busca otro proveedor.
+
+Tabla: Preguntas para una empresa de desarrollo de software y lo que responde K&T Code.
+| Pregunta | Nuestra respuesta |
+|---|---|
+| ¿De quién es el código? | De tu empresa, junto con la base de datos |
+| ¿Cuándo puedo probar algo? | Al terminar cada etapa, con tus datos reales |
+| ¿Qué se paga aparte? | El dominio, el hosting y las comisiones de la pasarela de pagos |
+| ¿Estoy obligado a pagar mantenimiento? | No, el [mantenimiento](/servicios/mantenimiento-web) es opcional |
+| ¿Puedo ver sistemas ya entregados? | Sí, están en [nuestros proyectos](/proyectos) |
+
+## ¿Qué necesito para cotizar un software a la medida? {#cotizar}
+
+Para cotizar un software a la medida no necesitas un documento técnico. Basta con contarnos qué proceso quieres resolver primero y cómo lo llevas hoy. Con eso definimos el alcance de la primera etapa y su precio. Escríbenos por WhatsApp o en el formulario con estos datos:
+
+1. El proceso que más tiempo te quita: pedidos, citas, inventario, cotizaciones.
+2. Quiénes lo van a usar y qué puede hacer cada persona.
+3. Los programas con los que se debe conectar, como facturación o WhatsApp.
+4. El archivo de Excel o las capturas de lo que usas hoy.
+
 ## ¿Cómo trabajamos un software a medida? {#por-etapas}
 
 Lo construimos **por etapas**: primero lo indispensable para que tu equipo lo use, después los módulos siguientes. Cada etapa se entrega funcionando para que la pruebes con datos reales antes de pasar a la siguiente. Así el sistema empieza a ayudarte desde las primeras semanas.`,
@@ -478,6 +519,9 @@ Lo construimos **por etapas**: primero lo indispensable para que tu equipo lo us
           { q: "¿Cuánto cuesta un software a medida en Colombia?", a: "Un panel administrativo o MVP suele estar entre $4.500.000 y $9.000.000 COP; un portal B2B entre $9.000.000 y $18.000.000 COP; una plataforma SaaS completa desde $18.000.000 COP." },
           { q: "¿Cuánto tarda?", a: "La mayoría de proyectos toma entre 4 y 12 semanas: un panel administrativo de 3 a 5 semanas y un portal B2B de 6 a 10. Una plataforma SaaS completa puede tomar de 12 a 20 semanas. Trabajamos por etapas, con entregas que puedes probar." },
           { q: "¿Conviene más un software a medida o un SaaS?", a: "Un SaaS conviene si tu proceso es estándar y tienes pocos usuarios. Si pagas muchas licencias, usas herramientas que no se conectan entre sí o tu proceso no encaja en ningún producto, un software a medida suele salir más barato a mediano plazo y queda a nombre de tu empresa." },
+          { q: "¿Trabajan con empresas de Bogotá, Medellín y otras ciudades?", a: "Sí. Nuestra sede está en Cúcuta y desarrollamos software en remoto para empresas de toda Colombia, México y Perú, con avances que revisas en línea." },
+          { q: "¿Puedo empezar con un solo módulo?", a: "Sí, y es lo que recomendamos. Empezamos por el proceso que más tiempo te quita, tu equipo lo usa y después agregamos los demás módulos sobre el mismo sistema." },
+          { q: "¿Cuánto cuesta un software para automatizar una agencia de seguros?", a: "Un panel interno para manejar clientes, pólizas y vencimientos entra en el rango de $4.500.000 a $9.000.000 COP. Sube si se conecta con los sistemas de las aseguradoras o si tus clientes entran a consultar sus pólizas. El precio exacto depende del alcance." },
           { q: "¿Integran facturación electrónica DIAN?", a: "Sí, mediante proveedores autorizados, para que las facturas salgan automáticamente con cada venta." },
           { q: "¿Quién es el dueño del código?", a: "Tu empresa: el código fuente, la base de datos y la propiedad intelectual quedan a tu nombre." },
         ],

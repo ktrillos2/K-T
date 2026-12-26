@@ -99,7 +99,7 @@ Poner un agente encima de una operación desordenada. La IA amplifica los proces
 
 ## Costos en Colombia (2026) {#costos}
 
-1. **Desarrollo inicial:** desde $4.500.000 COP para un agente con dos herramientas integradas, hasta más de $18.000.000 COP para arquitecturas con varios agentes, conocimiento avanzado y software a medida.
+1. **Desarrollo inicial:** desde $4.500.000 COP para un agente con dos herramientas integradas, hasta más de $18.000.000 COP para arquitecturas con varios agentes, conocimiento avanzado y [software a la medida](/servicios/software-a-medida).
 2. **Modelo de IA y nube:** entre USD 40 y 300 al mes, según el volumen de conversaciones.
 3. **Canal oficial de mensajería:** la tarifa de Meta para WhatsApp, por mensaje de plantilla.
 

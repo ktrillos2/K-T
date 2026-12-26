@@ -2,6 +2,16 @@
 
 Lo más nuevo arriba. Formato: fecha · mejora · archivos · cómo se verificó · resultado (antes → después si hay medición).
 
+## 2026-12-26 · Casos reales, qué preguntar y qué enviar para cotizar en /servicios/software-a-medida (Search Console)
+
+- Search Console (26 nov–23 dic 2026, 28 días, todo el sitio): 38 clics, 10.535 impresiones, CTR 0,36 %, posición media 14,8. Antes (25 nov–22 dic): 40 clics, 10.629 impresiones, CTR 0,38 %, posición 14,6. El periodo incluye la actualización principal de Google del 2 al 18 de diciembre: no sirve para juzgar cambios.
+- Qué (SEO + AEO + contactos, punto 41 del plan): cuatro secciones nuevas en la versión en español. «¿Qué empresa desarrolla software a la medida en Colombia?» con respuesta directa; «¿Qué sistemas a la medida ha hecho K&T Code?» con cinco proyectos enlazados a su caso y un fragmento de la reseña real del Salón Brahneyker; «¿Qué preguntar antes de contratar una empresa de software a la medida?» con tabla de respuestas; y «¿Qué necesito para cotizar un software a la medida?». Preguntas frecuentes de 5 a 8: otras ciudades, empezar con un solo módulo y software para agencias de seguros (con el rango de precio ya publicado; no se afirma tener casos de ese sector). La versión en inglés y el título no cambian.
+- Qué (enlaces internos): los artículos «software a medida vs. SaaS» y «agentes de IA para empresas» (español) no enlazaban al servicio y ahora sí. No cambian de fecha. El artículo de precio de software (en observación) ya enlazaba y no se tocó.
+- Dato: 61 impresiones, 0 clics, posición 40,7: es de las páginas de venta peor ubicadas. «empresas de desarrollo de software a la medida» 15 impresiones (69,1), «software automatizacion seguros precio» 12 (37,8), «software a la medida colombia» 6 (71). La página no nombraba ningún proyecto en el texto.
+- Archivos: `src/content/landings/services.ts`, `src/content/blog/posts/es/software-a-medida-vs-saas-comparativa.ts`, `src/content/blog/posts/es/agentes-ia-empresas-colombia.ts`.
+- Verificación: `pnpm typecheck` y `pnpm build` limpios; 200 en la página (es/en), en los dos artículos y en los enlaces internos de la página; un solo H1; FAQPage con 8 preguntas; capturas en 1440 y 390 px sin scroll horizontal (el «antes», del sitio publicado); en consola solo los recursos externos que bloquea el entorno, igual que antes; `revisar-texto-blog.mjs` en OK (dos avisos de negritas y viñetas que ya tenía el artículo de agentes de IA).
+- Revisar a finales de enero: posición de «empresas de desarrollo de software a la medida» (meta: top 30) y de la página (meta: top 20).
+
 ## 2026-12-25 · Quién corrige el código, casos con PageSpeed y precio en /servicios/seo-tecnico (Search Console)
 
 - Search Console (25 nov–22 dic 2026, 28 días, todo el sitio): 40 clics, 10.629 impresiones, CTR 0,38 %, posición media 14,6. Antes (24 nov–21 dic): 39 clics, 10.741 impresiones, CTR 0,36 %, posición 14,4. El periodo incluye la actualización principal de Google del 2 al 18 de diciembre: no sirve para juzgar cambios.

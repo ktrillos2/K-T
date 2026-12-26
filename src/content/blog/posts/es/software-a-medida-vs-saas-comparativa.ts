@@ -41,7 +41,7 @@ Tabla: SaaS frente a software a medida.
 - Quiero ser dueño de mis datos
 :::
 
-Para hacer la cuenta con tus números, usa nuestra guía para [calcular el ROI](/blog/calcular-roi-automatizacion-software-ia) y revisa [cuánto cuesta un software a medida](/blog/cuanto-cuesta-desarrollar-software-a-medida-colombia).
+Para hacer la cuenta con tus números, usa nuestra guía para [calcular el ROI](/blog/calcular-roi-automatizacion-software-ia) y revisa [cuánto cuesta un software a medida](/blog/cuanto-cuesta-desarrollar-software-a-medida-colombia). Si ya te decidiste, mira los [sistemas a la medida que hemos entregado](/servicios/software-a-medida#casos).
 `,
   faq: [
     { q: "¿Cuándo es más rentable el software a medida que un SaaS?", a: "Cuando las licencias superan aproximadamente USD 500 a 1.000 al mes, o cuando tu operación necesita personalizaciones que ningún SaaS permite." },
