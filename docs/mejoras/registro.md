@@ -2,6 +2,17 @@
 
 Lo más nuevo arriba. Formato: fecha · mejora · archivos · cómo se verificó · resultado (antes → después si hay medición).
 
+## 2026-12-27 · Cuánto cuesta la pauta, «Promocionar» frente a campaña y qué se necesita en /servicios/administracion-de-ads (Search Console)
+
+- Search Console (27 nov–24 dic 2026, 28 días, todo el sitio): 38 clics, 10.448 impresiones, CTR 0,36 %, posición media 15,0. Antes (26 nov–23 dic): 38 clics, 10.535 impresiones, CTR 0,36 %, posición 14,8. El periodo incluye la actualización principal de Google del 2 al 18 de diciembre: no sirve para juzgar cambios.
+- Qué (SEO + AEO + contactos, punto 34 del plan): tres secciones nuevas en la versión en español. «¿Cuánto cuesta la pauta en Facebook?» con respuesta directa y una tabla de ejemplo que suma pauta y administración; «¿Botón «Promocionar» o campaña en el Administrador de anuncios?» con tabla; y «¿Qué necesito para empezar a pautar?» con los datos para escribirnos. Preguntas frecuentes de 5 a 7: a nombre de quién queda la cuenta y si se garantizan resultados (no). No se nombran casos de Ads porque el portafolio no tiene ninguno documentado. La versión en inglés y el título no cambian.
+- Qué (enlaces internos): los artículos «landing page vs. tienda virtual» y «qué es una landing page» (español) no enlazaban al servicio y ahora sí. No cambian de fecha.
+- Dato: 40 impresiones, 0 clics, posición 23,4; «pauta facebook» 26 impresiones (31,0), antes 16. La página no respondía cuánto cuesta la pauta.
+- Fuentes: ayuda de Meta sobre presupuestos y sobre publicaciones promocionadas, leída en los resultados de búsqueda (el entorno no deja abrir facebook.com).
+- Archivos: `src/content/landings/services.ts`, `src/content/blog/posts/es/landing-page-vs-tienda-virtual.ts`, `src/content/blog/posts/es/que-es-una-landing-page-y-para-que-sirve.ts`.
+- Verificación: `pnpm typecheck` y `pnpm build` limpios; 200 en la página (es/en), en los dos artículos y en los enlaces internos de la página; un solo H1; FAQPage con 7 preguntas; capturas en 1440 y 390 px sin scroll horizontal (el «antes», del sitio publicado); en consola solo los recursos externos que bloquea el entorno, igual que antes; `revisar-texto-blog.mjs` en OK (dos avisos de negritas que ya tenían los artículos).
+- Revisar a finales de enero: posición de «pauta facebook» (meta: top 15) y primeros clics de la página.
+
 ## 2026-12-26 · Casos reales, qué preguntar y qué enviar para cotizar en /servicios/software-a-medida (Search Console)
 
 - Search Console (26 nov–23 dic 2026, 28 días, todo el sitio): 38 clics, 10.535 impresiones, CTR 0,36 %, posición media 14,8. Antes (25 nov–22 dic): 40 clics, 10.629 impresiones, CTR 0,38 %, posición 14,6. El periodo incluye la actualización principal de Google del 2 al 18 de diciembre: no sirve para juzgar cambios.

@@ -48,7 +48,9 @@ Tabla: Diferencias principales.
 
 ## La velocidad es parte de la conversión {#velocidad}
 
-La mayoría de los clics de anuncios en Latinoamérica llegan desde celulares con conexiones móviles. Una landing que tarda en cargar pierde a la gente antes de que vea la oferta: estás pagando clics que nunca ven tu página. Simula cuánto te cuesta:
+La mayoría de los clics de anuncios en Latinoamérica llegan desde celulares con conexiones móviles. Una landing que tarda en cargar pierde a la gente antes de que vea la oferta: estás pagando clics que nunca ven tu página. Si además necesitas quien maneje esos anuncios, mira nuestra [administración de pauta en Facebook, Instagram y Google](/servicios/administracion-de-ads).
+
+Simula cuánto te cuesta una página lenta:
 
 ::widget speed-simulator
 

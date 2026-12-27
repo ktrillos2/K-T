@@ -33,7 +33,7 @@ Cada paso adicional es una oportunidad de abandono. Por eso, para campañas paga
 ## Cuándo elegir una landing page {#landing}
 
 1. **Servicios profesionales o consultoría:** abogados, médicos, ingenieros, inmobiliarias. Vendes confianza y necesitas el contacto.
-2. **Un producto estrella** que vas a pautar en TikTok o Instagram.
+2. **Un producto estrella** que vas a pautar en TikTok o Instagram. Mira [cuánto cuesta la pauta y su administración](/servicios/administracion-de-ads#pauta-facebook).
 3. **Validar una idea** antes de invertir en inventario y en una tienda completa.
 4. **Cursos, talleres o eventos** con una sola inscripción.
 5. **Venta asesorada por WhatsApp**, muy común en Colombia y Latinoamérica.

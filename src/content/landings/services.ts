@@ -987,7 +987,7 @@ El error que más pesa en estos sitios es tener una sola página de «Servicios�
   {
     kind: "servicio",
     slug: "administracion-de-ads",
-    updated: "2026-12-22",
+    updated: "2026-12-27",
     path: S("administracion-de-ads"),
     color: "green",
     serviceType: "Administración mensual de campañas publicitarias (Meta Ads, TikTok Ads y Google Ads)",
@@ -1013,7 +1013,34 @@ El error que más pesa en estos sitios es tener una sola página de «Servicios�
         ],
         forWhoTitle: "¿Para qué negocios es la pauta en redes?",
         forWho: ["Negocios que ya tienen web o tienda y quieren más ventas", "Marcas que pautan por su cuenta y no ven resultados", "Lanzamientos de productos o servicios", "Empresas que venden por WhatsApp"],
-        body: `## ¿Qué hacemos cada mes con tu publicidad? {#como-trabajamos}
+        body: `## ¿Cuánto cuesta la pauta en Facebook? {#pauta-facebook}
+
+La pauta en Facebook no tiene un precio fijo: tú pones el presupuesto, por día o por toda la campaña, y Meta lo gasta mostrando tus anuncios. Si alguien te los maneja, ese trabajo se paga aparte. En K&T Code la administración cuesta desde {{cop:450000,usd:200}} al mes, y la pauta la pagas directo a Meta.
+
+Tabla: Ejemplo de lo que pagarías en un mes de 30 días en Colombia con distintos presupuestos diarios. Es una cuenta de ejemplo, no una recomendación.
+| Presupuesto diario | Pauta que cobra Meta | Administración K&T Code (desde) | Total del mes |
+|---|---|---|---|
+| $20.000 COP | $600.000 COP | $450.000 COP | $1.050.000 COP |
+| $40.000 COP | $1.200.000 COP | $450.000 COP | $1.650.000 COP |
+| $70.000 COP | $2.100.000 COP | $450.000 COP | $2.550.000 COP |
+
+El presupuesto diario es un promedio. Meta puede gastar un poco más un día y menos otro, sin pasar de siete veces ese valor en la semana. Si necesitas un tope exacto, se usa un presupuesto total para toda la campaña. Así lo explica la [ayuda de Meta sobre presupuestos](https://www.facebook.com/business/help/214319341922580).
+
+## ¿Botón «Promocionar» o campaña en el Administrador de anuncios? {#promocionar}
+
+El botón «Promocionar» sirve para que más personas vean una publicación que ya hiciste. Para conseguir mensajes, contactos o ventas de forma constante conviene el Administrador de anuncios: permite elegir objetivos como conversiones, afinar más el público y comparar versiones del anuncio. En los dos casos pagas la pauta a Meta.
+
+Tabla: Diferencias entre promocionar una publicación y crear una campaña.
+| Aspecto | Botón «Promocionar» | Administrador de anuncios |
+|---|---|---|
+| De dónde sale el anuncio | De una publicación de tu página | Se crea para la campaña o se toma de una publicación |
+| Para qué conviene | Más alcance e interacción | Mensajes, contactos y ventas |
+| Opciones de público y diseño | Básicas | Avanzadas |
+| Quién lo suele manejar | Tú, desde el celular | Alguien que revise los resultados cada semana |
+
+Si vas a promocionar una sola publicación de vez en cuando, puedes hacerlo tú y no necesitas contratarnos.
+
+## ¿Qué hacemos cada mes con tu publicidad? {#como-trabajamos}
 
 1. **Diagnóstico:** revisamos tu negocio, tu web, tus cuentas publicitarias y lo que ya invertiste.
 2. **Estrategia:** elegimos el objetivo, las plataformas, el presupuesto sugerido y los públicos.
@@ -1032,13 +1059,24 @@ Tabla: Qué campaña usamos según tu objetivo.
 
 **El valor del servicio no incluye la inversión en publicidad**, que pagas directo a Meta, TikTok o Google con tu tarjeta. Así siempre ves en qué se gasta cada peso.
 
-¿Todavía no tienes una página a donde llevar los anuncios? Una [landing page](/servicios/landing-pages) desde {{cop:450000}} convierte mucho mejor que mandar la publicidad a una red social.`,
+¿Todavía no tienes una página a donde llevar los anuncios? Una [landing page](/servicios/landing-pages) desde {{cop:450000}} convierte mucho mejor que mandar la publicidad a una red social.
+
+## ¿Qué necesito para empezar a pautar? {#que-necesito}
+
+Para empezar a pautar necesitas una página de Facebook o una cuenta de Instagram del negocio, una cuenta publicitaria a tu nombre, una tarjeta para pagar la pauta y un lugar a donde llegue la gente: WhatsApp, una landing page o tu tienda. Si te falta algo, te decimos cómo resolverlo antes de invertir. Escríbenos con estos datos:
+
+1. Qué quieres vender primero y en qué ciudades.
+2. Cuánto puedes invertir en pauta cada mes sin afectar tu caja.
+3. El enlace de tu web y de tus redes, si ya las tienes.
+4. Si ya has pautado antes y qué resultado te dio.`,
         faqs: [
           { q: "¿Cuánto cuesta la administración de Ads?", a: "En K&T Code la administración mensual cuesta desde $450.000 COP al mes en Colombia y 200 USD al mes en otros países, en la moneda de tu país. No incluye la inversión en publicidad, que pagas directo a Meta, TikTok o Google." },
           { q: "¿Cuánto debo invertir en publicidad?", a: "Depende de tu objetivo y tu ciudad. Te sugerimos un presupuesto en el diagnóstico y lo ajustamos con los resultados de las primeras semanas." },
           { q: "¿Qué es el remarketing?", a: "Es volver a mostrar tus anuncios a personas que ya visitaron tu web, vieron un producto o te escribieron, para que regresen y compren." },
           { q: "¿Tengo que firmar por varios meses?", a: "No. El servicio es mes a mes. Recomendamos al menos 3 meses para optimizar con datos reales." },
           { q: "¿Manejan Facebook, Instagram, TikTok y Google?", a: "Sí. Administramos Meta Ads (Facebook e Instagram), TikTok Ads y Google Ads, según dónde esté tu cliente." },
+          { q: "¿A nombre de quién queda la cuenta publicitaria?", a: "De tu negocio. Tú nos das acceso para administrarla y la pauta se paga con tu tarjeta. Si un día cambias de proveedor, conservas la cuenta, los públicos y el historial." },
+          { q: "¿Garantizan una cantidad de ventas o de clientes?", a: "No. El resultado también depende de tu oferta, tu precio y qué tan rápido respondes. Sí te mostramos cada mes cuánto invertiste, cuántos contactos llegaron y cuánto costó cada uno, para decidir con datos." },
         ],
         keywords: ["administración de ads", "administración de Facebook Ads", "gestión de Meta Ads", "manejo de pauta digital", "TikTok Ads", "remarketing", "Google Ads Colombia"],
       },
