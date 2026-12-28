@@ -9,6 +9,10 @@ import { fromMarkdown } from "./markdown";
 import { formatCOP } from "@/lib/money";
 import md_cuanto_cuesta_una_pagina_web_datos_reales from "./posts/es/cuanto-cuesta-una-pagina-web-datos-reales";
 import en_cuanto_cuesta_una_pagina_web_datos_reales from "./posts/en/cuanto-cuesta-una-pagina-web-datos-reales";
+import md_cuanto_cuesta_una_tienda_virtual_en_peru from "./posts/es/cuanto-cuesta-una-tienda-virtual-en-peru";
+import en_cuanto_cuesta_una_tienda_virtual_en_peru from "./posts/en/cuanto-cuesta-una-tienda-virtual-en-peru";
+import md_plataforma_para_vender_cursos_online from "./posts/es/plataforma-para-vender-cursos-online";
+import en_plataforma_para_vender_cursos_online from "./posts/en/plataforma-para-vender-cursos-online";
 import md_cuanto_cuesta_una_tienda_en_linea_mexico from "./posts/es/cuanto-cuesta-una-tienda-en-linea-mexico";
 import en_cuanto_cuesta_una_tienda_en_linea_mexico from "./posts/en/cuanto-cuesta-una-tienda-en-linea-mexico";
 import md_rediseno_de_pagina_web from "./posts/es/rediseno-de-pagina-web";
@@ -98,6 +102,8 @@ const BODIES: Record<string, Partial<Record<Lang, PostBody>> & { es: PostBody }>
   "desarrollo-web-medida-vs-plantillas": medida,
   "geo-vs-seo-diferencias-motores-ia": geo,
   // Tendencias de búsqueda (es + en), generadas con la skill blog-tendencias.
+  "cuanto-cuesta-una-tienda-virtual-en-peru": { es: fromMarkdown(md_cuanto_cuesta_una_tienda_virtual_en_peru), en: fromMarkdown(en_cuanto_cuesta_una_tienda_virtual_en_peru) },
+  "plataforma-para-vender-cursos-online": { es: fromMarkdown(md_plataforma_para_vender_cursos_online), en: fromMarkdown(en_plataforma_para_vender_cursos_online) },
   "cuanto-cuesta-una-tienda-en-linea-mexico": { es: fromMarkdown(md_cuanto_cuesta_una_tienda_en_linea_mexico), en: fromMarkdown(en_cuanto_cuesta_una_tienda_en_linea_mexico) },
   "rediseno-de-pagina-web": { es: fromMarkdown(md_rediseno_de_pagina_web), en: fromMarkdown(en_rediseno_de_pagina_web) },
   "pagina-web-para-agencia-de-viajes": { es: fromMarkdown(md_pagina_web_para_agencia_de_viajes), en: fromMarkdown(en_pagina_web_para_agencia_de_viajes) },
