@@ -2,6 +2,18 @@
 
 Lo más nuevo arriba. Formato: fecha · mejora · archivos · cómo se verificó · resultado (antes → después si hay medición).
 
+## 2026-12-28 · Precio en dólares y respuesta directa en la guía de Ecuador (Search Console)
+
+- Search Console (28 nov–25 dic 2026, 28 días, todo el sitio): 37 clics, 10.297 impresiones, CTR 0,36 %, posición media 15,2. Antes (27 nov–24 dic): 38 clics, 10.448 impresiones, CTR 0,36 %, posición 15,0. El periodo incluye la actualización principal de Google del 2 al 18 de diciembre: no sirve para juzgar cambios.
+- Qué (SEO + AEO + contactos, punto 43 del plan): `/blog/precio-pagina-web-ecuador` abre con «¿Cuánto cuesta una página web en Ecuador?», respuesta directa y tabla en dólares (200, 450 y 1.000 USD, leídos de `src/lib/pricing.ts`). Antes el HTML que lee Google mostraba pesos colombianos, aunque Ecuador usa el dólar. Secciones nuevas: cuál sitio conviene, factura electrónica del SRI y qué enviar para cotizar; botón de WhatsApp tras los precios; preguntas frecuentes de 4 a 6. Se dice con claridad que aún no hay un proyecto de Ecuador en el portafolio. La versión en inglés suma la respuesta directa y el dato del SRI.
+- Título: «¿Cuánto Cuesta una Página Web en Ecuador? Desde $200 (2026)» (antes «Precio de una Página Web en Ecuador: Cuánto Cuesta (2026)»). No volver a cambiarlo antes del 2027-01-25.
+- Qué (enlaces internos): la guía de precios de Latinoamérica nombraba a Ecuador sin enlazar su guía y ahora la enlaza. No cambia de fecha.
+- Dato: 107 impresiones, 0 clics, posición 12,6; «cuánto cuesta una página web en ecuador» con y sin tildes 14 impresiones (11 a 16) y «precio de una página web en ecuador» 6 (12,7).
+- Fuentes: guía de preguntas frecuentes y página del Facturador del SRI, leídas en los resultados de búsqueda (el entorno no deja abrir sri.gob.ec). No se publicaron precios de dominios .ec ni comisiones de Payphone: no se pudieron confirmar.
+- Archivos: `src/content/blog/posts/es/precio-pagina-web-ecuador.ts`, `src/content/blog/posts/en/precio-pagina-web-ecuador.ts`, `src/content/blog/meta.ts`, `src/content/blog/posts/es/cuanto-cuesta-una-pagina-web-latinoamerica.ts`.
+- Verificación: `pnpm typecheck` y `pnpm build` limpios; 200 en la guía (es/en), en la de Latinoamérica y en los enlaces internos de la guía; un solo H1; FAQPage con 6 preguntas; capturas antes y después en 1440 y 390 px sin scroll horizontal; en consola solo los recursos externos que bloquea el entorno, igual que antes; `revisar-texto-blog.mjs` en OK sin avisos.
+- Revisar a finales de enero: posición de la guía (meta: top 10) y primeros clics.
+
 ## 2026-12-27 · Cuánto cuesta la pauta, «Promocionar» frente a campaña y qué se necesita en /servicios/administracion-de-ads (Search Console)
 
 - Search Console (27 nov–24 dic 2026, 28 días, todo el sitio): 38 clics, 10.448 impresiones, CTR 0,36 %, posición media 15,0. Antes (26 nov–23 dic): 38 clics, 10.535 impresiones, CTR 0,36 %, posición 14,8. El periodo incluye la actualización principal de Google del 2 al 18 de diciembre: no sirve para juzgar cambios.

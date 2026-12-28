@@ -36,7 +36,7 @@ const ES_ONLY: Seed[] = [
   ["mejores-herramientas-ia-crear-paginas-web-2026", "ia", "2026-06-28", 5, "Las Mejores Herramientas de IA para Crear Páginas Web en 2026", "Las herramientas de IA más útiles para diseñar, programar y optimizar páginas web, para qué sirve cada una y sus límites.", ["herramientas IA", "desarrollo web", "2026"]],
   ["wix-vs-wordpress-diferencias-precios", "comparativas", "2026-07-18", 5, "Wix vs. WordPress: Diferencias, Precios Reales y Cuál Elegir en 2026", "Wix frente a WordPress en facilidad, propiedad del sitio, velocidad, costos de renovación y qué pasa cuando tu negocio crece.", ["Wix", "WordPress", "comparativa"], true],
   ["precio-pagina-web-peru", "precios", "2026-11-09", 6, "Precio de una Página Web en Perú: Cuánto Presupuestar (2026)", "Qué define el precio de una página web en Perú, costos extra como dominio, hosting, Yape y comprobantes SUNAT, y valores de partida para cotizar.", ["precio página web perú", "cotización", "Perú", "tienda virtual"], true],
-  ["precio-pagina-web-ecuador", "precios", "2026-11-08", 6, "Precio de una Página Web en Ecuador: Cuánto Cuesta (2026)", "Cuánto cuesta una página web en Ecuador: qué define el precio, costos extra como dominio, hosting y factura electrónica SRI, y valores de partida en dólares.", ["precio página web ecuador", "cotización", "Ecuador", "tienda virtual"], true],
+  ["precio-pagina-web-ecuador", "precios", "2026-11-08", 7, `¿Cuánto Cuesta una Página Web en Ecuador? Desde $${planById("landing").usd} (2026)`, `Una página web en Ecuador cuesta desde ${planById("landing").usd} dólares y una tienda virtual desde ${planById("tienda").usd}. Qué incluye, qué se paga aparte y cómo facturar con el SRI.`, ["precio página web ecuador", "cotización", "Ecuador", "tienda virtual"], true],
   ["pagina-web-para-restaurante-mexico", "desarrollo-web", "2026-11-02", 6, "Página Web para Restaurante en México: Menú y Precios (2026)", "Qué debe tener la página web de un restaurante en México: menú digital, WhatsApp, Google y opciones de landing o tienda con precios de partida.", ["página web para restaurante", "menú digital", "México", "landing page"], true],
   ["precio-pagina-web-chile", "precios", "2026-11-01", 6, "Precio de una Página Web en Chile: Cuánto Presupuestar (2026)", "Qué define el precio de una página web en Chile, costos extra como dominio, hosting y Webpay, y valores de partida en pesos chilenos para cotizar.", ["precio página web chile", "cotización", "Chile", "tienda virtual"], true],
   // Search Console (4 nov-1 dic 2026): 377 impresiones, CTR 0,27 % y posición 7; la búsqueda principal es «precio gestión en facebook ads».
@@ -85,6 +85,7 @@ const ES_ONLY: Seed[] = [
  * La usa la skill actualizar-blog: el artículo muestra "Actualizado" con esta fecha y el sitemap la toma.
  */
 const REFRESHED: Record<string, string> = {
+  "precio-pagina-web-ecuador": "2026-12-28",
   "calcular-roi-automatizacion-software-ia": "2026-12-22",
   "chatbot-para-agendar-citas-whatsapp": "2026-12-22",
   "cuanto-cuesta-automatizar-procesos-ia-colombia": "2026-12-22",
