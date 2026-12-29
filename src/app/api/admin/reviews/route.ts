@@ -6,6 +6,25 @@ import { testimonialRating } from "@/content/testimonials";
 
 export const runtime = "nodejs";
 
+const ESTADOS = new Set(["pending", "approved", "rejected"]);
+const ID = /^[A-Za-z0-9_.-]{1,128}$/;
+const ID_IMAGEN = /^image-[A-Za-z0-9]+-\d+x\d+-[a-z]+$/;
+const texto = (v: unknown, max: number) => String(v ?? "").trim().slice(0, max);
+const malo = (error: string) => NextResponse.json({ ok: false, error }, { status: 400 });
+const esObjeto = (v: unknown): v is Record<string, unknown> => !!v && typeof v === "object" && !Array.isArray(v);
+
+/** Solo enlaces web: evita guardar javascript: u otros esquemas. */
+const enlace = (v: unknown) => {
+  const s = texto(v, 300);
+  return /^https?:\/\//i.test(s) ? s : undefined;
+};
+
+/**
+ * Las mutaciones van por consulta y no solo por id: la misma base guarda otros documentos
+ * (proyectos, cotizaciones) y este panel nunca debe poder cambiarlos ni borrarlos.
+ */
+const soloResena = (id: string) => ({ query: '*[_type == "testimonial" && _id == $id]', params: { id } });
+
 /**
  * GET /api/admin/reviews
  * Lista todas las reseñas registradas en Sanity (pendientes, aprobadas y rechazadas).
@@ -20,7 +39,7 @@ export async function GET(req: Request) {
   } catch (err) {
     const message = err instanceof Error ? err.message : String(err);
     console.error("[admin-reviews] Error fetching:", message);
-    return NextResponse.json({ ok: false, error: message }, { status: 500 });
+    return NextResponse.json({ ok: false, error: "No se pudo completar la operación" }, { status: 500 });
   }
 }
 
@@ -33,9 +52,12 @@ export async function POST(req: Request) {
   if (negado) return negado;
 
   try {
-    const body = await req.json();
+    const body: unknown = await req.json().catch(() => null);
+    if (!esObjeto(body)) return malo("Solicitud no válida");
     const { name, role, project, projectUrl, content, rating, status = "approved", avatarAssetId } = body;
 
+    if (!ESTADOS.has(String(status))) return malo("Estado no válido");
+    if (avatarAssetId && !ID_IMAGEN.test(String(avatarAssetId))) return malo("Imagen no válida");
     if (!name || !content) {
       return NextResponse.json({ ok: false, error: "Nombre y contenido son obligatorios" }, { status: 400 });
     }
@@ -47,13 +69,13 @@ export async function POST(req: Request) {
 
     const doc: Record<string, unknown> = {
       _type: "testimonial",
-      name: String(name).trim(),
-      role: role ? String(role).trim() : undefined,
-      project: project ? String(project).trim() : undefined,
-      projectUrl: projectUrl ? String(projectUrl).trim() : undefined,
-      content: String(content).trim(),
+      name: texto(name, 120),
+      role: texto(role, 120) || undefined,
+      project: texto(project, 120) || undefined,
+      projectUrl: enlace(projectUrl),
+      content: texto(content, 2000),
       rating: normalizedRating,
-      status: status || "approved",
+      status,
     };
 
     if (avatarAssetId) {
@@ -81,7 +103,7 @@ export async function POST(req: Request) {
   } catch (err) {
     const message = err instanceof Error ? err.message : String(err);
     console.error("[admin-reviews] Error creating:", message);
-    return NextResponse.json({ ok: false, error: message }, { status: 500 });
+    return NextResponse.json({ ok: false, error: "No se pudo completar la operación" }, { status: 500 });
   }
 }
 
@@ -94,19 +116,20 @@ export async function PATCH(req: Request) {
   if (negado) return negado;
 
   try {
-    const body = await req.json();
+    const body: unknown = await req.json().catch(() => null);
+    if (!esObjeto(body)) return malo("Solicitud no válida");
     const { id, status, name, role, project, content, rating, avatarAssetId } = body;
 
-    if (!id) {
-      return NextResponse.json({ ok: false, error: "ID de reseña requerido" }, { status: 400 });
-    }
+    if (typeof id !== "string" || !ID.test(id)) return malo("ID de reseña no válido");
+    if (status && !ESTADOS.has(String(status))) return malo("Estado no válido");
+    if (avatarAssetId && !ID_IMAGEN.test(String(avatarAssetId))) return malo("Imagen no válida");
 
     const setFields: Record<string, unknown> = {};
     if (status) setFields.status = status;
-    if (name !== undefined) setFields.name = String(name).trim();
-    if (role !== undefined) setFields.role = String(role).trim();
-    if (project !== undefined) setFields.project = String(project).trim();
-    if (content !== undefined) setFields.content = String(content).trim();
+    if (name !== undefined) setFields.name = texto(name, 120);
+    if (role !== undefined) setFields.role = texto(role, 120);
+    if (project !== undefined) setFields.project = texto(project, 120);
+    if (content !== undefined) setFields.content = texto(content, 2000);
     const unsetFields: string[] = [];
     if (rating !== undefined) {
       if (rating === null || rating === "") {
@@ -133,7 +156,7 @@ export async function PATCH(req: Request) {
     const mutations = [
       {
         patch: {
-          id,
+          ...soloResena(id),
           set: setFields,
           ...(unsetFields.length ? { unset: unsetFields } : {}),
         },
@@ -155,7 +178,7 @@ export async function PATCH(req: Request) {
   } catch (err) {
     const message = err instanceof Error ? err.message : String(err);
     console.error("[admin-reviews] Error patching:", message);
-    return NextResponse.json({ ok: false, error: message }, { status: 500 });
+    return NextResponse.json({ ok: false, error: "No se pudo completar la operación" }, { status: 500 });
   }
 }
 
@@ -171,11 +194,9 @@ export async function DELETE(req: Request) {
     const url = new URL(req.url);
     const id = url.searchParams.get("id");
 
-    if (!id) {
-      return NextResponse.json({ ok: false, error: "ID requerido" }, { status: 400 });
-    }
+    if (!id || !ID.test(id)) return malo("ID no válido");
 
-    const result = await mutateSanity([{ delete: { id } }]);
+    const result = await mutateSanity([{ delete: soloResena(id) }]);
 
     try {
       revalidateTag("testimonials");
@@ -189,6 +210,6 @@ export async function DELETE(req: Request) {
   } catch (err) {
     const message = err instanceof Error ? err.message : String(err);
     console.error("[admin-reviews] Error deleting:", message);
-    return NextResponse.json({ ok: false, error: message }, { status: 500 });
+    return NextResponse.json({ ok: false, error: "No se pudo completar la operación" }, { status: 500 });
   }
 }

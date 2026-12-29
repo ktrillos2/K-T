@@ -46,13 +46,19 @@ type SanityDoc = {
 
 async function approvedFromSanity(): Promise<Testimonial[]> {
   const query = encodeURIComponent(
-    '*[_type == "testimonial" && status == "approved"] | order(_createdAt desc){_id,_createdAt,name,role,project,content,rating,"avatar": avatar.asset->url}'
+    '*[_type == "testimonial" && status == "approved" && !(_id in path("drafts.**"))] | order(_createdAt desc){_id,_createdAt,name,role,project,content,rating,"avatar": avatar.asset->url}'
   );
   try {
-    const res = await fetch(`${SANITY_API}/query/${SANITY_DATASET}?query=${query}`, {
-      next: { revalidate: 3600, tags: ["testimonials"] },
-      signal: AbortSignal.timeout(4000),
-    });
+    const pedir = (token?: string) =>
+      fetch(`${SANITY_API}/query/${SANITY_DATASET}?query=${query}`, {
+        ...(token ? { headers: { Authorization: `Bearer ${token}` } } : {}),
+        next: { revalidate: 3600, tags: ["testimonials"] },
+        signal: AbortSignal.timeout(4000),
+      });
+    // Con token funciona aunque la base de Sanity sea privada; si el token falla, se intenta sin él.
+    const token = process.env.SANITY_READ_TOKEN || process.env.SANITY_WRITE_TOKEN;
+    let res = await pedir(token);
+    if (!res.ok && token) res = await pedir();
     if (!res.ok) return [];
     const json = (await res.json()) as { result?: SanityDoc[] };
     return (json.result ?? [])

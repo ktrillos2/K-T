@@ -32,7 +32,7 @@ export function middleware(req: NextRequest) {
 
   if (!req.cookies.get("kt-country")) {
     const geo = req.headers.get("x-vercel-ip-country");
-    if (geo) res.cookies.set("kt-country", geo.toUpperCase(), { path: "/", maxAge: 60 * 60 * 24 * 180, sameSite: "lax" });
+    if (geo) res.cookies.set("kt-country", geo.toUpperCase(), { path: "/", maxAge: 60 * 60 * 24 * 180, sameSite: "lax", secure: req.nextUrl.protocol === "https:" });
   }
   return res;
 }

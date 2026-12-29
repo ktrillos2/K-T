@@ -1,18 +1,13 @@
 import { NextResponse } from "next/server";
 import { clientEmail, teamEmail, type Lead } from "@/lib/email";
 import { isLang } from "@/i18n/config";
+import { crearLimite, ipDe, leerObjeto, origenAjeno, traeEnlace } from "@/lib/guard";
 
 export const runtime = "nodejs";
 
-/** Límite simple por IP (5 envíos cada 10 minutos por instancia). */
-const hits = new Map<string, number[]>();
-const limited = (ip: string) => {
-  const now = Date.now();
-  const list = (hits.get(ip) ?? []).filter((t) => now - t < 10 * 60 * 1000);
-  list.push(now);
-  hits.set(ip, list);
-  return list.length > 5;
-};
+/** Límites por instancia: 5 envíos por IP cada 10 minutos y 2 confirmaciones por correo cada hora. */
+const limiteIp = crearLimite(5, 10 * 60 * 1000);
+const limiteCorreo = crearLimite(2, 60 * 60 * 1000);
 
 const clean = (v: unknown, max = 200) => (typeof v === "string" ? v.replace(/[\u0000-\u001f]/g, " ").trim().slice(0, max) : "");
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
@@ -28,19 +23,11 @@ export async function POST(req: Request) {
   const from = process.env.CONTACT_FROM_EMAIL || "K&T Code <hola@kytcode.lat>";
   if (!key) return NextResponse.json({ ok: false, error: "not_configured" }, { status: 503 });
 
-  const ip = (req.headers.get("x-forwarded-for") ?? "").split(",")[0].trim() || "local";
-  if (limited(ip)) return NextResponse.json({ ok: false, error: "rate_limited" }, { status: 429 });
+  if (origenAjeno(req)) return NextResponse.json({ ok: false, error: "forbidden" }, { status: 403 });
+  if (limiteIp(ipDe(req))) return NextResponse.json({ ok: false, error: "rate_limited" }, { status: 429 });
 
-  let data: Record<string, unknown>;
-  try {
-    const body: unknown = await req.json();
-    if (!body || typeof body !== "object" || Array.isArray(body)) {
-      return NextResponse.json({ ok: false, error: "bad_request" }, { status: 400 });
-    }
-    data = body as Record<string, unknown>;
-  } catch {
-    return NextResponse.json({ ok: false, error: "bad_request" }, { status: 400 });
-  }
+  const data = await leerObjeto(req);
+  if (data instanceof NextResponse) return data;
   // Campo trampa: los humanos no lo ven, los bots lo llenan.
   if (clean(data.website)) return NextResponse.json({ ok: true });
   if (data.email != null && typeof data.email !== "string") {
@@ -91,8 +78,11 @@ export async function POST(req: Request) {
     return NextResponse.json({ ok: false, error: "send_failed" }, { status: 502 });
   }
 
-  // 2. Confirmación opcional con ficha de costos al cliente.
-  if (lead.email) {
+  // 2. Confirmación opcional con ficha de costos al cliente. El correo lo escribe quien llena el formulario,
+  //    así que no se envía si el texto trae enlaces (serviría para mandar spam a terceros con nuestra marca)
+  //    ni más de dos veces por hora al mismo buzón. El equipo recibe la solicitud en todos los casos.
+  const sospechoso = [lead.what, lead.biz, lead.when, lead.name, lead.localPrice ?? ""].some(traeEnlace);
+  if (lead.email && !sospechoso && !limiteCorreo(lead.email)) {
     const client = clientEmail(lead);
     fetch("https://api.resend.com/emails", {
       method: "POST",

@@ -8,6 +8,9 @@ import { NextResponse } from "next/server";
  * - Comparación en tiempo constante y freno de intentos fallidos por IP.
  */
 
+/** Claves que estuvieron escritas en el historial público del repositorio: ya no sirven. */
+const PIN_FILTRADO = new Set(["kyt2026"]);
+
 const MAX_FALLOS = 8;
 const VENTANA_MS = 15 * 60 * 1000;
 // Por instancia del servidor: no es perfecto, pero frena probar PINs a lo bruto.
@@ -22,9 +25,9 @@ function ipDe(req: Request) {
 /** Devuelve una respuesta de error si no está autorizado, o null si puede continuar. */
 export function exigirAdmin(req: Request): NextResponse | null {
   const pin = process.env.ADMIN_PIN ?? "";
-  if (!pin) {
-    console.error("[admin] ADMIN_PIN no está configurado");
-    return NextResponse.json({ ok: false, error: "El panel no está configurado (falta ADMIN_PIN)." }, { status: 503 });
+  if (!pin || PIN_FILTRADO.has(pin)) {
+    console.error("[admin] ADMIN_PIN no está configurado o es una clave que ya se publicó: pon otra en Vercel");
+    return NextResponse.json({ ok: false, error: "El panel no está configurado (falta un ADMIN_PIN válido)." }, { status: 503 });
   }
 
   const ip = ipDe(req);
@@ -43,6 +46,10 @@ export function exigirAdmin(req: Request): NextResponse | null {
   }
 
   fallos.set(ip, { n: (actual?.n ?? 0) + 1, desde: actual?.desde ?? ahora });
-  if (fallos.size > 5000) fallos.clear(); // evita que el mapa crezca sin límite
+  if (fallos.size > 5000) {
+    // Evita que el mapa crezca sin límite, sin perdonar a quien sigue dentro de la ventana.
+    for (const [k, v] of fallos) if (ahora - v.desde > VENTANA_MS) fallos.delete(k);
+    if (fallos.size > 5000) fallos.delete(fallos.keys().next().value!);
+  }
   return NextResponse.json({ ok: false, error: "unauthorized" }, { status: 401 });
 }
