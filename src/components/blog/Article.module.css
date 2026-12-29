@@ -281,6 +281,13 @@
   text-underline-offset: 4px;
   text-decoration-thickness: 2px;
 }
+/* Los botones dentro del artículo (p. ej. la calculadora) no son enlaces de texto. */
+.prose a:global(.btn) {
+  text-decoration: none;
+}
+.prose a:global(.btn--solid) {
+  color: var(--bg);
+}
 .prose strong {
   color: var(--fg);
   font-weight: 600;

@@ -30,13 +30,13 @@ type CountryData = {
 const COUNTRIES: CountryData[] = [
   {
     slug: "mexico",
-    updated: "2026-11-30",
+    updated: "2026-12-29",
     code: "MX",
     name: { es: "México", en: "Mexico" },
     lat: 19.4326,
     lng: -99.1332,
     color: "red",
-    projects: ["gmx-gaming"],
+    projects: ["gmx-gaming", "brambila-inmobiliaria"],
     posts: ["precio-pagina-web-mexico", "cuanto-cuesta-una-pagina-web-latinoamerica", "como-vender-por-whatsapp-business"],
     payments: { es: "Mercado Pago, Stripe, OXXO y SPEI", en: "Mercado Pago, Stripe, OXXO and SPEI" },
     guideEn: { label: "what a website costs in Mexico", href: "/blog/precio-pagina-web-mexico" },

@@ -2,6 +2,19 @@
 
 Lo más nuevo arriba. Formato: fecha · mejora · archivos · cómo se verificó · resultado (antes → después si hay medición).
 
+## 2026-12-29 · Precio en dólares y pesos en la guía de México y botón de la calculadora (Search Console)
+
+- Search Console (29 nov–26 dic 2026, 28 días, todo el sitio): 37 clics, 10.326 impresiones, CTR 0,36 %, posición media 15,2. Antes (28 nov–25 dic): 37 clics, 10.297 impresiones, CTR 0,36 %, posición 15,2. El periodo incluye la actualización principal de Google del 2 al 18 de diciembre: no sirve para juzgar cambios.
+- Qué (SEO + AEO + contactos, puntos 38 y 44 del plan): `/blog/precio-pagina-web-mexico` abre con «¿Cuánto cuesta una página web en México?», respuesta directa y tabla en dólares (200, 450 y 1.000 USD, leídos de `src/lib/pricing.ts`) y pesos mexicanos aproximados con la fecha del cambio. Antes el HTML que lee Google mostraba pesos colombianos. Secciones nuevas: «¿Cuánto cuesta una página web sencilla?», «¿Necesito conectar la facturación CFDI a mi tienda?» y «¿Qué páginas web ha hecho K&T Code en México?», que suma Brambila's Inmobiliaria a GMX Gaming. Botón de WhatsApp junto a los precios, no al final. Preguntas frecuentes de 4 a 6. La versión en inglés suma la respuesta directa, los dólares y Brambila's.
+- Título: «Precio de una Página Web en México: Desde $200 USD» (antes «Precio de una Página Web en México: Cuánto Cuesta (2026)», del 2026-11-29). No volver a cambiarlo antes del 2027-01-26.
+- Qué (conversión): el botón para cotizar de la calculadora de precios salía con el texto del mismo color del fondo en todos los artículos que la usan. Ya se lee.
+- Qué (enlaces internos): la guía de precios de Latinoamérica enlaza la de México, y `/desarrollo-web-mexico` muestra también el proyecto de Brambila's.
+- Dato: 105 impresiones, 0 clics, posición 17,4; «precio pagina web» 15 (12,6), «cuanto cuesta una pagina web» 12 (45), «cuanto cuesta una pagina web en mexico» 8 (20,9), «página web precio méxico» 4 (6).
+- Fuentes: páginas de factura electrónica del SAT, leídas en los resultados de búsqueda; tasa del día de `/api/rates` (19,97 pesos por dólar).
+- Archivos: `src/content/blog/posts/es/precio-pagina-web-mexico.ts`, `src/content/blog/posts/en/precio-pagina-web-mexico.ts`, `src/content/blog/meta.ts`, `src/content/blog/posts/es/cuanto-cuesta-una-pagina-web-latinoamerica.ts`, `src/content/landings/countries.ts`, `src/components/blog/Article.module.css`.
+- Verificación: `pnpm typecheck` y `pnpm build` limpios; 200 en las páginas tocadas y en sus 98 enlaces internos; un solo H1; FAQPage con 6 preguntas; capturas antes y después en 1440 y 390 px sin scroll horizontal; en consola solo los recursos externos que bloquea el entorno, igual que antes; `revisar-texto-blog.mjs` en OK sin avisos.
+- Revisar a finales de enero: posición de la guía (meta: top 10) y primeros clics.
+
 ## 2026-12-28 · Precio en dólares y respuesta directa en la guía de Ecuador (Search Console)
 
 - Search Console (28 nov–25 dic 2026, 28 días, todo el sitio): 37 clics, 10.297 impresiones, CTR 0,36 %, posición media 15,2. Antes (27 nov–24 dic): 38 clics, 10.448 impresiones, CTR 0,36 %, posición 15,0. El periodo incluye la actualización principal de Google del 2 al 18 de diciembre: no sirve para juzgar cambios.
