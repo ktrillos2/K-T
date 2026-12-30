@@ -2,6 +2,17 @@
 
 Lo más nuevo arriba. Formato: fecha · mejora · archivos · cómo se verificó · resultado (antes → después si hay medición).
 
+## 2026-12-30 · Cómo cotizar, qué plan conviene y qué debe incluir una cotización en /precios (Search Console)
+
+- Search Console (30 nov–27 dic 2026, 28 días, todo el sitio): 37 clics, 10.311 impresiones, CTR 0,36 %, posición media 15,3. Antes (29 nov–26 dic): 37 clics, 10.326 impresiones, CTR 0,36 %, posición 15,2. El periodo incluye la actualización principal de Google del 2 al 18 de diciembre: no sirve para juzgar cambios.
+- Qué (SEO + AEO + contactos): `/precios` (español) suma tres secciones después del cotizador. «¿Cómo cotizar una página web?» con respuesta directa, los cinco datos para escribirnos y botón de WhatsApp; «¿Qué plan de página web me conviene?» con tabla de plan, precio y proyecto real; y «¿Qué debe incluir la cotización de una página web?» con tabla de lo que responde K&T Code. Preguntas frecuentes de 7 a 9 (forma de pago, dominio y hosting), también en inglés y en `/preguntas-frecuentes`. Todos los datos ya estaban publicados en otras páginas del sitio.
+- Título: «Precios y cotización de páginas web en Colombia» (antes «Precios de páginas web en Colombia», del 2026-11-19), y descripción que empieza por «Cotiza tu página web en línea». No volver a cambiarlos antes del 2027-01-27.
+- Qué (enlaces internos): los artículos de dominios (338 impresiones) y de herramientas de IA (100) no enlazaban a `/precios` y ahora sí. No cambian de fecha.
+- Dato: 72 impresiones, 0 clics, posición 17,1; «creacion de paginas web precios» 6 (18,8), «cotización página web» 5 (13,2), «cotizar pagina web» 4 (12,2). La página no explicaba cómo cotizar.
+- Archivos: `src/content/pricingGuide.ts` (nuevo), `src/app/[lang]/precios/page.tsx`, `src/app/sitemap.ts`, `src/i18n/dictionaries/{es,en}.ts`, `src/content/blog/posts/es/que-es-un-dominio-web-como-elegir.ts`, `src/content/blog/posts/es/mejores-herramientas-ia-crear-paginas-web-2026.ts`.
+- Verificación: `pnpm typecheck` y `pnpm build` limpios; 200 en la página, en sus enlaces internos y en las demás páginas tocadas; un solo H1; FAQPage con 9 preguntas; capturas antes y después en 1440 y 390 px sin scroll horizontal; en consola solo los recursos externos que bloquea el entorno, igual que antes; `revisar-texto-blog.mjs` en OK sin avisos.
+- Revisar a finales de enero: posición de «cotizar página web» y «cotización página web» (meta: top 10) y primeros clics de `/precios`.
+
 ## 2026-12-29 · Precio en dólares y pesos en la guía de México y botón de la calculadora (Search Console)
 
 - Search Console (29 nov–26 dic 2026, 28 días, todo el sitio): 37 clics, 10.326 impresiones, CTR 0,36 %, posición media 15,2. Antes (28 nov–25 dic): 37 clics, 10.297 impresiones, CTR 0,36 %, posición 15,2. El periodo incluye la actualización principal de Google del 2 al 18 de diciembre: no sirve para juzgar cambios.

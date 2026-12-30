@@ -384,6 +384,8 @@ const en: Dict = {
         { q: "Will the code be in my name?", a: "Yes. We hand over the complete source code in a private repository in your company's name." },
         { q: "Do you work with clients outside Colombia?", a: "Yes. We work remotely with companies in Latin America, Spain and the United States, in Spanish and English." },
         { q: "Do you offer maintenance after launch?", a: "Yes. Monthly maintenance is optional and its price depends on what your site needs: updates, backups, monitoring and support." },
+        { q: "How do I pay for a website?", a: "In two parts: 50% at the start and 50% on delivery. From abroad you can pay by international transfer or card." },
+        { q: "Does the price include domain and hosting?", a: "It includes the setup, not the cost. Your domain, hosting and payment gateway fees are paid separately and stay in your name." },
       ],
     },
   },

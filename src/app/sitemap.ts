@@ -46,7 +46,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     ...ROUTES.flatMap((r) =>
       entry(r.href, {
-        lastModified: r.key === "blog" ? lastPost : r.key === "proyectos" ? lastProject : r.key === "inicio" ? latest(CONTENT_UPDATED, lastPost.toISOString(), lastProject.toISOString()) : content,
+        lastModified: r.key === "blog" ? lastPost : r.key === "proyectos" ? lastProject : r.key === "inicio" ? latest(CONTENT_UPDATED, lastPost.toISOString(), lastProject.toISOString()) : r.key === "precios" ? latest(CONTENT_UPDATED, "2026-12-30") : content,
         priority: r.href === "/" ? 1 : 0.8,
         changeFrequency: r.key === "blog" ? "weekly" : "monthly",
         images: r.href === "/" ? [`${SITE.url}/og.png`] : undefined,

@@ -30,7 +30,7 @@ Tabla: Herramientas de IA para crear páginas web.
 
 No. Acelera lo repetitivo, pero la estrategia de negocio, la seguridad, la integración de pagos y el SEO técnico avanzado requieren criterio y experiencia. Lee [cómo usar ChatGPT para crear una página web](/blog/que-es-vibe-coding).
 
-¿Quieres un sitio con estándares profesionales? Conoce nuestro servicio de [desarrollo web a la medida](/servicios/desarrollo-web-a-medida).
+¿Quieres un sitio con estándares profesionales? Conoce nuestro servicio de [desarrollo web a la medida](/servicios/desarrollo-web-a-medida) o revisa los [precios y qué enviar para cotizar una página web](/precios).
 `,
   faq: [
     { q: "¿Cuáles son las herramientas de IA más útiles para crear webs en 2026?", a: "Editores de código con IA como Cursor, generadores de interfaces como v0, asistentes como ChatGPT, Claude o Gemini para contenido y lógica, Perplexity para investigación y generadores de imágenes." },

@@ -15,6 +15,10 @@ import { AdsBanner } from "@/components/ads/AdsBanner";
 import { QuoteBuilder } from "@/components/pricing/QuoteBuilder";
 import { CompareTable } from "@/components/pricing/CompareTable";
 import { Faq } from "@/components/pricing/Faq";
+import { ArticleBody } from "@/components/blog/ArticleBody";
+import { parseMarkdown } from "@/content/blog/markdown";
+import { PRICING_GUIDE_ES } from "@/content/pricingGuide";
+import article from "@/components/blog/Article.module.css";
 
 export async function generateMetadata({ params }: LangParams): Promise<Metadata> {
   const lang = await langOf(params);
@@ -35,6 +39,15 @@ export default async function PricingPage({ params }: LangParams) {
       </div>
       <AdsBanner />
       <QuoteBuilder />
+      {lang === "es" && (
+        <section id="guia-precios" className="band" aria-label="Guía para cotizar una página web" style={{ paddingTop: 0 }}>
+          <div className="wrap">
+            <div className={article.prose} style={{ maxWidth: 900 }}>
+              <ArticleBody blocks={parseMarkdown(PRICING_GUIDE_ES)} />
+            </div>
+          </div>
+        </section>
+      )}
       <CompareTable />
       <Faq />
       <JsonLd
