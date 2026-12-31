@@ -2,6 +2,18 @@
 
 Lo más nuevo arriba. Formato: fecha · mejora · archivos · cómo se verificó · resultado (antes → después si hay medición).
 
+## 2026-12-31 · Precios en dólares y proyectos reales en las páginas de países (Search Console)
+
+- Search Console (1–28 dic 2026, 28 días, todo el sitio): 32 clics, 10.185 impresiones, CTR 0,31 %, posición media 15,3. Antes (30 nov–27 dic): 37 clics, 10.311 impresiones, CTR 0,36 %, posición 15,3. El periodo incluye la actualización principal de Google del 2 al 18 de diciembre y las fiestas: no sirve para juzgar cambios.
+- Qué (SEO + AEO + contactos, punto 45 del plan): `/desarrollo-web-mexico`, `-ecuador`, `-peru`, `-chile` y `-estados-unidos` (y sus versiones en inglés) mostraban a Google los precios en pesos colombianos en la tabla, la tarjeta de precio y los datos estructurados en español. Ahora salen en dólares, leídos de `src/lib/pricing.ts`, y cambian a la moneda del visitante cuando elige su país. Cada página suma «¿Cuánto cuesta una página web en <país>?» con respuesta directa y botón de WhatsApp, una sección propia de proyectos y una pregunta frecuente de su país (de 4 a 5).
+- Proyectos: México, GMX Gaming y Brambila's Inmobiliaria con su reseña real; Perú, Auto Saldo y Estrella de David con su reseña real; Estados Unidos, ECG Construction, que no aparecía en la página. En Ecuador y Chile se dice que aún no hay un proyecto de allá y se enlazan tres parecidos de otros países.
+- La tarjeta de precio muestra ahora la landing page (200 USD) y no el sitio corporativo, que fuera de Colombia se cotiza. Los títulos no cambian.
+- Qué (enlaces internos): cada página enlaza en el texto la guía de precios de su país. La pregunta de precio de `/blog/cuanto-cuesta-una-tienda-en-linea-mexico` (es/en) también pasa a dólares; no cambia de fecha.
+- Dato: `/desarrollo-web-ecuador` 13 impresiones (posición 23,5), `/desarrollo-web-mexico` 12 (21,3) y `/desarrollo-web-estados-unidos` 5 (6,0), 0 clics. Son pocas impresiones: son las páginas de venta para los países de la meta y están lejos de la primera página.
+- Archivos: `src/content/landings/countries.ts`, `src/components/ui/Price.tsx`, `src/components/blog/Inline.tsx`, `src/components/landing/LandingView.tsx`, `src/lib/landing-page.tsx`, `src/content/blog/index.ts`, `src/content/blog/posts/{es,en}/cuanto-cuesta-una-tienda-en-linea-mexico.ts`, `.claude/skills/paginas-por-pais/SKILL.md` (para que los países nuevos salgan igual).
+- Verificación: `pnpm typecheck` y `pnpm build` limpios; 200 en las páginas tocadas y en sus 60 enlaces internos; un solo H1; FAQPage con 5 preguntas; datos estructurados de 200 a 450 USD; Bogotá y los servicios siguen en pesos; con México elegido la tabla sale en pesos mexicanos; capturas antes y después en 1440 y 390 px sin scroll horizontal; en consola solo los recursos externos que bloquea el entorno, igual que antes; `revisar-texto-blog.mjs` en OK sin avisos.
+- Revisar a finales de enero: posición de las páginas de Ecuador y México (meta: top 15) y primeros clics.
+
 ## 2026-12-30 · Cómo cotizar, qué plan conviene y qué debe incluir una cotización en /precios (Search Console)
 
 - Search Console (30 nov–27 dic 2026, 28 días, todo el sitio): 37 clics, 10.311 impresiones, CTR 0,36 %, posición media 15,3. Antes (29 nov–26 dic): 37 clics, 10.326 impresiones, CTR 0,36 %, posición 15,2. El periodo incluye la actualización principal de Google del 2 al 18 de diciembre: no sirve para juzgar cambios.

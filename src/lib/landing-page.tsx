@@ -47,10 +47,11 @@ export function LandingPage({ landing: l, lang }: { landing: Landing; lang: Lang
   const plan = l.plan ? PLANS.find((p) => p.id === l.plan) : undefined;
   const offer = plan && !plan.quote ? offerPrice(plan, lang) : null;
   // Ciudades y países muestran varios planes ("landing desde…"): rango de precios, no un precio único.
+  // Fuera de Colombia la tarifa publicada es en dólares, también en la versión en español.
   const local = l.kind === "ciudad" || l.kind === "pais";
   const range = local
     ? PLANS.filter((p) => !p.quote)
-        .map((p) => offerPrice(p, lang))
+        .map((p) => offerPrice(p, l.kind === "pais" ? "en" : lang))
         .filter((x): x is { amount: number; currency: string } => !!x)
     : [];
   const crumbs = crumbsFor(l, lang);

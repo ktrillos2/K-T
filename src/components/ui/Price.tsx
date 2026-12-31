@@ -9,15 +9,17 @@ import { planByPrice } from "@/lib/pricing";
 /**
  * Precio en la moneda del país elegido. El HTML del servidor trae COP en español y USD en inglés
  * (lo que indexan los buscadores); al cambiar de país el número se "descifra" al nuevo valor.
+ * `foreign`: páginas de otros países; en vez de pesos colombianos muestra la tarifa fija en dólares.
  */
-export function Price({ cop, usd, className, showCode = true }: { cop: number; usd?: number; className?: string; showCode?: boolean }) {
-  const { money, moneyUsd, country, t } = useI18n();
+export function Price({ cop, usd, className, showCode = true, foreign = false }: { cop: number; usd?: number; className?: string; showCode?: boolean; foreign?: boolean }) {
+  const { money, moneyUsd, country, t, lang } = useI18n();
   const ref = useRef<HTMLSpanElement>(null);
   const plan = usd === undefined ? planByPrice(cop) : undefined;
   const code = showCode ? ` ${country.currency}` : "";
   const fixedUsd = usd ?? plan?.usd;
   const abroad = plan && !fixedUsd ? t.price.quote : `${fixedUsd ? moneyUsd(fixedUsd) : money(cop)}${code}`;
-  const text = country.currency === "COP" ? `${formatCOP(cop)}${showCode ? " COP" : ""}` : abroad;
+  const home = foreign ? (fixedUsd ? `$${fixedUsd.toLocaleString(lang === "en" ? "en-US" : "es-CO")}${showCode ? " USD" : ""}` : t.price.quote) : `${formatCOP(cop)}${showCode ? " COP" : ""}`;
+  const text = country.currency === "COP" ? home : abroad;
   const initial = useRef(text).current;
   const first = useRef(true);
 

@@ -1,8 +1,10 @@
+import { planById } from "@/lib/pricing";
 import type { Landing, LandingCopy } from "./types";
 
 /**
  * Páginas por país (fuera de Colombia): desarrollo web en remoto para México, Perú, EE. UU., etc.
- * Los precios del cuerpo usan {{cop:N}} para mostrarse en la moneda del país elegido.
+ * Los precios salen de la tarifa en dólares de pricing.ts: {{usd:N}} en la tabla (dólares en el HTML que lee
+ * Google y la moneda del visitante al elegir su país) y «200 USD» en los textos. Nunca pesos colombianos.
  * Para agregar un país: una entrada aquí y su ruta en src/app/[lang]/desarrollo-web-<slug>/page.tsx
  * (ver .claude/skills/paginas-por-pais/SKILL.md).
  */
@@ -18,6 +20,12 @@ type CountryData = {
   posts: string[];
   /** Medios de pago locales que integramos (lista natural en cada idioma). */
   payments: { es: string; en: string };
+  /** Guía de precios en español del país (enlace del bloque de precios). */
+  guideEs: { label: string; href: string };
+  /** Sección propia del país: proyectos reales de allá o, si no hay, cuáles revisar. Markdown con su H2 en pregunta. */
+  cases: { es: string; en: string };
+  /** Pregunta frecuente propia del país. */
+  faq: { es: { q: string; a: string }; en: { q: string; a: string } };
   /** Guía de precios en inglés que se enlaza en la versión /en (si falta, la guía nearshore). */
   guideEn?: { label: string; href: string };
   /** Diferencia horaria o franja con Colombia (UTC−5). */
@@ -30,7 +38,7 @@ type CountryData = {
 const COUNTRIES: CountryData[] = [
   {
     slug: "mexico",
-    updated: "2026-12-29",
+    updated: "2026-12-31",
     code: "MX",
     name: { es: "México", en: "Mexico" },
     lat: 19.4326,
@@ -43,6 +51,25 @@ const COUNTRIES: CountryData[] = [
     hours: {
       es: "Colombia (UTC−5) va solo una hora adelante de Ciudad de México (UTC−6) todo el año: trabajamos dentro de tu horario laboral.",
       en: "Colombia (UTC−5) is just one hour ahead of Mexico City (UTC−6) all year: we work within your business day.",
+    },
+    guideEs: { label: "cuánto cuesta una página web en México", href: "/blog/precio-pagina-web-mexico" },
+    cases: {
+      es: `## ¿Qué páginas web ha hecho K&T Code en México? {#proyectos-pais}
+
+Dos proyectos en línea que puedes visitar: la plataforma de torneos de GMX Gaming y el sitio de Brambila's Inmobiliaria, en Jalisco. Cada uno se entregó en unas 4 semanas.
+
+- [GMX Gaming](/proyectos/gmx-gaming): inscripción automática de jugadores, brackets y panel de administración. La carga pasó de 4,9 a 0,59 segundos.
+- [Brambila's Inmobiliaria](/proyectos/brambila-inmobiliaria): el equipo publica sus propiedades sin un programador y cada ficha se comparte por WhatsApp con vista previa. PageSpeed en móvil de 41 a 96.
+
+> Excelente servicio, muy contento con el gran trabajo que realizan y siempre atentos a mis dudas
+> — Gerardo, dueño de Brambila's Inmobiliaria`,
+      en: `## Which websites has K&T Code built in Mexico? {#country-projects}
+
+Two live projects you can visit: GMX Gaming's tournament platform and the Brambila's Inmobiliaria real estate site in Jalisco. Each took about 4 weeks.`,
+    },
+    faq: {
+      es: { q: "¿Mi tienda en línea tiene que emitir facturas CFDI?", a: "No desde el primer día. Puedes emitir las facturas aparte con el servicio gratuito del SAT y conectar la tienda con tu sistema cuando el volumen de ventas lo justifique. Confirma con tu contador qué te toca según tu régimen." },
+      en: { q: "Does my online store have to issue CFDI invoices?", a: "Not from day one. You can issue invoices separately with the free SAT service and connect the store to your system once sales volume justifies it. Check with your accountant." },
     },
     sectors: {
       es: ["Videojuegos y eSports", "Comercio electrónico", "Servicios profesionales", "Salud y bienestar", "Inmobiliarias", "Educación"],
@@ -59,19 +86,36 @@ const COUNTRIES: CountryData[] = [
   },
   {
     slug: "estados-unidos",
-    updated: "2026-11-19",
+    updated: "2026-12-31",
     code: "US",
     name: { es: "Estados Unidos", en: "the United States" },
     lat: 38.9072,
     lng: -77.0369,
     color: "yellow",
-    projects: [],
+    projects: ["ecg-construction"],
     posts: ["nearshore-desarrollo-web-latinoamerica", "pagina-web-pequeno-negocio-estados-unidos", "cuanto-cuesta-una-pagina-web-latinoamerica"],
     payments: { es: "Stripe, PayPal y tarjetas de crédito", en: "Stripe, PayPal and credit cards" },
     guideEn: { label: "what a small business website costs in the US", href: "/blog/pagina-web-pequeno-negocio-estados-unidos" },
     hours: {
       es: "Colombia (UTC−5) tiene la misma hora que Miami y Nueva York de noviembre a marzo y una hora menos el resto del año; con Chicago y Houston coincide en verano y va una hora adelante en invierno: nearshore real, con reuniones en tu horario laboral.",
       en: "Colombia (UTC−5) matches Miami and New York time from November to March and is one hour behind the rest of the year; it matches Chicago and Houston in summer and is one hour ahead in winter: real nearshore, with meetings during your business day.",
+    },
+    guideEs: { label: "cómo elegir y cotizar una página web para un pequeño negocio en Estados Unidos", href: "/blog/pagina-web-pequeno-negocio-estados-unidos" },
+    cases: {
+      es: `## ¿Qué páginas web ha hecho K&T Code en Estados Unidos? {#proyectos-pais}
+
+[ECG Construction](/proyectos/ecg-construction), un contratista de concreto y pisos epóxicos en Snohomish, estado de Washington. Su sitio está en inglés y español, tiene una página por cada servicio y cubre 13 zonas de trabajo, para que lo encuentren quienes buscan un contratista en su ciudad. Quien llega puede llamar o pedir un estimado gratis.
+
+Esa misma estructura le sirve a un negocio de techos, limpieza o jardinería: una página por servicio, una por ciudad y un botón para llamar. Si tus clientes hablan español e inglés, las dos versiones se escriben por separado; no usamos un traductor automático encima del sitio.`,
+      en: `## Which websites has K&T Code built in the United States? {#country-projects}
+
+[ECG Construction](/proyectos/ecg-construction), a concrete and epoxy flooring contractor in Snohomish, Washington. The site runs in English and Spanish, has a page for each service and covers 13 service areas, so homeowners searching for a contractor in their city can find it. Visitors can call or request a free estimate.
+
+The same structure works for a roofing, cleaning or landscaping business: one page per service, one per city and a button to call. If your customers speak both languages, we write each version separately instead of placing an automatic translator on top of the site.`,
+    },
+    faq: {
+      es: { q: "¿Hacen páginas web en inglés y español?", a: "Sí. Escribimos cada versión para su público en lugar de traducirla de forma automática, y cada idioma tiene sus propias páginas para Google. ECG Construction, contratista en el estado de Washington, tiene su sitio en los dos idiomas." },
+      en: { q: "Do you build websites in English and Spanish?", a: "Yes. We write each version for its audience instead of translating it automatically, and each language gets its own pages for Google. ECG Construction, a contractor in Washington state, has its site in both languages." },
     },
     sectors: {
       es: ["Negocios locales y servicios a domicilio", "Comercio electrónico", "Inmobiliarias", "Salud y bienestar", "Servicios profesionales", "Startups y software (SaaS)"],
@@ -88,7 +132,7 @@ const COUNTRIES: CountryData[] = [
   },
   {
     slug: "peru",
-    updated: "2026-12-01",
+    updated: "2026-12-31",
     code: "PE",
     name: { es: "Perú", en: "Peru" },
     lat: -12.0464,
@@ -101,6 +145,28 @@ const COUNTRIES: CountryData[] = [
     hours: {
       es: "Perú y Colombia tienen la misma hora todo el año (UTC−5, sin horario de verano): trabajamos exactamente en tu horario laboral.",
       en: "Peru and Colombia share the same time all year (UTC−5, no daylight saving time): we work exactly within your business day.",
+    },
+    guideEs: { label: "qué define el precio de una página web en Perú", href: "/blog/precio-pagina-web-peru" },
+    cases: {
+      es: `## ¿Qué páginas web ha hecho K&T Code en Perú? {#proyectos-pais}
+
+Dos proyectos en Lima, los dos en línea y entregados en unas 3 semanas: el marketplace de vehículos de Auto Saldo y el sitio de cotización de buses turísticos de Estrella de David.
+
+- [Auto Saldo](/proyectos/autos-saldo): filtros instantáneos, ficha de cada vehículo y contacto directo entre comprador y vendedor por WhatsApp. PageSpeed en móvil de 49 a 97.
+- [Estrella de David](/proyectos/estrella-de-david): rediseño completo, con un flujo para cotizar el alquiler de buses. PageSpeed en móvil de 38 a 98.
+
+> Ponen mucha atención a los detalles y siempre están atentos ante cualquier duda o gestión
+> — Ruby Mendoza, encargada de Comunicación de Estrella de David`,
+      en: `## Which websites has K&T Code built in Peru? {#country-projects}
+
+Two projects in Lima, both live and delivered in about 3 weeks: Auto Saldo's vehicle marketplace and Estrella de David's tour bus quoting site.
+
+- [Auto Saldo](/proyectos/autos-saldo): instant filters, a detail page for each vehicle and direct WhatsApp contact between buyer and seller. Mobile PageSpeed went from 49 to 97.
+- [Estrella de David](/proyectos/estrella-de-david): a full redesign with a flow for requesting tour bus quotes. Mobile PageSpeed went from 38 to 98.`,
+    },
+    faq: {
+      es: { q: "¿Mi tienda puede cobrar con Yape y Plin?", a: "Sí. Integramos Yape, Plin y tarjetas por medio de pasarelas como Niubiz o Culqi. Cada una tiene su comisión y sus condiciones de afiliación, que conviene confirmar con el proveedor antes de fijar tus precios." },
+      en: { q: "Can my store take Yape and Plin payments?", a: "Yes. We integrate Yape, Plin and cards through gateways such as Niubiz or Culqi. Each one has its own fee and sign-up conditions, so confirm them with the provider before setting your prices." },
     },
     sectors: {
       es: ["Turismo y transporte", "Compraventa de vehículos", "Comercio electrónico", "Servicios profesionales", "Inmobiliarias", "Educación"],
@@ -117,19 +183,42 @@ const COUNTRIES: CountryData[] = [
   },
   {
     slug: "ecuador",
-    updated: "2026-12-15",
+    updated: "2026-12-31",
     code: "EC",
     name: { es: "Ecuador", en: "Ecuador" },
     lat: -0.1807,
     lng: -78.4678,
     color: "yellow",
-    projects: [],
+    projects: ["telas-real", "estrella-de-david", "autos-saldo"],
     posts: ["precio-pagina-web-ecuador", "cuanto-cuesta-una-pagina-web-latinoamerica", "como-vender-por-whatsapp-business"],
     payments: { es: "Payphone, Datafast y transferencias bancarias", en: "Payphone, Datafast and bank transfers" },
     guideEn: { label: "what a website costs in Ecuador", href: "/blog/precio-pagina-web-ecuador" },
     hours: {
       es: "Ecuador continental y Colombia tienen la misma hora todo el año (UTC−5, sin horario de verano); Galápagos va una hora atrás. Las reuniones caen dentro de tu jornada laboral.",
       en: "Mainland Ecuador and Colombia share the same time all year (UTC−5, no daylight saving time); the Galápagos are one hour behind. Meetings fall within your normal business day.",
+    },
+    guideEs: { label: "qué costos se suman y qué pide el SRI en la guía de precios para Ecuador", href: "/blog/precio-pagina-web-ecuador" },
+    cases: {
+      es: `## ¿Qué proyectos puedo revisar si mi empresa está en Ecuador? {#proyectos-pais}
+
+Todavía no tenemos un proyecto de Ecuador publicado, y preferimos decirlo antes de la primera llamada. Sí puedes abrir sitios nuestros que resuelven lo mismo que nos pide un negocio ecuatoriano:
+
+- Si vendes por catálogo: [Telas Real](/proyectos/telas-real), en Colombia, con más de 850 referencias, filtros y cotización por WhatsApp.
+- Si trabajas en turismo: [Estrella de David](/proyectos/estrella-de-david), en Perú, donde el viajero cotiza el bus desde la web.
+- Si publicas vehículos o propiedades: [Auto Saldo](/proyectos/autos-saldo), en Perú, con filtros y ficha de cada vehículo.
+
+Ábrelos desde tu celular con datos móviles. Es la prueba más honesta de cómo va a cargar el tuyo.`,
+      en: `## Which projects can I check if my company is in Ecuador? {#country-projects}
+
+We don't have a published project from Ecuador yet, and we'd rather say so before the first call. You can open sites of ours that solve similar needs:
+
+- If you sell from a catalog: [Telas Real](/proyectos/telas-real) in Colombia, with over 850 items, filters and quotes over WhatsApp.
+- If you work in tourism: [Estrella de David](/proyectos/estrella-de-david) in Peru, where travelers request a bus quote on the site.
+- If you list vehicles or properties: [Auto Saldo](/proyectos/autos-saldo) in Peru, with filters and a page for each vehicle.`,
+    },
+    faq: {
+      es: { q: "¿La tienda se puede conectar con la facturación electrónica del SRI?", a: "Sí, pero no hace falta desde el primer día. Con pocas ventas puedes emitir los comprobantes en el Facturador SRI en línea, que es gratis, y conectar la tienda cuando facturar a mano te quite horas. Tu contador te confirma qué régimen te aplica." },
+      en: { q: "Can the store connect to SRI electronic invoicing?", a: "Yes, but you don't need it from day one. With few sales you can issue invoices in the SRI's free online tool and connect the store once manual invoicing takes up hours of your week. Your accountant can confirm which regime applies." },
     },
     sectors: {
       es: ["Comercio electrónico", "Turismo y hotelería", "Exportadoras y agroindustria", "Servicios profesionales", "Inmobiliarias", "Salud y consultorios"],
@@ -146,18 +235,43 @@ const COUNTRIES: CountryData[] = [
   },
   {
     slug: "chile",
-    updated: "2026-12-15",
+    updated: "2026-12-31",
     code: "CL",
     name: { es: "Chile", en: "Chile" },
     lat: -33.4489,
     lng: -70.6693,
     color: "red",
-    projects: [],
+    projects: ["motofox", "occ-partes", "brambila-inmobiliaria"],
     posts: ["precio-pagina-web-chile", "cuanto-cuesta-una-pagina-web-latinoamerica", "como-crear-una-tienda-online-desde-cero"],
     payments: { es: "Webpay de Transbank, Mercado Pago y Flow", en: "Transbank Webpay, Mercado Pago and Flow" },
     hours: {
       es: "Chile va 2 horas adelante de Colombia en su horario de verano (septiembre a abril) y 1 hora en invierno. Agendamos las reuniones en la mañana de Colombia, que en Santiago cae en plena jornada.",
       en: "Chile is 2 hours ahead of Colombia during its summer time (September to April) and 1 hour ahead in winter. We book meetings in the Colombian morning, which lands in the middle of the workday in Santiago.",
+    },
+    guideEs: { label: "qué define el precio de una página web en Chile", href: "/blog/precio-pagina-web-chile" },
+    cases: {
+      es: `## ¿Qué proyectos puedo revisar si mi empresa está en Chile? {#proyectos-pais}
+
+Aún no hay un proyecto chileno en nuestro portafolio. Para saber si encajamos, mira uno parecido al tuyo:
+
+- Tienda con muchos productos: [Motofox](/proyectos/motofox), en Colombia, con búsqueda instantánea y una compra de pocos pasos.
+- Repuestos o insumos para empresas: [OCC Partes](/proyectos/occ-partes), en Colombia, donde el cliente busca por número de parte y pide cotización.
+- Corretaje de propiedades: [Brambila's Inmobiliaria](/proyectos/brambila-inmobiliaria), en México, con filtros y fichas que se comparten por WhatsApp.
+
+Lo que sí cambia para Chile es el cobro con Webpay o Flow y la boleta o factura electrónica del SII. Dinos desde el inicio cuál usas, porque eso define parte de la cotización.`,
+      en: `## Which projects can I check if my company is in Chile? {#country-projects}
+
+There isn't a Chilean project in our portfolio yet. To see if we're a fit, look at one similar to yours:
+
+- A store with many products: [Motofox](/proyectos/motofox) in Colombia, with instant search and a short checkout.
+- Parts or supplies for businesses: [OCC Partes](/proyectos/occ-partes) in Colombia, where buyers search by part number and request a quote.
+- Real estate: [Brambila's Inmobiliaria](/proyectos/brambila-inmobiliaria) in Mexico, with filters and listings that share well on WhatsApp.
+
+What does change for Chile is payment through Webpay or Flow and SII electronic receipts. Tell us early which one you use, because it affects the quote.`,
+    },
+    faq: {
+      es: { q: "¿Mi tienda puede cobrar con Webpay?", a: "Sí. Conectamos Webpay de Transbank, Mercado Pago o Flow, según el que ya tengas contratado. La afiliación y la comisión las define cada proveedor, así que confírmalas con él antes de fijar tus precios." },
+      en: { q: "Can my store take Webpay payments?", a: "Yes. We connect Transbank Webpay, Mercado Pago or Flow, depending on which one you already have. Each provider sets its own sign-up terms and fees, so confirm them before setting your prices." },
     },
     sectors: {
       es: ["Comercio electrónico", "Servicios profesionales", "Turismo y vino", "Inmobiliarias", "Educación y cursos", "Salud y clínicas"],
@@ -174,22 +288,29 @@ const COUNTRIES: CountryData[] = [
   },
 ];
 
+/** Tarifa fija en dólares fuera de Colombia. El sitio corporativo no tiene: se cotiza. */
+type FixedPlan = "landing" | "tienda" | "software";
+const usdOf = (id: FixedPlan) => planById(id).usd!;
+const cell = (id: FixedPlan) => `{{usd:${usdOf(id)}}}`;
+const usdEs = (id: FixedPlan) => `${usdOf(id).toLocaleString("es-CO")} USD`;
+const usdEn = (id: FixedPlan) => `$${usdOf(id).toLocaleString("en-US")} USD`;
+
 const table = (c: CountryData, lang: "es" | "en") =>
   lang === "es"
-    ? `Tabla: Planes de desarrollo web para empresas de ${c.name.es} (precios en tu moneda).
+    ? `Tabla: Precios de partida de K&T Code para empresas de ${c.name.es}.
 | Plan | Desde | Entrega | Ideal para |
 |---|---|---|---|
-| [Landing page](/servicios/landing-pages) | {{cop:450000}} | 7 a 12 días | Campañas y captación |
-| [Sitio corporativo](/servicios/diseno-web-corporativo) | {{cop:2500000}} | 15 a 25 días | Presencia completa de la empresa |
-| [Tienda virtual](/servicios/tiendas-virtuales) | {{cop:1300000}} | 25 a 40 días | Vender en línea con pagos locales |
-| [Software a medida](/servicios/software-a-medida) | {{cop:4500000}} | 4 a 12 semanas | Paneles, plataformas y automatización |`
-    : `Table: Web development plans for companies in ${c.name.en} (prices in your currency).
+| [Landing page](/servicios/landing-pages) | ${cell("landing")} | 7 a 12 días | Campañas y captación |
+| [Tienda virtual](/servicios/tiendas-virtuales) | ${cell("tienda")} | 25 a 40 días | Vender en línea con pagos locales |
+| [Sitio corporativo](/servicios/diseno-web-corporativo) | Se cotiza | 15 a 25 días | Presencia completa de la empresa |
+| [Software a medida](/servicios/software-a-medida) | ${cell("software")} | 4 a 12 semanas | Paneles, plataformas y automatización |`
+    : `Table: K&T Code starting prices for companies in ${c.name.en}.
 | Plan | From | Delivery | Best for |
 |---|---|---|---|
-| [Landing page](/servicios/landing-pages) | {{cop:450000}} | 7 to 12 days | Campaigns and lead capture |
-| [Corporate website](/servicios/diseno-web-corporativo) | {{cop:2500000}} | 15 to 25 days | A complete company presence |
-| [Online store](/servicios/tiendas-virtuales) | {{cop:1300000}} | 25 to 40 days | Selling online with local payments |
-| [Custom software](/servicios/software-a-medida) | {{cop:4500000}} | 4 to 12 weeks | Dashboards, platforms and automation |`;
+| [Landing page](/servicios/landing-pages) | ${cell("landing")} | 7 to 12 days | Campaigns and lead capture |
+| [Online store](/servicios/tiendas-virtuales) | ${cell("tienda")} | 25 to 40 days | Selling online with local payments |
+| [Corporate website](/servicios/diseno-web-corporativo) | Custom quote | 15 to 25 days | A complete company presence |
+| [Custom software](/servicios/software-a-medida) | ${cell("software")} | 4 to 12 weeks | Dashboards, platforms and automation |`;
 
 /** Meta descripción: la versión completa si cabe en 160 caracteres (lo que muestra Google); si no, la corta. */
 const fit = (full: string, short: string) => (full.length <= 160 ? full : short);
@@ -223,15 +344,24 @@ const copyEs = (c: CountryData): LandingCopy => ({
 
 ${c.local.es}
 
+## ¿Cuánto cuesta una página web en ${c.name.es}? {#precios}
+
+Con K&T Code, una página web en ${c.name.es} cuesta desde ${usdEs("landing")} si es una landing page y desde ${usdEs("tienda")} si es una tienda virtual con carrito y pago en línea. El software a medida parte de ${usdEs("software")} y el sitio corporativo se cotiza según sus secciones. El dominio, el hosting y las comisiones de cobro se pagan aparte.
+
 ${table(c, "es")}
 
-En [precios](/precios) eliges tu país y ves todos los planes en tu moneda. ¿Quieres saber qué cambia el valor? Lee [cuánto cuesta una página web en Latinoamérica](/blog/cuanto-cuesta-una-pagina-web-latinoamerica).
+Son tarifas fijas en dólares; al elegir tu país en [precios](/precios) las ves en tu moneda. Antes de comparar propuestas, lee [${c.guideEs.label}](${c.guideEs.href}).
+
+::cta Cotizar mi página web | Hola K&T Code, vi su página de desarrollo web para ${c.name.es} y quiero cotizar mi proyecto. | desarrollo-web-a-medida
+
+${c.cases.es}
 `,
   faqs: [
-    { q: `¿Cuánto cuesta una página web en ${c.name.es}?`, a: `Con K&T Code una landing page parte de 200 USD, una tienda virtual de 450 USD y un sistema a medida de 1.000 USD. Lo demás se cotiza por proyecto. En kytcode.lat/precios ves los valores en la moneda de ${c.name.es}.` },
+    { q: `¿Cuánto cuesta una página web en ${c.name.es}?`, a: `Con K&T Code una landing page parte de ${usdEs("landing")}, una tienda virtual de ${usdEs("tienda")} y un sistema a medida de ${usdEs("software")}. El sitio corporativo se cotiza según sus secciones. En kytcode.lat/precios ves los valores en la moneda de ${c.name.es}.` },
     { q: "¿Pueden trabajar con mi empresa si están en Colombia?", a: `Sí. Trabajamos en remoto con empresas de ${c.name.es} por videollamada, con entregas por etapas. ${c.hours.es}` },
     { q: "¿Cómo es el pago?", a: "50% al iniciar el diseño y 50% después de las pruebas y el lanzamiento, por transferencia internacional o tarjeta." },
     { q: "¿Cuánto tarda?", a: "Una landing entre 7 y 12 días, un sitio corporativo entre 15 y 25 días y una tienda virtual entre 25 y 40 días." },
+    c.faq.es,
   ],
   keywords: [`páginas web ${c.name.es}`, `desarrollo web ${c.name.es}`, `diseño web ${c.name.es}`, `tienda virtual ${c.name.es}`],
 });
@@ -262,15 +392,24 @@ const copyEn = (c: CountryData): LandingCopy => ({
 
 ${c.local.en}
 
+## How much does a website cost in ${c.name.en}? {#pricing}
+
+With K&T Code, a website in ${c.name.en} starts at ${usdEn("landing")} for a landing page and ${usdEn("tienda")} for an online store with a cart and online payment. Custom software starts at ${usdEn("software")}, and a corporate site is quoted by its number of sections. Domain, hosting and payment fees are paid separately.
+
 ${table(c, "en")}
 
-On [pricing](/precios) you choose your country and see every plan in your currency. Want to know what changes the price? Read [${(c.guideEn ?? NEARSHORE_GUIDE).label}](${(c.guideEn ?? NEARSHORE_GUIDE).href}).
+These are fixed rates in US dollars. Want to know what changes the price? Read [${(c.guideEn ?? NEARSHORE_GUIDE).label}](${(c.guideEn ?? NEARSHORE_GUIDE).href}).
+
+::cta Get a quote for my website | Hi K&T Code, I saw your web development page for ${c.name.en} and I'd like a quote for my project. | desarrollo-web-a-medida
+
+${c.cases.en}
 `,
   faqs: [
-    { q: `How much does a website cost in ${c.name.en}?`, a: `With K&T Code a landing page starts at 200 USD, an online store at 450 USD and custom systems at 1,000 USD. Anything else is quoted per project. On kytcode.lat/precios you see prices in your local currency.` },
+    { q: `How much does a website cost in ${c.name.en}?`, a: `With K&T Code a landing page starts at ${usdEn("landing")}, an online store at ${usdEn("tienda")} and custom systems at ${usdEn("software")}. Corporate sites are quoted by their number of sections. On kytcode.lat/precios you see prices in your local currency.` },
     { q: "Can you work with my company from Colombia?", a: `Yes. We work remotely with companies in ${c.name.en} over video calls, with staged deliveries. ${c.hours.en}` },
     { q: "How does payment work?", a: "50% when design starts and 50% after testing and launch, by international transfer or card." },
     { q: "How long does it take?", a: "A landing page takes 7 to 12 days, a corporate site 15 to 25 days and an online store 25 to 40 days." },
+    c.faq.en,
   ],
   keywords: [`web development ${c.name.en}`, `web design ${c.name.en}`, `website design company ${c.name.en}`, `online store ${c.name.en}`],
 });
@@ -281,7 +420,7 @@ export const COUNTRY_LANDINGS: Landing[] = COUNTRIES.map((c) => ({
   path: `/desarrollo-web-${c.slug}`,
   updated: c.updated,
   color: c.color,
-  plan: "corporativo",
+  plan: "landing",
   serviceType: `Desarrollo web en ${c.name.es}`,
   projects: c.projects,
   posts: c.posts,

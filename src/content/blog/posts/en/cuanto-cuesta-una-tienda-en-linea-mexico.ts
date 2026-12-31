@@ -1,4 +1,5 @@
 import type { MdPost } from "../../markdown";
+import { planById } from "@/lib/pricing";
 
 const post: MdPost = {
   tldr: [
@@ -119,7 +120,7 @@ Pick your country on [pricing](/precios) to see everything in your currency. If 
 Always ask for three numbers: what you pay once, what you pay monthly and what you pay per sale. With those you can compare any proposal, ours included. Want us to run them with your catalog? [Get in touch](/#contacto).
 `,
   faq: [
-    { q: "How much does it cost to build an online store in Mexico?", a: "At K&T Code a custom online store starts at $1,300,000 COP as a one-time payment; the pricing page shows it in Mexican pesos or US dollars. Domain, hosting and the payment gateway's fee on each sale are separate." },
+    { q: "How much does it cost to build an online store in Mexico?", a: `At K&T Code a custom online store starts at $${planById("tienda").usd} USD as a one-time payment; the pricing page also shows it in Mexican pesos. Domain, hosting and the payment gateway's fee on each sale are separate.` },
     { q: "What does an online store cost per month?", a: "On a hosted platform you pay the plan, apps and sometimes a per-sale fee. With your own store you pay hosting and, if you want it, maintenance. The payment gateway's fee applies either way." },
     { q: "Does Shopify charge a commission per sale?", a: "If you use a third-party payment provider, Shopify lists a fee of 2% on Basic, 1% on Grow and 0.6% on Advanced, on top of the provider's own fee. Check its pricing page for current terms." },
     { q: "Which payment methods should a Mexican online store accept?", a: "Cards, SPEI bank transfers and cash payments at OXXO. Gateways such as Mercado Pago and Stripe offer several of these in one integration." },

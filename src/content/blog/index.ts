@@ -179,6 +179,7 @@ export function plainText(body: PostBody): string {
   const strip = (s: string) =>
     s
       .replace(/\{\{cop:(\d+),usd:(\d+)\}\}/g, (_, n, u) => `${formatCOP(Number(n))} COP (${u} USD)`)
+      .replace(/\{\{usd:(\d+)\}\}/g, (_, u) => `${u} USD`)
       .replace(/\{\{cop:(\d+)\}\}/g, (_, n) => `${formatCOP(Number(n))} COP`)
       .replace(/\*\*|\*|`/g, "")
       .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1");

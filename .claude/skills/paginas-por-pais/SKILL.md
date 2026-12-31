@@ -29,9 +29,12 @@ Objetivo: abrir mercados fuera de Colombia en Google. Cada corrida agrega **1 pa
    - `payments`: medios de pago reales y comunes en ese país, en español e inglés (ej. `{ es: "Webpay y Mercado Pago", en: "Webpay and Mercado Pago" }`; Perú: Yape, Plin, Niubiz; EE. UU.: Stripe, PayPal y tarjetas). No inventes.
    - `guideEn` (opcional): guía de precios **que exista en inglés** para enlazar desde la versión /en (si falta, se enlaza la guía nearshore). Nunca enlaces desde /en un artículo que solo existe en español: `/en/...` redirige y queda como enlace roto.
    - `hours`: diferencia horaria real con Colombia (UTC−5). Verifica si el país usa horario de verano.
+   - `guideEs`: guía de precios en español que exista en el blog para ese país (si no hay, `cuanto-cuesta-una-pagina-web-latinoamerica`).
+   - `cases`: sección propia con H2 en pregunta sobre los proyectos reales de ese país; si no hay ninguno, dilo y enlaza 2 o 3 parecidos de otros países. No repitas el texto de otro país.
+   - `faq`: una pregunta frecuente propia del país (pagos, factura electrónica, idioma), solo con datos ya verificados.
    - `sectors`, `intro` y `local` en español e inglés: concretos, sin exagerar, mencionando ciudades principales del país. Si hay proyectos ahí, nómbralos.
 2. Crea la ruta `src/app/[lang]/desarrollo-web-<slug>/page.tsx` copiando `src/app/[lang]/desarrollo-web-mexico/page.tsx` y cambiando la ruta.
-3. Los precios ya van con `{{cop:N}}` en la plantilla: se muestran en la moneda del visitante. Verifica que el país esté en `src/lib/money.ts`; si no está, no lo agregues tú: elige otro país.
+3. Los precios ya van en la plantilla con `{{usd:N}}` (tarifa en dólares de `pricing.ts`, que se muestra en la moneda del visitante). No uses `{{cop:N}}` aquí: Google leería pesos colombianos. Verifica que el país esté en `src/lib/money.ts`; si no está, no lo agregues tú: elige otro país.
 4. Si el país tiene proyectos, considera enlazar la nueva página desde un artículo relacionado del blog (una línea).
 
 ## 3. Validar (obligatorio)

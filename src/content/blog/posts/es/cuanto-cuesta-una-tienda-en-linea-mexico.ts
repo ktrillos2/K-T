@@ -1,4 +1,5 @@
 import type { MdPost } from "../../markdown";
+import { planById } from "@/lib/pricing";
 
 const post: MdPost = {
   tldr: [
@@ -119,7 +120,7 @@ Elige México en [precios](/precios) para ver todo en pesos, revisa [cuánto cue
 Pide siempre tres números: lo que pagas una vez, lo que pagas cada mes y lo que pagas por venta. Con esos tres puedes comparar cualquier propuesta, incluida la nuestra. Si quieres que hagamos la cuenta con tu catálogo, [escríbenos](/#contacto).
 `,
   faq: [
-    { q: "¿Cuánto cuesta hacer una tienda en línea en México?", a: "En K&T Code una tienda en línea a la medida parte desde $1.300.000 COP en un solo pago, y en la página de precios la ves en pesos mexicanos. Aparte se pagan el dominio, el hosting y la comisión de la pasarela por cada venta." },
+    { q: "¿Cuánto cuesta hacer una tienda en línea en México?", a: `En K&T Code una tienda en línea a la medida parte desde ${planById("tienda").usd} USD en un solo pago, y en la página de precios la ves en pesos mexicanos. Aparte se pagan el dominio, el hosting y la comisión de la pasarela por cada venta.` },
     { q: "¿Cuánto cuesta tener una tienda en línea al mes?", a: "Depende de la opción. En una plataforma de renta pagas mensualidad, apps y, en algunos casos, un cargo por venta. En una tienda propia pagas hosting y, si lo quieres, mantenimiento. En ambas se suma la comisión de la pasarela." },
     { q: "¿Shopify cobra comisión por venta en México?", a: "Si usas un proveedor de pago externo, Shopify publica un cargo del 2 % en Basic, 1 % en Grow y 0,6 % en Advanced, adicional a la comisión de la pasarela. Verifica las condiciones vigentes en su página de precios." },
     { q: "¿Necesito facturar lo que vendo en línea?", a: "Las ventas en línea tienen las mismas obligaciones fiscales que las demás, y el cliente puede pedir su factura CFDI 4.0. Consulta con tu contador cómo facturar según tu régimen." },
