@@ -34,7 +34,7 @@ Si te preguntas «¿cuánto cuesta una página web al mes?», normalmente es la 
 
 - **Moneda e inflación:** en países con inflación alta (como Argentina) los precios se ajustan seguido o se cotizan en dólares.
 - **Impuestos y facturación:** cada país tiene sus reglas de factura electrónica y retenciones.
-- **Medios de pago locales:** una tienda en [México](/blog/precio-pagina-web-mexico) necesita OXXO o SPEI; en Colombia, PSE y Nequi; en Perú, Yape; en [Ecuador](/blog/precio-pagina-web-ecuador), Payphone o Datafast. Integrarlos influye en el precio.
+- **Medios de pago locales:** una tienda en [México](/blog/precio-pagina-web-mexico) necesita OXXO o SPEI; en Colombia, PSE y Nequi; en Perú, Yape; en [Ecuador](/blog/precio-pagina-web-ecuador), Payphone o Datafast; en [Panamá](/desarrollo-web-panama), Yappy. Integrarlos influye en el precio.
 - **Competencia local:** en ciudades grandes hay más oferta, desde muy barata hasta muy especializada.
 
 Lo que **no** cambia con el país: lo que necesita tu negocio para vender por internet. Por eso cada vez más empresas contratan su web en remoto, con un equipo de otro país de la región.

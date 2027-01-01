@@ -26,6 +26,8 @@ type CountryData = {
   cases: { es: string; en: string };
   /** Pregunta frecuente propia del país. */
   faq: { es: { q: string; a: string }; en: { q: string; a: string } };
+  /** Respuestas propias del país para «¿Cómo es el pago?» y «¿Cuánto tarda?» (si faltan, las generales). */
+  terms?: { es: { pay: string; time: string }; en: { pay: string; time: string } };
   /** Guía de precios en inglés que se enlaza en la versión /en (si falta, la guía nearshore). */
   guideEn?: { label: string; href: string };
   /** Diferencia horaria o franja con Colombia (UTC−5). */
@@ -286,6 +288,69 @@ What does change for Chile is payment through Webpay or Flow and SII electronic 
       en: "We work with businesses in Santiago, Valparaíso, Viña del Mar, Concepción and Antofagasta over video calls, with staged deliveries. For online stores we connect Transbank Webpay, Mercado Pago or Flow, prepare the checkout for your SII electronic receipts and invoices and optimize the site to rank on Google Chile and in AI search.",
     },
   },
+  {
+    slug: "panama",
+    updated: "2027-01-01",
+    code: "PA",
+    name: { es: "Panamá", en: "Panama" },
+    lat: 8.9824,
+    lng: -79.5199,
+    color: "green",
+    projects: ["millan-experiences", "eccodotaciones", "casa-medina"],
+    posts: ["cuanto-cuesta-una-pagina-web-latinoamerica", "como-crear-una-tienda-online-desde-cero", "como-vender-por-whatsapp-business"],
+    payments: { es: "Yappy, PagueloFacil y tarjetas", en: "Yappy, PagueloFacil and cards" },
+    hours: {
+      es: "Panamá y Colombia comparten la misma hora todo el año (UTC−5, sin horario de verano): si nos escribes a las 9 de la mañana, aquí también son las 9.",
+      en: "Panama and Colombia share the same time all year (UTC−5, no daylight saving time): when it's 9 a.m. for you, it's also 9 a.m. for us.",
+    },
+    guideEs: { label: "qué cambia el precio de una página web en cada país", href: "/blog/cuanto-cuesta-una-pagina-web-latinoamerica" },
+    cases: {
+      es: `## ¿Qué proyectos puedo revisar si mi empresa está en Panamá? {#proyectos-pais}
+
+No tenemos todavía un proyecto panameño publicado. Estos tres están en Colombia y se parecen a lo que necesita un hotel, un distribuidor o una inmobiliaria de Panamá:
+
+- Turismo con clientes extranjeros: [Millan Experiences](/proyectos/millan-experiences), en Cartagena, con versión en inglés y español y un formulario donde el viajero pone sus fechas.
+- Venta a empresas: [Eccodotaciones](/proyectos/eccodotaciones), un catálogo de seguridad industrial con filtros técnicos, pagos e inventario.
+- Inmobiliaria: [Casa Medina](/proyectos/casa-medina), en Villavicencio, con buscador y una ficha para cada propiedad.
+
+Para una tienda panameña hay dos cosas que conviene decirnos en la primera llamada: si ya tienes Yappy Comercial y cómo emites tus facturas. Las dos cambian la cotización.`,
+      en: `## Which projects can I check if my company is in Panama? {#country-projects}
+
+We don't have a published project from Panama yet. These three are in Colombia and are close to what a hotel, a distributor or a real estate agency in Panama needs:
+
+- Tourism with foreign guests: [Millan Experiences](/proyectos/millan-experiences) in Cartagena, in English and Spanish, with a form where travelers enter their dates.
+- Selling to businesses: [Eccodotaciones](/proyectos/eccodotaciones), a workplace safety catalog with technical filters, payments and inventory.
+- Real estate: [Casa Medina](/proyectos/casa-medina) in Villavicencio, with search and a page for each property.
+
+For a store in Panama, tell us two things on the first call: whether you already have a Yappy business account and how you issue invoices. Both affect the quote.`,
+    },
+    faq: {
+      es: { q: "¿La tienda se conecta con la factura electrónica de la DGI?", a: "Sí, a través de un proveedor autorizado (PAC). El Facturador Gratuito de la DGI no se integra con otros sistemas y es para quienes ingresan hasta B/. 36.000 al año y emiten hasta 100 documentos al mes. Si estás ahí, puedes facturar aparte. Confírmalo con tu contador." },
+      en: { q: "Can the store connect to DGI electronic invoicing?", a: "Yes, through an authorized provider (PAC). The DGI's free invoicing tool doesn't integrate with other systems and is for businesses with up to B/. 36,000 in yearly income and 100 documents a month. If that's you, you can invoice separately. Check with your accountant." },
+    },
+    terms: {
+      es: {
+        pay: "Pagas 50% al iniciar el diseño y 50% después de las pruebas y el lanzamiento, por transferencia internacional o tarjeta. La cotización va en dólares, así que desde Panamá no tienes que calcular ningún cambio de moneda. El dominio, el hosting y las comisiones de cobro van aparte.",
+        time: "Una landing tarda entre 7 y 12 días, un sitio corporativo entre 15 y 25 días y una tienda virtual entre 25 y 40 días. Lo que más atrasa un proyecto son los textos y las fotos: si los tienes listos desde el inicio, es más fácil cumplir el plazo corto.",
+      },
+      en: {
+        pay: "You pay 50% when design starts and 50% after testing and launch, by international transfer or card. We quote in US dollars, so from Panama there is no exchange rate to work out. The domain, hosting and payment provider fees are paid separately.",
+        time: "A landing page takes 7 to 12 days, a corporate site 15 to 25 days and an online store 25 to 40 days. Missing texts and photos are what delay a project most, so having them ready from the start makes the shorter time easier to meet.",
+      },
+    },
+    sectors: {
+      es: ["Turismo y hotelería", "Distribuidores y comercio mayorista", "Logística y transporte", "Inmobiliarias", "Servicios legales y contables", "Comercio electrónico"],
+      en: ["Tourism and hospitality", "Distributors and wholesale", "Logistics and transport", "Real estate", "Legal and accounting services", "E-commerce"],
+    },
+    intro: {
+      es: "K&T Code diseña y desarrolla páginas web, tiendas virtuales y software a la medida para empresas de Panamá, en remoto desde Colombia. Tenemos la misma hora que tú y cotizamos en dólares. Recibes un sitio con diseño propio, en español o también en inglés, y el código a tu nombre.",
+      en: "K&T Code designs and builds custom websites, online stores and software for companies in Panama, remotely from Colombia. We share your time zone and quote in US dollars. You get a site with its own design, in English, Spanish or both, and the code in your name.",
+    },
+    local: {
+      es: "Trabajamos por videollamada con negocios de Ciudad de Panamá, Colón, David, Santiago y Chitré, con entregas por etapas. Si vendes en línea, conectamos Yappy con tu cuenta de Yappy Comercial y las tarjetas con una pasarela como PagueloFacil. Si tus clientes llegan de otros países, escribimos la versión en inglés aparte, sin traductor automático. El sitio queda preparado para aparecer en Google Panamá y en los buscadores con IA.",
+      en: "We work over video calls with businesses in Panama City, Colón, David, Santiago and Chitré, with staged deliveries. If you sell online, we connect Yappy through your Yappy business account and cards through a gateway such as PagueloFacil. If your customers come from abroad, we write the English and Spanish versions separately, with no automatic translator. The site is set up to appear on Google Panama and in AI search.",
+    },
+  },
 ];
 
 /** Tarifa fija en dólares fuera de Colombia. El sitio corporativo no tiene: se cotiza. */
@@ -359,8 +424,8 @@ ${c.cases.es}
   faqs: [
     { q: `¿Cuánto cuesta una página web en ${c.name.es}?`, a: `Con K&T Code una landing page parte de ${usdEs("landing")}, una tienda virtual de ${usdEs("tienda")} y un sistema a medida de ${usdEs("software")}. El sitio corporativo se cotiza según sus secciones. En kytcode.lat/precios ves los valores en la moneda de ${c.name.es}.` },
     { q: "¿Pueden trabajar con mi empresa si están en Colombia?", a: `Sí. Trabajamos en remoto con empresas de ${c.name.es} por videollamada, con entregas por etapas. ${c.hours.es}` },
-    { q: "¿Cómo es el pago?", a: "50% al iniciar el diseño y 50% después de las pruebas y el lanzamiento, por transferencia internacional o tarjeta." },
-    { q: "¿Cuánto tarda?", a: "Una landing entre 7 y 12 días, un sitio corporativo entre 15 y 25 días y una tienda virtual entre 25 y 40 días." },
+    { q: "¿Cómo es el pago?", a: c.terms?.es.pay ?? "50% al iniciar el diseño y 50% después de las pruebas y el lanzamiento, por transferencia internacional o tarjeta." },
+    { q: "¿Cuánto tarda?", a: c.terms?.es.time ?? "Una landing entre 7 y 12 días, un sitio corporativo entre 15 y 25 días y una tienda virtual entre 25 y 40 días." },
     c.faq.es,
   ],
   keywords: [`páginas web ${c.name.es}`, `desarrollo web ${c.name.es}`, `diseño web ${c.name.es}`, `tienda virtual ${c.name.es}`],
@@ -407,8 +472,8 @@ ${c.cases.en}
   faqs: [
     { q: `How much does a website cost in ${c.name.en}?`, a: `With K&T Code a landing page starts at ${usdEn("landing")}, an online store at ${usdEn("tienda")} and custom systems at ${usdEn("software")}. Corporate sites are quoted by their number of sections. On kytcode.lat/precios you see prices in your local currency.` },
     { q: "Can you work with my company from Colombia?", a: `Yes. We work remotely with companies in ${c.name.en} over video calls, with staged deliveries. ${c.hours.en}` },
-    { q: "How does payment work?", a: "50% when design starts and 50% after testing and launch, by international transfer or card." },
-    { q: "How long does it take?", a: "A landing page takes 7 to 12 days, a corporate site 15 to 25 days and an online store 25 to 40 days." },
+    { q: "How does payment work?", a: c.terms?.en.pay ?? "50% when design starts and 50% after testing and launch, by international transfer or card." },
+    { q: "How long does it take?", a: c.terms?.en.time ?? "A landing page takes 7 to 12 days, a corporate site 15 to 25 days and an online store 25 to 40 days." },
     c.faq.en,
   ],
   keywords: [`web development ${c.name.en}`, `web design ${c.name.en}`, `website design company ${c.name.en}`, `online store ${c.name.en}`],
