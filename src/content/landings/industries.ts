@@ -90,21 +90,21 @@ const RAW: Landing[] = [
   {
     kind: "industria",
     slug: "desarrollo-web-ingenieria",
-    updated: "2026-12-21",
+    updated: "2027-01-01",
     path: I("desarrollo-web-ingenieria"),
     color: "red",
     plan: "corporativo",
     serviceType: "Desarrollo web para ingeniería y construcción",
-    projects: ["eccocia", "nosky-group", "eccodotaciones"],
+    projects: ["ecg-construction", "eccocia", "nosky-group", "eccodotaciones"],
     posts: ["pagina-web-para-constructora", "como-crear-una-pagina-web-desde-cero-2026", "como-elegir-empresa-desarrollo-web-colombia"],
     related: ["/servicios/diseno-web-corporativo", I("ecommerce-b2b"), I("desarrollo-web-inmobiliarias")],
     copy: {
       es: base({
-        title: "Páginas web para empresas de ingeniería y construcción en Colombia",
-        description: "Sitios corporativos para firmas de ingeniería, constructoras y topografía: portafolio de obras, fichas técnicas, maquinaria y credenciales para licitaciones.",
+        title: "Páginas web para construcción, ingeniería e industria",
+        description: "Páginas web para constructoras, contratistas y firmas de ingeniería desde $2.500.000 COP. Mira 4 proyectos reales en Colombia y EE. UU. y cotiza por WhatsApp.",
         eyebrow: "industrias · ingeniería y construcción",
-        h1: "Páginas web para ingeniería que ganan licitaciones",
-        lead: "Una firma de ingeniería necesita demostrar capacidad: proyectos ejecutados, maquinaria, certificaciones y equipo. En K&T Code construimos sitios corporativos con portafolio de obras, fichas técnicas y un gestor para mantenerlos al día, como los de Eccocia y Noskygroup.",
+        h1: "Páginas web para construcción e ingeniería",
+        lead: "Una página web para construcción o ingeniería tiene que probar capacidad: obras ejecutadas, maquinaria, certificaciones y equipo. En K&T Code la hacemos a la medida desde $2.500.000 COP, con portafolio de obras y fichas de servicio. Ya lo hicimos para Eccocia y Noskygroup en Bogotá, y para ECG Construction en Estados Unidos.",
         facts: [["Portafolio", "Obras y casos"], ["Fichas", "Técnicas descargables"], ["Gestor", "Autogestionable"], ["SEO", "B2B industrial"]],
         includes: [
           { t: "Portafolio de proyectos", d: "Obras con ubicación, alcance, cifras y fotografías." },
@@ -115,11 +115,62 @@ const RAW: Landing[] = [
           { t: "SEO B2B", d: "Posicionamiento para búsquedas industriales específicas." },
         ],
         forWho: ["Firmas de ingeniería civil, eléctrica y ambiental", "Constructoras", "Topografía, LiDAR y fotogrametría", "Proveedores industriales"],
+        body: `## ¿Cuánto cuesta una página web para una empresa de construcción o ingeniería? {#precios}
+
+En K&T Code, la página web de una constructora o firma de ingeniería cuesta desde {{cop:2500000}}, con hasta 8 páginas, y se entrega en 15 a 25 días. Si solo quieres promocionar un servicio o un proyecto, una landing page cuesta desde {{cop:450000}}. El dominio y el hosting se pagan aparte.
+
+Tabla: Qué página web conviene según la empresa, con precio de partida y tiempo de entrega.
+| Si tu empresa… | Te conviene | Desde | Entrega |
+|---|---|---|---|
+| Promociona un servicio o un solo proyecto | [Landing page](/servicios/landing-pages) | {{cop:450000}} | 7 a 12 días |
+| Construye, diseña o licita | [Sitio corporativo](/servicios/diseno-web-corporativo) | {{cop:2500000}} | 15 a 25 días |
+| Vende equipos o suministros con pago en línea | [Tienda virtual](/servicios/tiendas-virtuales) | {{cop:1300000}} | 25 a 40 días |
+| Necesita un sistema interno o un portal para clientes | [Software a medida](/servicios/software-a-medida) | {{cop:4500000}} | 4 a 12 semanas |
+
+::cta Cotizar la web de mi empresa | Hola K&T Code, quiero cotizar la página web de mi empresa de construcción o ingeniería. | diseno-web-corporativo
+
+## ¿Qué páginas web ha hecho K&T Code para construcción, ingeniería e industria? {#casos}
+
+Hemos hecho cuatro sitios para el sector: un contratista de concreto en Estados Unidos, una firma de cimentaciones y una de topografía en Bogotá, y un proveedor de seguridad industrial. Cada uno tenía que convencer a un comprador distinto, y por eso no se parecen entre sí.
+
+Tabla: Proyectos de K&T Code para construcción, ingeniería e industria.
+| Proyecto | A qué se dedica | Qué resuelve su página |
+|---|---|---|
+| [ECG Construction](/proyectos/ecg-construction), Snohomish (EE. UU.) | Concreto y pisos epóxicos | Inglés y español, una página por servicio, 13 zonas de trabajo y estimado gratis |
+| [Eccocia](/proyectos/eccocia), Bogotá | Pilotes, caissons y micropilotes | Su equipo actualiza la maquinaria y los casos de éxito desde un gestor |
+| [Noskygroup](/proyectos/nosky-group), Bogotá | Topografía digital y LiDAR | Fichas de servicio para adjuntar en propuestas; PageSpeed de 50 a 98 |
+| [Eccodotaciones](/proyectos/eccodotaciones), Colombia | Equipos de protección personal | Catálogo en cinco áreas, filtros por certificación y pago en línea |
+
+## ¿Qué debe mostrar la web si vendes a empresas y qué si vendes a particulares? {#publico}
+
+Si vendes a empresas, muestra capacidad: maquinaria, certificaciones, obras con su alcance y fichas que se puedan adjuntar a una propuesta. Si vendes a particulares, muestra cercanía: qué servicio haces, en qué ciudades trabajas, fotos de trabajos terminados y un botón para pedir presupuesto. Muchas empresas necesitan las dos cosas, en páginas separadas.
+
+Tabla: Qué pesa más en la página según quién contrata.
+| | Contrata una empresa o entidad | Contrata un particular |
+|---|---|---|
+| Lo primero que revisa | Experiencia y equipos | Fotos y zona de trabajo |
+| Páginas clave | Servicios, maquinaria, casos | Una por servicio y por ciudad |
+| Cómo te contacta | Correo o formulario con archivos | Llamada o WhatsApp |
+| Ejemplo nuestro | Eccocia y Noskygroup | ECG Construction |
+
+## ¿Qué necesito para cotizar la página web de mi empresa? {#cotizar}
+
+Para cotizar basta con contarnos qué hace tu empresa y a quién le quieres vender. No hace falta tener los textos listos ni las fotos organizadas. Con estos cinco datos te decimos qué tipo de página te conviene y cuánto cuesta:
+
+1. Los servicios que más quieres vender este año.
+2. Las ciudades o países donde trabajas.
+3. Cuántas obras o proyectos quieres mostrar.
+4. Si tu equipo va a actualizar el portafolio o prefieres que lo hagamos nosotros.
+5. Si la necesitas en español, en inglés o en los dos idiomas.
+
+Para preparar el contenido, lee la guía de [página web para constructora](/blog/pagina-web-para-constructora): explica cómo documentar cada obra y qué información es obligatoria en Perú y en el estado de Washington.`,
         faqs: [
+          { q: "¿Cuánto cuesta una página web para una constructora?", a: "Un sitio corporativo con portafolio de obras cuesta desde $2.500.000 COP, con hasta 8 páginas. Una landing page para un solo proyecto o servicio cuesta desde $450.000 COP." },
+          { q: "¿Hacen páginas web para contratistas en Estados Unidos?", a: "Sí. ECG Construction, contratista en el estado de Washington, tiene su sitio en inglés y español, con una página por servicio y 13 zonas de trabajo." },
           { q: "¿Puedo actualizar los proyectos yo mismo?", a: "Sí. Incluye un gestor para agregar obras, maquinaria y casos de éxito." },
           { q: "¿Sirve para licitaciones?", a: "Sí. Las fichas de servicio y el portafolio están pensados para respaldar propuestas comerciales." },
         ],
-        keywords: ["página web ingeniería", "web para constructoras", "diseño web empresa de ingeniería"],
+        keywords: ["páginas web construcción", "página web ingeniería", "web para constructoras", "páginas web para industrias", "diseño web empresa de ingeniería"],
       }),
     },
   },

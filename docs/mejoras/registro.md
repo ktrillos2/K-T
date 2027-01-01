@@ -2,6 +2,17 @@
 
 Lo más nuevo arriba. Formato: fecha · mejora · archivos · cómo se verificó · resultado (antes → después si hay medición).
 
+## 2027-01-01 · Precio, proyectos reales y qué enviar para cotizar en /industrias/desarrollo-web-ingenieria (Search Console)
+
+- Search Console (2–29 dic 2026, 28 días, todo el sitio): 29 clics, 10.109 impresiones, CTR 0,29 %, posición media 15,4. Antes (1–28 dic): 32 clics, 10.185 impresiones, CTR 0,31 %, posición 15,3. El periodo incluye la actualización principal de Google del 2 al 18 de diciembre y las fiestas: no sirve para juzgar cambios.
+- Qué (SEO + AEO + contactos): la página para construcción e ingeniería no tenía contenido propio. Suma cuatro secciones: «¿Cuánto cuesta una página web para una empresa de construcción o ingeniería?» con respuesta directa, tabla de plan, precio y entrega, y botón de WhatsApp; los cuatro proyectos reales del sector (ECG Construction, que no aparecía, Eccocia, Noskygroup y Eccodotaciones); qué mostrar si vendes a empresas o a particulares; y qué enviar para cotizar. Preguntas frecuentes de 2 a 4.
+- Título: «Páginas web para construcción, ingeniería e industria» (antes «Páginas web para empresas de ingeniería y construcción en Colombia», del 2026-11-17). H1: «Páginas web para construcción e ingeniería» (antes «Páginas web para ingeniería que ganan licitaciones», una promesa que no podemos garantizar). Descripción con precio. No volver a cambiar el título antes del 2027-01-29.
+- Qué (enlaces internos): `/servicios/diseno-web-corporativo` enlaza ahora esta página.
+- Dato: 17 impresiones, 0 clics, posición 22,8; «paginas web construccion» 5 (48,4), «paginas web para industrias» 3 (23), «página web construcción» 1 (14). Son pocas impresiones: se eligió porque es una página que vende, las de más impresiones están en observación y hay cuatro proyectos reales para mostrar.
+- Archivos: `src/content/landings/industries.ts`, `src/content/landings/services.ts`. La versión en inglés está retirada (redirige a `/en/servicios`) y no se tocó.
+- Verificación: `pnpm typecheck` y `pnpm build` limpios; 200 en la página y en sus 58 enlaces internos; un solo H1; FAQPage con 4 preguntas visibles; capturas antes y después en 1440 y 390 px sin scroll horizontal; en consola solo los recursos externos que bloquea el entorno, igual que antes; `revisar-texto-blog.mjs` en OK sin avisos.
+- Revisar a finales de enero: posición de «paginas web construccion» y «paginas web para industrias» (meta: top 15) y primeros clics.
+
 ## 2026-12-31 · Precios en dólares y proyectos reales en las páginas de países (Search Console)
 
 - Search Console (1–28 dic 2026, 28 días, todo el sitio): 32 clics, 10.185 impresiones, CTR 0,31 %, posición media 15,3. Antes (30 nov–27 dic): 37 clics, 10.311 impresiones, CTR 0,36 %, posición 15,3. El periodo incluye la actualización principal de Google del 2 al 18 de diciembre y las fiestas: no sirve para juzgar cambios.

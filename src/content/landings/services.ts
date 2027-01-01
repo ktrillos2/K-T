@@ -563,7 +563,7 @@ Lo construimos **por etapas**: primero lo indispensable para que tu equipo lo us
     serviceType: "Diseño web corporativo",
     projects: ["cxellence-group", "eccocia", "nosky-group", "academia-sea", "psicowork", "estrella-de-david"],
     posts: ["como-crear-una-pagina-web-desde-cero-2026", "como-elegir-empresa-desarrollo-web-colombia", "landing-page-vs-tienda-virtual"],
-    related: [S("desarrollo-web-a-medida"), S("seo-tecnico")],
+    related: [S("desarrollo-web-a-medida"), S("seo-tecnico"), "/industrias/desarrollo-web-ingenieria"],
     copy: {
       es: {
         title: "Diseño web corporativo en Colombia: sitios que generan confianza",
