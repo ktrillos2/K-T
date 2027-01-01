@@ -1,19 +1,13 @@
 import { NextResponse } from "next/server";
 import { PROJECTS } from "@/lib/projects";
 import { esc } from "@/lib/email";
+import { crearLimite, ipDe, leerObjeto, origenAjeno } from "@/lib/guard";
 import { SANITY_API, SANITY_DATASET } from "@/lib/testimonials";
 
 export const runtime = "nodejs";
 
-/** Límite simple por IP (3 reseñas cada 10 minutos por instancia). */
-const hits = new Map<string, number[]>();
-const limited = (ip: string) => {
-  const now = Date.now();
-  const list = (hits.get(ip) ?? []).filter((t) => now - t < 10 * 60 * 1000);
-  list.push(now);
-  hits.set(ip, list);
-  return list.length > 3;
-};
+/** Límite por IP (3 reseñas cada 10 minutos por instancia). */
+const limiteIp = crearLimite(3, 10 * 60 * 1000);
 
 const clean = (v: unknown, max: number) => (typeof v === "string" ? v.replace(/[\u0000-\u0009\u000b-\u001f]/g, " ").trim().slice(0, max) : "");
 
@@ -25,15 +19,11 @@ const clean = (v: unknown, max: number) => (typeof v === "string" ? v.replace(/[
  *    en src/content/testimonials.ts por si prefieres publicarla a mano.
  */
 export async function POST(req: Request) {
-  const ip = (req.headers.get("x-forwarded-for") ?? "").split(",")[0].trim() || "local";
-  if (limited(ip)) return NextResponse.json({ ok: false, error: "rate_limited" }, { status: 429 });
+  if (origenAjeno(req)) return NextResponse.json({ ok: false, error: "forbidden" }, { status: 403 });
+  if (limiteIp(ipDe(req))) return NextResponse.json({ ok: false, error: "rate_limited" }, { status: 429 });
 
-  let data: Record<string, unknown>;
-  try {
-    data = (await req.json()) as Record<string, unknown>;
-  } catch {
-    return NextResponse.json({ ok: false, error: "bad_request" }, { status: 400 });
-  }
+  const data = await leerObjeto(req);
+  if (data instanceof NextResponse) return data;
   if (clean(data.website, 100)) return NextResponse.json({ ok: true }); // trampa para bots
 
   const project = PROJECTS.find((p) => p.slug === clean(data.project, 80));

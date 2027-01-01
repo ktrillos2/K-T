@@ -135,6 +135,43 @@ const toSpanishArticle = ([source, destination]: [string, string]): [string, str
  */
 const COPY_HOSTS = ["webs.kytcode.lat", "fabrica.kytcode.lat"];
 
+/**
+ * Política de contenido: qué puede cargar la página y a dónde puede conectarse.
+ * Las páginas son estáticas y Next escribe scripts en línea, así que 'unsafe-inline' es necesario:
+ * un nonce obligaría a generar cada página en cada visita. Al añadir un servicio externo, agregarlo aquí.
+ */
+const DEV = process.env.NODE_ENV === "development";
+const PREVIEW = process.env.VERCEL_ENV === "preview";
+const GOOGLE = "https://*.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://*.g.doubleclick.net https://www.google.com";
+const META = "https://connect.facebook.net https://www.facebook.com";
+const CSP = [
+  "default-src 'self'",
+  `script-src 'self' 'unsafe-inline'${DEV ? " 'unsafe-eval'" : ""} https://*.googletagmanager.com https://connect.facebook.net${PREVIEW ? " https://vercel.live" : ""}`,
+  "script-src-attr 'none'",
+  "style-src 'self' 'unsafe-inline'",
+  `img-src 'self' data: blob: https://cdn.sanity.io https://flagcdn.com ${GOOGLE} https://www.google.com.co ${META}`,
+  "font-src 'self' data:",
+  `connect-src 'self' ${GOOGLE} ${META}${DEV ? " ws:" : ""}${PREVIEW ? " https://vercel.live wss://*.pusher.com" : ""}`,
+  "media-src 'self'",
+  "worker-src 'self' blob:",
+  "manifest-src 'self'",
+  // La vista en vivo del portafolio abre los sitios de los clientes.
+  "frame-src 'self' https:",
+  "frame-ancestors 'self'",
+  "form-action 'self' https://www.facebook.com",
+  "base-uri 'self'",
+  "object-src 'none'",
+  ...(DEV ? [] : ["upgrade-insecure-requests"]),
+].join("; ");
+
+/** El panel y la API no se guardan en caché, no se indexan y no se pueden mostrar dentro de otra página. */
+const PRIVADO = [
+  { key: "Cache-Control", value: "no-store, private" },
+  { key: "X-Robots-Tag", value: "noindex, nofollow" },
+  { key: "X-Frame-Options", value: "DENY" },
+  { key: "Referrer-Policy", value: "no-referrer" },
+];
+
 const nextConfig: NextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
@@ -174,9 +211,15 @@ const nextConfig: NextConfig = {
           { key: "X-Content-Type-Options", value: "nosniff" },
           { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
           { key: "X-Frame-Options", value: "SAMEORIGIN" },
-          { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=()" },
+          { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=(), payment=(), usb=(), browsing-topics=()" },
+          { key: "Content-Security-Policy", value: CSP },
+          { key: "Cross-Origin-Opener-Policy", value: "same-origin-allow-popups" },
+          { key: "X-Permitted-Cross-Domain-Policies", value: "none" },
         ],
       },
+      { source: "/admin", headers: PRIVADO },
+      { source: "/admin/:path*", headers: PRIVADO },
+      { source: "/api/admin/:path*", headers: PRIVADO },
       {
         source: "/shots/:path*",
         headers: [{ key: "Cache-Control", value: "public, max-age=604800, stale-while-revalidate=86400" }],
